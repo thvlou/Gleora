@@ -1,0 +1,147 @@
+{
+  "kit": "stock_ui_b",
+  "file": "src/assets/market/stock_ui_b.glb",
+  "bytes": 613712,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "STOCK.ui.connector_bags",
+      "size": [
+        0.235,
+        0.3012,
+        0.075
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "커넥터 봉지 걸이",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "back"
+      ],
+      "tris": 576
+    },
+    {
+      "node": "STOCK.ui.terminal_strips",
+      "size": [
+        0.1673,
+        0.049,
+        0.092
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "단자대 더미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 744
+    },
+    {
+      "node": "STOCK.ui.relay_row",
+      "size": [
+        0.126,
+        0.066,
+        0.034
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "투명 릴레이 줄",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "back"
+      ],
+      "tris": 558
+    },
+    {
+      "node": "STOCK.ui.lamp_socket_tray",
+      "size": [
+        0.23,
+        0.0426,
+        0.21
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "램프 소켓 쟁반",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 616
+    },
+    {
+      "node": "STOCK.ui.cable_tie_bundles",
+      "size": [
+        0.2219,
+        0.043,
+        0.1589
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "케이블 타이 묶음",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 720
+    },
+    {
+      "node": "STOCK.ui.heat_shrink_rolls",
+      "size": [
+        0.2676,
+        0.1,
+        0.1422
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "수축 튜브 롤",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 420
+    },
+    {
+      "node": "STOCK.ui.transformer_group",
+      "size": [
+        0.2029,
+        0.0825,
+        0.136
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "소형 변압기 무리",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 366
+    },
+    {
+      "node": "STOCK.ui.button_cap_jars",
+      "size": [
+        0.1763,
+        0.0926,
+        0.0434
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "버튼 캡 유리병 줄",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "back",
+        "counter"
+      ],
+      "tris": 800
+    }
+  ]
+}

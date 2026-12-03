@@ -1,0 +1,180 @@
+{
+  "kit": "stock_code_b",
+  "file": "src/assets/market/stock_code_b.glb",
+  "bytes": 334496,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "STOCK.code.ic_tube_bundle",
+      "size": [
+        0.2653,
+        0.0787,
+        0.2239
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "IC 튜브 다발",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "ref_cell": 5,
+      "tris": 392,
+      "tints": [
+        "stock code b tube tint"
+      ]
+    },
+    {
+      "node": "STOCK.code.resistor_reels",
+      "size": [
+        0.2587,
+        0.1218,
+        0.2155
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "저항 테이프 릴",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "ref_cell": 6,
+      "tris": 578,
+      "tints": [
+        "stock code b reel tint"
+      ]
+    },
+    {
+      "node": "STOCK.code.transistor_bags",
+      "size": [
+        0.28,
+        0.1956,
+        0.06
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "트랜지스터 봉지 걸이",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf"
+      ],
+      "ref_cell": 7,
+      "tris": 412,
+      "tints": [
+        "stock code b rail tint"
+      ]
+    },
+    {
+      "node": "STOCK.code.remote_basket",
+      "size": [
+        0.306,
+        0.1148,
+        0.202
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "리모컨 바구니",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "ref_cell": 8,
+      "tris": 340,
+      "tints": [
+        "stock code b remote tint"
+      ]
+    },
+    {
+      "node": "STOCK.code.heat_sinks",
+      "size": [
+        0.2298,
+        0.102,
+        0.1784
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "방열판 무리",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "ref_cell": 9,
+      "tris": 278,
+      "tints": [
+        "stock code b alu tint"
+      ]
+    },
+    {
+      "node": "STOCK.code.speaker_cones",
+      "size": [
+        0.2566,
+        0.1968,
+        0.1697
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "스피커 콘 더미",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf"
+      ],
+      "ref_cell": 10,
+      "tris": 722,
+      "tints": [
+        "stock code b cone tint"
+      ]
+    },
+    {
+      "node": "STOCK.code.pcb_rack",
+      "size": [
+        0.2218,
+        0.174,
+        0.2119
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "기판 받침",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "ref_cell": 11,
+      "tris": 280,
+      "tints": [
+        "stock code b rack tint"
+      ]
+    },
+    {
+      "node": "STOCK.code.screw_jars",
+      "size": [
+        0.261,
+        0.1035,
+        0.066
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "나사 유리병 줄",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "back"
+      ],
+      "ref_cell": 12,
+      "tris": 704,
+      "tints": [
+        "stock code b lid tint"
+      ]
+    }
+  ],
+  "shop": "CODE",
+  "supplement_of": "stock_code",
+  "source": "IMAGE_ASSETS.md"
+}

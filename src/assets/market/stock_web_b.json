@@ -1,0 +1,181 @@
+{
+  "kit": "stock_web_b",
+  "file": "src/assets/market/stock_web_b.glb",
+  "bytes": 231204,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "STOCK.web.software_cartons",
+      "size": [
+        0.2466,
+        0.215,
+        0.1151
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "소프트웨어 상자 줄",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf"
+      ],
+      "ref_cell": 5,
+      "tris": 36,
+      "tints": [
+        "stock web b carton tint"
+      ]
+    },
+    {
+      "node": "STOCK.web.jewel_case_stack",
+      "size": [
+        0.1544,
+        0.0632,
+        0.1404
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "투명 CD 케이스 더미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "ref_cell": 6,
+      "tris": 312,
+      "tints": [
+        "stock web b tray tint"
+      ]
+    },
+    {
+      "node": "STOCK.web.card_bags",
+      "size": [
+        0.2443,
+        0.13,
+        0.1085
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "정전기 봉투 확장 카드",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf"
+      ],
+      "ref_cell": 7,
+      "tris": 192,
+      "tints": [
+        "stock web b bag tint"
+      ]
+    },
+    {
+      "node": "STOCK.web.mouse_pads",
+      "size": [
+        0.2517,
+        0.0153,
+        0.2313
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "마우스 패드 더미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "ref_cell": 8,
+      "tris": 180,
+      "tints": [
+        "stock web b pad tint"
+      ]
+    },
+    {
+      "node": "STOCK.web.cable_rail",
+      "size": [
+        0.28,
+        0.2262,
+        0.06
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "케이블 고리 걸이",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf"
+      ],
+      "ref_cell": 9,
+      "large": true,
+      "tris": 976,
+      "tints": [
+        "stock web b cable tint"
+      ]
+    },
+    {
+      "node": "STOCK.web.ram_tray",
+      "size": [
+        0.2387,
+        0.034,
+        0.212
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "메모리 모듈 트레이",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "ref_cell": 10,
+      "tris": 152,
+      "tints": [
+        "stock web b organizer tint"
+      ]
+    },
+    {
+      "node": "STOCK.web.floppy_fan",
+      "size": [
+        0.237,
+        0.1143,
+        0.0921
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "플로피 디스크 부채",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf"
+      ],
+      "ref_cell": 11,
+      "tris": 84,
+      "tints": [
+        "stock web b disk tint"
+      ]
+    },
+    {
+      "node": "STOCK.web.mouse_crate",
+      "size": [
+        0.2843,
+        0.1068,
+        0.2531
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "마우스 상자",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "ref_cell": 12,
+      "tris": 746,
+      "tints": [
+        "stock web b crate tint"
+      ]
+    }
+  ],
+  "shop": "WEB",
+  "supplement_of": "stock_web",
+  "source": "IMAGE_ASSETS.md"
+}

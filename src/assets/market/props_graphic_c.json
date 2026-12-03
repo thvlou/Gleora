@@ -1,0 +1,117 @@
+{
+  "kit": "props_graphic_c",
+  "file": "src/assets/market/props_graphic_c.glb",
+  "bytes": 1666920,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "GRAPHIC.long_stapler",
+      "size": [
+        0.439,
+        0.2099,
+        0.06
+      ],
+      "parts": [
+        "GRAPHIC.long_stapler.handle"
+      ],
+      "clips": [
+        {
+          "name": "GRAPHIC.long_stapler:staple",
+          "trigger": "click",
+          "label": "찍기"
+        }
+      ],
+      "label": "긴 팔 스테이플러",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2608
+    },
+    {
+      "node": "GRAPHIC.comb_binder",
+      "size": [
+        0.326,
+        0.2919,
+        0.24
+      ],
+      "parts": [
+        "GRAPHIC.comb_binder.lever"
+      ],
+      "clips": [
+        {
+          "name": "GRAPHIC.comb_binder:pull",
+          "trigger": "click",
+          "label": "레버 당기기"
+        }
+      ],
+      "label": "링 제본기",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 6432
+    },
+    {
+      "node": "GRAPHIC.hole_punch_heavy",
+      "size": [
+        0.272,
+        0.2063,
+        0.1906
+      ],
+      "parts": [
+        "GRAPHIC.hole_punch_heavy.handle",
+        "GRAPHIC.hole_punch_heavy.ram"
+      ],
+      "clips": [
+        {
+          "name": "GRAPHIC.hole_punch_heavy:press",
+          "trigger": "click",
+          "label": "누르기"
+        }
+      ],
+      "label": "주물 3공 펀치",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 4996
+    },
+    {
+      "node": "GRAPHIC.poster_tube_strap",
+      "size": [
+        0.5876,
+        0.1072,
+        0.1866
+      ],
+      "parts": [
+        "GRAPHIC.poster_tube_strap.cap"
+      ],
+      "clips": [
+        {
+          "name": "GRAPHIC.poster_tube_strap:cap",
+          "trigger": "click",
+          "label": "뚜껑 끼우기"
+        }
+      ],
+      "label": "어깨끈 화통",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 4380
+    }
+  ],
+  "shop": "GRAPHIC",
+  "supplement_of": "props_graphic",
+  "reference": "asset-refs/graphic/prop-reference-sheet.png 1-4"
+}

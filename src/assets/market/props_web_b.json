@@ -1,0 +1,79 @@
+{
+  "kit": "props_web_b",
+  "file": "src/assets/market/props_web_b.glb",
+  "bytes": 1313952,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "WEB.cd_drive_external",
+      "size": [
+        0.1873,
+        0.0555,
+        0.3098
+      ],
+      "parts": [
+        "WEB.cd_drive_external.body",
+        "WEB.cd_drive_external.eject",
+        "WEB.cd_drive_external.led",
+        "WEB.cd_drive_external.tray"
+      ],
+      "clips": [
+        {
+          "name": "WEB.cd_drive_external:tray",
+          "trigger": "toggle",
+          "label": "트레이 열기"
+        }
+      ],
+      "label": "외장 CD 드라이브",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 6472
+    },
+    {
+      "node": "WEB.tractor_paper_stack",
+      "size": [
+        0.2827,
+        0.0492,
+        0.2563
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "연속 용지 더미",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "floor"
+      ],
+      "tris": 2890
+    },
+    {
+      "node": "WEB.joystick_beige",
+      "size": [
+        0.155,
+        0.1838,
+        0.1608
+      ],
+      "parts": [
+        "WEB.joystick_beige.stick"
+      ],
+      "clips": [],
+      "label": "조이스틱",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 4470
+    }
+  ],
+  "shop": "WEB",
+  "supplement_of": "props_web"
+}

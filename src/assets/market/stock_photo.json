@@ -1,0 +1,119 @@
+{
+  "kit": "stock_photo",
+  "file": "src/assets/market/stock_photo.glb",
+  "bytes": 289624,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "STOCK.photo.film_box_stack",
+      "size": [
+        0.1986,
+        0.114,
+        0.0984
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "필름 상자 더미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "back"
+      ]
+    },
+    {
+      "node": "STOCK.photo.lens_row",
+      "size": [
+        0.2505,
+        0.098,
+        0.0946
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "렌즈 줄",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ]
+    },
+    {
+      "node": "STOCK.photo.album_stack",
+      "size": [
+        0.3092,
+        0.117,
+        0.2484
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "사진 앨범 더미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ]
+    },
+    {
+      "node": "STOCK.photo.frame_lean",
+      "size": [
+        0.282,
+        0.2997,
+        0.1346
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "빈 액자 묶음",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf"
+      ]
+    },
+    {
+      "node": "STOCK.photo.camera_box_tall",
+      "size": [
+        0.2148,
+        0.3095,
+        0.1586
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "카메라 상자 더미",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf"
+      ]
+    },
+    {
+      "node": "STOCK.photo.top_boxes",
+      "size": [
+        0.5034,
+        0.6899,
+        0.279
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "상자 더미",
+      "role": "prop",
+      "display": [
+        "top"
+      ]
+    },
+    {
+      "node": "STOCK.photo.floor_crate",
+      "size": [
+        0.5406,
+        0.6623,
+        0.43
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "나무 궤짝 더미",
+      "role": "prop",
+      "display": [
+        "floor"
+      ]
+    }
+  ]
+}

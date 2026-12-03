@@ -1,0 +1,125 @@
+{
+  "kit": "stock_ui",
+  "file": "src/assets/market/stock_ui.glb",
+  "bytes": 545884,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "STOCK.ui.knob_tray",
+      "size": [
+        0.25,
+        0.0548,
+        0.16
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "노브 트레이",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 766
+    },
+    {
+      "node": "STOCK.ui.switch_boxes",
+      "size": [
+        0.2258,
+        0.1123,
+        0.144
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "스위치 부품 상자",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 554
+    },
+    {
+      "node": "STOCK.ui.meter_stack",
+      "size": [
+        0.1573,
+        0.2033,
+        0.1084
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "패널 미터 더미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "back"
+      ],
+      "tris": 192
+    },
+    {
+      "node": "STOCK.ui.bin_row",
+      "size": [
+        0.3958,
+        0.13,
+        0.1787
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "부품 통 줄",
+      "role": "prop",
+      "display": [
+        "shelf"
+      ],
+      "tris": 512
+    },
+    {
+      "node": "STOCK.ui.wire_coils",
+      "size": [
+        0.2545,
+        0.1051,
+        0.1449
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "전선 코일",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 740
+    },
+    {
+      "node": "STOCK.ui.top_cases",
+      "size": [
+        0.4805,
+        0.622,
+        0.2725
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "부품함 더미",
+      "role": "prop",
+      "display": [
+        "top"
+      ],
+      "tris": 598
+    },
+    {
+      "node": "STOCK.ui.floor_crate",
+      "size": [
+        0.498,
+        0.515,
+        0.3107
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "공구 상자 더미",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 602
+    }
+  ]
+}

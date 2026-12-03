@@ -1,0 +1,124 @@
+{
+  "kit": "props_motion_c",
+  "file": "src/assets/market/props_motion_c.glb",
+  "bytes": 1303164,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "MOTION.crank_camera",
+      "size": [
+        0.2719,
+        0.3001,
+        0.18
+      ],
+      "parts": [
+        "MOTION.crank_camera.crank"
+      ],
+      "clips": [
+        {
+          "name": "MOTION.crank_camera:crank",
+          "trigger": "click",
+          "label": "크랭크 돌리기"
+        }
+      ],
+      "label": "손 크랭크 무비 카메라",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 6780
+    },
+    {
+      "node": "MOTION.director_finder",
+      "size": [
+        0.2813,
+        0.0845,
+        0.2016
+      ],
+      "parts": [
+        "MOTION.director_finder.body",
+        "MOTION.director_finder.eye_ring",
+        "MOTION.director_finder.sleeve"
+      ],
+      "clips": [
+        {
+          "name": "MOTION.director_finder:telescope",
+          "trigger": "click",
+          "label": "슬리브 당기기"
+        }
+      ],
+      "label": "디렉터스 뷰파인더",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1940
+    },
+    {
+      "node": "MOTION.rewind_bench",
+      "size": [
+        0.4,
+        0.2227,
+        0.128
+      ],
+      "parts": [
+        "MOTION.rewind_bench.crank_l",
+        "MOTION.rewind_bench.crank_r",
+        "MOTION.rewind_bench.reel_l",
+        "MOTION.rewind_bench.reel_r"
+      ],
+      "clips": [
+        {
+          "name": "MOTION.rewind_bench:rewind",
+          "trigger": "click",
+          "label": "필름 되감기"
+        }
+      ],
+      "label": "필름 되감개 받침",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 11232
+    },
+    {
+      "node": "MOTION.fresnel_spot",
+      "size": [
+        0.222,
+        0.264,
+        0.2268
+      ],
+      "parts": [
+        "MOTION.fresnel_spot.door_b",
+        "MOTION.fresnel_spot.door_l",
+        "MOTION.fresnel_spot.door_r",
+        "MOTION.fresnel_spot.door_t",
+        "MOTION.fresnel_spot.head"
+      ],
+      "clips": [
+        {
+          "name": "MOTION.fresnel_spot:barn_doors",
+          "trigger": "click",
+          "label": "반도어 여닫기"
+        }
+      ],
+      "label": "소형 프레넬 조명",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 4340
+    }
+  ],
+  "feature": "motion",
+  "source": "image reference c"
+}

@@ -17,7 +17,7 @@ export function LogoTintFilter() {
   )
 }
 
-// 로고 글자 한 개. Figma 에서 Channel mixer 가 걸린 글자('o' 제외)는 같은 색 행렬 필터를 쓴다.
+// 로고 글자 한 개. shader 가 켜진 글자는 Figma Channel mixer 와 같은 색 행렬 필터를 쓴다.
 export function LogoLetter({
   letter,
   origin,

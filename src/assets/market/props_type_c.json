@@ -1,0 +1,119 @@
+{
+  "kit": "props_type_c",
+  "file": "src/assets/market/props_type_c.glb",
+  "bytes": 1951036,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "TYPE.office_typewriter",
+      "size": [
+        0.455,
+        0.2773,
+        0.298
+      ],
+      "parts": [
+        "TYPE.office_typewriter.carriage",
+        "TYPE.office_typewriter.platen",
+        "TYPE.office_typewriter.return_lever"
+      ],
+      "clips": [
+        {
+          "name": "TYPE.office_typewriter:carriage_return",
+          "trigger": "click",
+          "label": "줄 바꾸기"
+        }
+      ],
+      "label": "사무용 타자기",
+      "role": "hero",
+      "display": [
+        "counter",
+        "table",
+        "shelf"
+      ],
+      "tris": 20124
+    },
+    {
+      "node": "TYPE.composing_stick_brass",
+      "size": [
+        0.2365,
+        0.049,
+        0.0896
+      ],
+      "parts": [
+        "TYPE.composing_stick_brass.knee",
+        "TYPE.composing_stick_brass.lock_screw"
+      ],
+      "clips": [
+        {
+          "name": "TYPE.composing_stick_brass:adjust",
+          "trigger": "click",
+          "label": "조임 나사 풀기"
+        }
+      ],
+      "label": "황동 조판 스틱",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2520
+    },
+    {
+      "node": "TYPE.ink_slab_knife",
+      "size": [
+        0.3009,
+        0.0945,
+        0.22
+      ],
+      "parts": [
+        "TYPE.ink_slab_knife.knife"
+      ],
+      "clips": [
+        {
+          "name": "TYPE.ink_slab_knife:scrape",
+          "trigger": "click",
+          "label": "잉크 긁기"
+        }
+      ],
+      "label": "잉크판과 팔레트 나이프",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 562
+    },
+    {
+      "node": "TYPE.proof_brayer",
+      "size": [
+        0.1643,
+        0.1801,
+        0.1938
+      ],
+      "parts": [
+        "TYPE.proof_brayer.body",
+        "TYPE.proof_brayer.roller"
+      ],
+      "clips": [
+        {
+          "name": "TYPE.proof_brayer:roll",
+          "trigger": "click",
+          "label": "롤러 굴리기"
+        }
+      ],
+      "label": "손 교정 롤러",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1756
+    }
+  ],
+  "feature": "type",
+  "source": "image reference c"
+}

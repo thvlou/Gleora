@@ -1,0 +1,236 @@
+{
+ "web": [
+  {
+   "id": "R406",
+   "name": "WEB sample 1",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R107",
+   "name": "WEB sample 2",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R415",
+   "name": "WEB sample 3",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R114",
+   "name": "WEB sample 4",
+   "url": "https://example.com/",
+   "also": null
+  }
+ ],
+ "ui": [
+  {
+   "id": "R089",
+   "name": "UI sample 1",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R507",
+   "name": "UI sample 2",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R106",
+   "name": "UI sample 3",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R118",
+   "name": "UI sample 4",
+   "url": "https://example.com/",
+   "also": null
+  }
+ ],
+ "graphic": [
+  {
+   "id": "R090",
+   "name": "GRAPHIC sample 1",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R166",
+   "name": "GRAPHIC sample 2",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R402",
+   "name": "GRAPHIC sample 3",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R518",
+   "name": "GRAPHIC sample 4",
+   "url": "https://example.com/",
+   "also": null
+  }
+ ],
+ "type": [
+  {
+   "id": "R350",
+   "name": "TYPE sample 1",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R094",
+   "name": "TYPE sample 2",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R144",
+   "name": "TYPE sample 3",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R441",
+   "name": "TYPE sample 4",
+   "url": "https://example.com/",
+   "also": null
+  }
+ ],
+ "motion": [
+  {
+   "id": "R085",
+   "name": "MOTION sample 1",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R084",
+   "name": "MOTION sample 2",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R055",
+   "name": "MOTION sample 3",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R420",
+   "name": "MOTION sample 4",
+   "url": "https://example.com/",
+   "also": null
+  }
+ ],
+ "photo": [
+  {
+   "id": "R082",
+   "name": "PHOTO sample 1",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R124",
+   "name": "PHOTO sample 2",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R138",
+   "name": "PHOTO sample 3",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R123",
+   "name": "PHOTO sample 4",
+   "url": "https://example.com/",
+   "also": null
+  }
+ ],
+ "color": [
+  {
+   "id": "R061",
+   "name": "COLOR sample 1",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R133",
+   "name": "COLOR sample 2",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R135",
+   "name": "COLOR sample 3",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R423",
+   "name": "COLOR sample 4",
+   "url": "https://example.com/",
+   "also": null
+  }
+ ],
+ "icon": [
+  {
+   "id": "R003",
+   "name": "ICON sample 1",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R091",
+   "name": "ICON sample 2",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R179",
+   "name": "ICON sample 3",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R171",
+   "name": "ICON sample 4",
+   "url": "https://example.com/",
+   "also": null
+  }
+ ],
+ "code": [
+  {
+   "id": "R108",
+   "name": "CODE sample 1",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R416",
+   "name": "CODE sample 2",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R018",
+   "name": "CODE sample 3",
+   "url": "https://example.com/",
+   "also": null
+  },
+  {
+   "id": "R125",
+   "name": "CODE sample 4",
+   "url": "https://example.com/",
+   "also": null
+  }
+ ]
+}

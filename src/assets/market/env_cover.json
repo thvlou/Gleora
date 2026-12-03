@@ -1,0 +1,184 @@
+{
+  "kit": "env_cover",
+  "file": "src/assets/market/env_cover.glb",
+  "bytes": 3558532,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "ENV.cover_desk_lamp",
+      "size": [
+        0.516,
+        1.0296,
+        1.0257
+      ],
+      "parts": [
+        "ENV.cover_desk_lamp.head"
+      ],
+      "clips": [],
+      "label": "큰 법랑 스탠드",
+      "role": "prop",
+      "display": [
+        "table"
+      ],
+      "tris": 2506,
+      "bulb_part": "ENV.cover_desk_lamp.head"
+    },
+    {
+      "node": "ENV.cover_side_table",
+      "size": [
+        0.704,
+        0.744,
+        0.6031
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "빨간 협탁과 레이스",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 4724,
+      "top_z": 0.74
+    },
+    {
+      "node": "ENV.cover_books",
+      "size": [
+        0.2635,
+        0.128,
+        0.1924
+      ],
+      "parts": [
+        "ENV.cover_books.book_0",
+        "ENV.cover_books.book_1",
+        "ENV.cover_books.book_2"
+      ],
+      "clips": [],
+      "label": "헌책 세 권",
+      "role": "prop",
+      "display": [
+        "table",
+        "shelf"
+      ],
+      "tris": 564
+    },
+    {
+      "node": "ENV.cover_vase_branch",
+      "size": [
+        0.6358,
+        0.6546,
+        0.32
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "빙렬 화병과 꽃가지",
+      "role": "prop",
+      "display": [
+        "table",
+        "shelf"
+      ],
+      "tris": 5540
+    },
+    {
+      "node": "ENV.cover_letter",
+      "size": [
+        0.19,
+        0.0587,
+        0.28
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "손편지",
+      "role": "prop",
+      "display": [
+        "table"
+      ],
+      "tris": 792
+    },
+    {
+      "node": "ENV.cover_teapot",
+      "size": [
+        0.3573,
+        0.216,
+        0.196
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "황동 주전자",
+      "role": "prop",
+      "display": [
+        "table",
+        "shelf"
+      ],
+      "tris": 2224
+    },
+    {
+      "node": "ENV.cover_coat_hook",
+      "size": [
+        0.29,
+        0.745,
+        0.29
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "녹슨 옷걸이 윗부분",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 4648
+    },
+    {
+      "node": "ENV.cover_frame",
+      "size": [
+        0.56,
+        0.72,
+        0.046
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "금박 빈 액자",
+      "role": "prop",
+      "display": [
+        "table",
+        "wall"
+      ],
+      "tris": 168
+    },
+    {
+      "node": "ENV.cover_cloth_hanging",
+      "size": [
+        1.05,
+        1.554,
+        0.1599
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "찢어진 얇은 천",
+      "role": "prop",
+      "display": [
+        "hang"
+      ],
+      "tris": 2780,
+      "origin": "top mount"
+    },
+    {
+      "node": "ENV.cover_awning_red",
+      "size": [
+        2.403,
+        0.9352,
+        1.3762
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "빨간 물결 차양 모서리",
+      "role": "prop",
+      "display": [
+        "wall"
+      ],
+      "tris": 3176,
+      "origin": "mount line (top)"
+    }
+  ],
+  "notes": "see assets-src/market/ENV_NOTES.md"
+}

@@ -1,0 +1,2090 @@
+{
+ "note": "레퍼런스 id → 시장 가게(shop)·물건 변형(variant, 키트 노드 이름)·진열 순번(order). tools/build-market-map.mjs 가 만든다. 기존 항목은 바꾸지 않는다.",
+ "items": {
+  "R438": {
+   "shop": "web",
+   "variant": "WEB.handheld_pda",
+   "order": 0
+  },
+  "R440": {
+   "shop": "web",
+   "variant": "WEB.modem_acoustic",
+   "order": 1
+  },
+  "R250": {
+   "shop": "web",
+   "variant": "WEB.phone_rotary",
+   "order": 2
+  },
+  "R225": {
+   "shop": "web",
+   "variant": "WEB.game_pad",
+   "order": 3
+  },
+  "R257": {
+   "shop": "web",
+   "variant": "WEB.cd_drive_external",
+   "order": 4
+  },
+  "R277": {
+   "shop": "web",
+   "variant": "WEB.mouse_ball",
+   "order": 5
+  },
+  "R274": {
+   "shop": "web",
+   "variant": "WEB.trackball",
+   "order": 6
+  },
+  "R226": {
+   "shop": "web",
+   "variant": "WEB.portable_computer",
+   "order": 7
+  },
+  "R245": {
+   "shop": "web",
+   "variant": "WEB.terminal_amber",
+   "order": 8
+  },
+  "R504": {
+   "shop": "web",
+   "variant": "WEB.joystick_beige",
+   "order": 9
+  },
+  "R283": {
+   "shop": "web",
+   "variant": "WEB.trackball",
+   "order": 10
+  },
+  "R222": {
+   "shop": "web",
+   "variant": "WEB.pc_speakers",
+   "order": 11
+  },
+  "R320": {
+   "shop": "web",
+   "variant": "WEB.mouse_ball",
+   "order": 12
+  },
+  "R326": {
+   "shop": "web",
+   "variant": "WEB.web_cam_ball",
+   "order": 13
+  },
+  "R354": {
+   "shop": "web",
+   "variant": "WEB.game_pad",
+   "order": 14
+  },
+  "R337": {
+   "shop": "web",
+   "variant": "WEB.network_hub",
+   "order": 15
+  },
+  "R528": {
+   "shop": "web",
+   "variant": "WEB.teletype_printer",
+   "order": 16
+  },
+  "R358": {
+   "shop": "web",
+   "variant": "WEB.handheld_pda",
+   "order": 17
+  },
+  "R034": {
+   "shop": "web",
+   "variant": "WEB.floppy_box",
+   "order": 18
+  },
+  "R025": {
+   "shop": "web",
+   "variant": "WEB.pc_speakers",
+   "order": 19
+  },
+  "R019": {
+   "shop": "web",
+   "variant": "WEB.phone_rotary",
+   "order": 20
+  },
+  "R010": {
+   "shop": "web",
+   "variant": "WEB.terminal_amber",
+   "order": 21
+  },
+  "R005": {
+   "shop": "web",
+   "variant": "WEB.modem_acoustic",
+   "order": 22
+  },
+  "R114": {
+   "shop": "web",
+   "variant": "WEB.portable_computer",
+   "order": 23
+  },
+  "R147": {
+   "shop": "web",
+   "variant": "WEB.box_modem",
+   "order": 24
+  },
+  "R415": {
+   "shop": "web",
+   "variant": "WEB.floppy_box",
+   "order": 25
+  },
+  "R499": {
+   "shop": "web",
+   "variant": "WEB.teletype_printer",
+   "order": 26
+  },
+  "R404": {
+   "shop": "web",
+   "variant": "WEB.cd_drive_external",
+   "order": 27
+  },
+  "R468": {
+   "shop": "web",
+   "variant": "WEB.small_monitor_green",
+   "order": 28
+  },
+  "R291": {
+   "shop": "web",
+   "variant": "WEB.joystick_beige",
+   "order": 29
+  },
+  "R406": {
+   "shop": "web",
+   "variant": "WEB.box_modem",
+   "order": 30
+  },
+  "R493": {
+   "shop": "web",
+   "variant": "WEB.network_hub",
+   "order": 31
+  },
+  "R265": {
+   "shop": "web",
+   "variant": "WEB.tractor_paper_stack",
+   "order": 32
+  },
+  "R340": {
+   "shop": "web",
+   "variant": "WEB.small_monitor_green",
+   "order": 33
+  },
+  "R394": {
+   "shop": "web",
+   "variant": "WEB.joystick_beige",
+   "order": 34
+  },
+  "R347": {
+   "shop": "web",
+   "variant": "WEB.handheld_pda",
+   "order": 35
+  },
+  "R066": {
+   "shop": "web",
+   "variant": "WEB.web_cam_ball",
+   "order": 36
+  },
+  "R107": {
+   "shop": "web",
+   "variant": "WEB.terminal_amber",
+   "order": 37
+  },
+  "R051": {
+   "shop": "web",
+   "variant": "WEB.portable_computer",
+   "order": 38
+  },
+  "R168": {
+   "shop": "web",
+   "variant": "WEB.phone_rotary",
+   "order": 39
+  },
+  "R169": {
+   "shop": "web",
+   "variant": "WEB.teletype_printer",
+   "order": 40
+  },
+  "R164": {
+   "shop": "web",
+   "variant": "WEB.modem_acoustic",
+   "order": 41
+  },
+  "R161": {
+   "shop": "web",
+   "variant": "WEB.tractor_paper_stack",
+   "order": 42
+  },
+  "R429": {
+   "shop": "ui",
+   "variant": "UI.rotary_dial_box",
+   "order": 0
+  },
+  "R254": {
+   "shop": "ui",
+   "variant": "UI.knife_switch_panel",
+   "order": 1
+  },
+  "R500": {
+   "shop": "ui",
+   "variant": "UI.indicator_lamp_strip",
+   "order": 2
+  },
+  "R287": {
+   "shop": "ui",
+   "variant": "UI.toggle_switch_plate",
+   "order": 3
+  },
+  "R272": {
+   "shop": "ui",
+   "variant": "UI.thumbwheel_set",
+   "order": 4
+  },
+  "R507": {
+   "shop": "ui",
+   "variant": "UI.estop_box",
+   "order": 5
+  },
+  "R523": {
+   "shop": "ui",
+   "variant": "UI.seg_display_board",
+   "order": 6
+  },
+  "R278": {
+   "shop": "ui",
+   "variant": "UI.rotary_cam_switch",
+   "order": 7
+  },
+  "R327": {
+   "shop": "ui",
+   "variant": "UI.joystick_lever",
+   "order": 8
+  },
+  "R336": {
+   "shop": "ui",
+   "variant": "UI.keypad_metal",
+   "order": 9
+  },
+  "R334": {
+   "shop": "ui",
+   "variant": "UI.push_button_box",
+   "order": 10
+  },
+  "R318": {
+   "shop": "ui",
+   "variant": "UI.round_gauge_cluster",
+   "order": 11
+  },
+  "R313": {
+   "shop": "ui",
+   "variant": "UI.patch_bay",
+   "order": 12
+  },
+  "R386": {
+   "shop": "ui",
+   "variant": "UI.slider_mixer",
+   "order": 13
+  },
+  "R384": {
+   "shop": "ui",
+   "variant": "UI.knife_switch_panel",
+   "order": 14
+  },
+  "R027": {
+   "shop": "ui",
+   "variant": "UI.twin_vu_panel",
+   "order": 15
+  },
+  "R089": {
+   "shop": "ui",
+   "variant": "UI.oscilloscope_small",
+   "order": 16
+  },
+  "R088": {
+   "shop": "ui",
+   "variant": "UI.toggle_switch_plate",
+   "order": 17
+  },
+  "R008": {
+   "shop": "ui",
+   "variant": "UI.rotary_dial_box",
+   "order": 18
+  },
+  "R073": {
+   "shop": "ui",
+   "variant": "UI.keypad_metal",
+   "order": 19
+  },
+  "R007": {
+   "shop": "ui",
+   "variant": "UI.meter_panel",
+   "order": 20
+  },
+  "R129": {
+   "shop": "ui",
+   "variant": "UI.pressure_gauge",
+   "order": 21
+  },
+  "R140": {
+   "shop": "ui",
+   "variant": "UI.dial_knob_set",
+   "order": 22
+  },
+  "R139": {
+   "shop": "ui",
+   "variant": "UI.pressure_gauge",
+   "order": 23
+  },
+  "R151": {
+   "shop": "ui",
+   "variant": "UI.slider_mixer",
+   "order": 24
+  },
+  "R150": {
+   "shop": "ui",
+   "variant": "UI.twin_vu_panel",
+   "order": 25
+  },
+  "R118": {
+   "shop": "ui",
+   "variant": "UI.indicator_lamp_strip",
+   "order": 26
+  },
+  "R156": {
+   "shop": "ui",
+   "variant": "UI.meter_panel",
+   "order": 27
+  },
+  "R269": {
+   "shop": "ui",
+   "variant": "UI.rotary_cam_switch",
+   "order": 28
+  },
+  "R490": {
+   "shop": "ui",
+   "variant": "UI.knife_switch_panel",
+   "order": 29
+  },
+  "R218": {
+   "shop": "ui",
+   "variant": "UI.oscilloscope_small",
+   "order": 30
+  },
+  "R263": {
+   "shop": "ui",
+   "variant": "UI.patch_bay",
+   "order": 31
+  },
+  "R262": {
+   "shop": "ui",
+   "variant": "UI.push_button_box",
+   "order": 32
+  },
+  "R342": {
+   "shop": "ui",
+   "variant": "UI.keypad_metal",
+   "order": 33
+  },
+  "R390": {
+   "shop": "ui",
+   "variant": "UI.meter_panel",
+   "order": 34
+  },
+  "R264": {
+   "shop": "ui",
+   "variant": "UI.joystick_lever",
+   "order": 35
+  },
+  "R397": {
+   "shop": "ui",
+   "variant": "UI.push_button_box",
+   "order": 36
+  },
+  "R044": {
+   "shop": "ui",
+   "variant": "UI.estop_box",
+   "order": 37
+  },
+  "R373": {
+   "shop": "ui",
+   "variant": "UI.seg_display_board",
+   "order": 38
+  },
+  "R372": {
+   "shop": "ui",
+   "variant": "UI.pressure_gauge",
+   "order": 39
+  },
+  "R048": {
+   "shop": "ui",
+   "variant": "UI.oscilloscope_small",
+   "order": 40
+  },
+  "R062": {
+   "shop": "ui",
+   "variant": "UI.thumbwheel_set",
+   "order": 41
+  },
+  "R054": {
+   "shop": "ui",
+   "variant": "UI.toggle_switch_plate",
+   "order": 42
+  },
+  "R106": {
+   "shop": "ui",
+   "variant": "UI.dial_knob_set",
+   "order": 43
+  },
+  "R452": {
+   "shop": "ui",
+   "variant": "UI.joystick_lever",
+   "order": 44
+  },
+  "R433": {
+   "shop": "ui",
+   "variant": "UI.patch_bay",
+   "order": 45
+  },
+  "R421": {
+   "shop": "ui",
+   "variant": "UI.round_gauge_cluster",
+   "order": 46
+  },
+  "R456": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.light_box",
+   "order": 0
+  },
+  "R444": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.postcard_rack_small",
+   "order": 1
+  },
+  "R425": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.curve_ruler_set",
+   "order": 2
+  },
+  "R458": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.sticker_sheet_tin",
+   "order": 3
+  },
+  "R449": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.riso_drum",
+   "order": 4
+  },
+  "R276": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.ink_roller_tray",
+   "order": 5
+  },
+  "R227": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.poster_framed",
+   "order": 6
+  },
+  "R246": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.comb_binder",
+   "order": 7
+  },
+  "R513": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.zine_bundle",
+   "order": 8
+  },
+  "R275": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.poster_roll",
+   "order": 9
+  },
+  "R235": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.paper_ream",
+   "order": 10
+  },
+  "R512": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.screen_frame",
+   "order": 11
+  },
+  "R511": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.cutting_mat_set",
+   "order": 12
+  },
+  "R271": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.riso_drum",
+   "order": 13
+  },
+  "R508": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.portfolio_case",
+   "order": 14
+  },
+  "R228": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.light_box",
+   "order": 15
+  },
+  "R519": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.paper_cutter",
+   "order": 16
+  },
+  "R518": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.hole_punch_heavy",
+   "order": 17
+  },
+  "R289": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.book_stack_design",
+   "order": 18
+  },
+  "R331": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.halftone_film_stack",
+   "order": 19
+  },
+  "R355": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.squeegee_pair",
+   "order": 20
+  },
+  "R356": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.ink_roller_tray",
+   "order": 21
+  },
+  "R319": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.printing_plate",
+   "order": 22
+  },
+  "R302": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.proof_press",
+   "order": 23
+  },
+  "R353": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.halftone_film_stack",
+   "order": 24
+  },
+  "R352": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.long_stapler",
+   "order": 25
+  },
+  "R338": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.sticker_sheet_tin",
+   "order": 26
+  },
+  "R388": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.halftone_film_stack",
+   "order": 27
+  },
+  "R389": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.postcard_rack_small",
+   "order": 28
+  },
+  "R090": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.proof_press",
+   "order": 29
+  },
+  "R087": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.long_stapler",
+   "order": 30
+  },
+  "R033": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.hole_punch_heavy",
+   "order": 31
+  },
+  "R022": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.screen_frame",
+   "order": 32
+  },
+  "R099": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.printing_plate",
+   "order": 33
+  },
+  "R072": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.squeegee_pair",
+   "order": 34
+  },
+  "R014": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.zine_bundle",
+   "order": 35
+  },
+  "R015": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.paper_cutter",
+   "order": 36
+  },
+  "R001": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.cutting_mat_set",
+   "order": 37
+  },
+  "R117": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.curve_ruler_set",
+   "order": 38
+  },
+  "R116": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.newspaper_stack",
+   "order": 39
+  },
+  "R115": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.paper_cutter",
+   "order": 40
+  },
+  "R141": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.mockup_box",
+   "order": 41
+  },
+  "R121": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.screen_frame",
+   "order": 42
+  },
+  "R137": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.portfolio_case",
+   "order": 43
+  },
+  "R136": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.zine_bundle",
+   "order": 44
+  },
+  "R154": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.spray_cans",
+   "order": 45
+  },
+  "R132": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.newspaper_stack",
+   "order": 46
+  },
+  "R483": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.sticker_sheet_tin",
+   "order": 47
+  },
+  "R482": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.poster_tube_strap",
+   "order": 48
+  },
+  "R485": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.printing_plate",
+   "order": 49
+  },
+  "R417": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.paper_ream",
+   "order": 50
+  },
+  "R489": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.light_box",
+   "order": 51
+  },
+  "R400": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.poster_roll",
+   "order": 52
+  },
+  "R402": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.poster_framed",
+   "order": 53
+  },
+  "R419": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.comb_binder",
+   "order": 54
+  },
+  "R475": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.cutting_mat_set",
+   "order": 55
+  },
+  "R407": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.mockup_box",
+   "order": 56
+  },
+  "R497": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.book_stack_design",
+   "order": 57
+  },
+  "R495": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.poster_tube_strap",
+   "order": 58
+  },
+  "R460": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.proof_press",
+   "order": 59
+  },
+  "R261": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.poster_framed",
+   "order": 60
+  },
+  "R399": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.spray_cans",
+   "order": 61
+  },
+  "R398": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.portfolio_case",
+   "order": 62
+  },
+  "R043": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.newspaper_stack",
+   "order": 63
+  },
+  "R377": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.squeegee_pair",
+   "order": 64
+  },
+  "R047": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.poster_roll",
+   "order": 65
+  },
+  "R068": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.riso_drum",
+   "order": 66
+  },
+  "R166": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.postcard_rack_small",
+   "order": 67
+  },
+  "R191": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.ink_roller_tray",
+   "order": 68
+  },
+  "R431": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.spray_cans",
+   "order": 69
+  },
+  "R432": {
+   "shop": "graphic",
+   "variant": "GRAPHIC.book_stack_design",
+   "order": 70
+  },
+  "R436": {
+   "shop": "type",
+   "variant": "TYPE.typewriter_portable",
+   "order": 0
+  },
+  "R427": {
+   "shop": "type",
+   "variant": "TYPE.embossing_seal",
+   "order": 1
+  },
+  "R447": {
+   "shop": "type",
+   "variant": "TYPE.composing_stick_brass",
+   "order": 2
+  },
+  "R441": {
+   "shop": "type",
+   "variant": "TYPE.pencil_cup",
+   "order": 3
+  },
+  "R443": {
+   "shop": "type",
+   "variant": "TYPE.calligraphy_set",
+   "order": 4
+  },
+  "R442": {
+   "shop": "type",
+   "variant": "TYPE.wood_type_letter_A",
+   "order": 5
+  },
+  "R428": {
+   "shop": "type",
+   "variant": "TYPE.platen_press_small",
+   "order": 6
+  },
+  "R251": {
+   "shop": "type",
+   "variant": "TYPE.fountain_pen_case",
+   "order": 7
+  },
+  "R252": {
+   "shop": "type",
+   "variant": "TYPE.nib_holder_tray",
+   "order": 8
+  },
+  "R253": {
+   "shop": "type",
+   "variant": "TYPE.label_maker",
+   "order": 9
+  },
+  "R255": {
+   "shop": "type",
+   "variant": "TYPE.sealing_wax_set",
+   "order": 10
+  },
+  "R258": {
+   "shop": "type",
+   "variant": "TYPE.quoin_key_set",
+   "order": 11
+  },
+  "R221": {
+   "shop": "type",
+   "variant": "TYPE.ornament_card_stack",
+   "order": 12
+  },
+  "R285": {
+   "shop": "type",
+   "variant": "TYPE.ink_pad_tin",
+   "order": 13
+  },
+  "R220": {
+   "shop": "type",
+   "variant": "TYPE.office_typewriter",
+   "order": 14
+  },
+  "R510": {
+   "shop": "type",
+   "variant": "TYPE.specimen_book",
+   "order": 15
+  },
+  "R270": {
+   "shop": "type",
+   "variant": "TYPE.linen_tester",
+   "order": 16
+  },
+  "R517": {
+   "shop": "type",
+   "variant": "TYPE.rubber_stamp_set",
+   "order": 17
+  },
+  "R515": {
+   "shop": "type",
+   "variant": "TYPE.drafting_set_case",
+   "order": 18
+  },
+  "R514": {
+   "shop": "type",
+   "variant": "TYPE.rubber_stamp_set",
+   "order": 19
+  },
+  "R322": {
+   "shop": "type",
+   "variant": "TYPE.wood_type_letter_R",
+   "order": 20
+  },
+  "R324": {
+   "shop": "type",
+   "variant": "TYPE.metal_sort_tray",
+   "order": 21
+  },
+  "R325": {
+   "shop": "type",
+   "variant": "TYPE.ornament_card_stack",
+   "order": 22
+  },
+  "R307": {
+   "shop": "type",
+   "variant": "TYPE.typewriter_portable",
+   "order": 23
+  },
+  "R328": {
+   "shop": "type",
+   "variant": "TYPE.stencil_letters",
+   "order": 24
+  },
+  "R350": {
+   "shop": "type",
+   "variant": "TYPE.specimen_book",
+   "order": 25
+  },
+  "R310": {
+   "shop": "type",
+   "variant": "TYPE.proof_brayer",
+   "order": 26
+  },
+  "R312": {
+   "shop": "type",
+   "variant": "TYPE.fountain_pen_case",
+   "order": 27
+  },
+  "R093": {
+   "shop": "type",
+   "variant": "TYPE.numbering_machine",
+   "order": 28
+  },
+  "R096": {
+   "shop": "type",
+   "variant": "TYPE.galley_tray",
+   "order": 29
+  },
+  "R037": {
+   "shop": "type",
+   "variant": "TYPE.date_stamp",
+   "order": 30
+  },
+  "R383": {
+   "shop": "type",
+   "variant": "TYPE.wood_type_letter_A",
+   "order": 31
+  },
+  "R094": {
+   "shop": "type",
+   "variant": "TYPE.ink_pad_tin",
+   "order": 32
+  },
+  "R095": {
+   "shop": "type",
+   "variant": "TYPE.lead_type_bundle",
+   "order": 33
+  },
+  "R080": {
+   "shop": "type",
+   "variant": "TYPE.wood_type_ampersand",
+   "order": 34
+  },
+  "R023": {
+   "shop": "type",
+   "variant": "TYPE.composing_stick",
+   "order": 35
+  },
+  "R021": {
+   "shop": "type",
+   "variant": "TYPE.composing_stick_brass",
+   "order": 36
+  },
+  "R020": {
+   "shop": "type",
+   "variant": "TYPE.embossing_seal",
+   "order": 37
+  },
+  "R071": {
+   "shop": "type",
+   "variant": "TYPE.label_maker",
+   "order": 38
+  },
+  "R009": {
+   "shop": "type",
+   "variant": "TYPE.platen_press_small",
+   "order": 39
+  },
+  "R012": {
+   "shop": "type",
+   "variant": "TYPE.drafting_set_case",
+   "order": 40
+  },
+  "R074": {
+   "shop": "type",
+   "variant": "TYPE.metal_sort_tray",
+   "order": 41
+  },
+  "R075": {
+   "shop": "type",
+   "variant": "TYPE.nib_holder_tray",
+   "order": 42
+  },
+  "R029": {
+   "shop": "type",
+   "variant": "TYPE.chase_lockup",
+   "order": 43
+  },
+  "R017": {
+   "shop": "type",
+   "variant": "TYPE.ribbon_tins",
+   "order": 44
+  },
+  "R128": {
+   "shop": "type",
+   "variant": "TYPE.wood_type_letter_G",
+   "order": 45
+  },
+  "R111": {
+   "shop": "type",
+   "variant": "TYPE.composing_stick",
+   "order": 46
+  },
+  "R110": {
+   "shop": "type",
+   "variant": "TYPE.typewriter_portable",
+   "order": 47
+  },
+  "R122": {
+   "shop": "type",
+   "variant": "TYPE.type_case_drawer",
+   "order": 48
+  },
+  "R144": {
+   "shop": "type",
+   "variant": "TYPE.letter_scale",
+   "order": 49
+  },
+  "R119": {
+   "shop": "type",
+   "variant": "TYPE.date_stamp",
+   "order": 50
+  },
+  "R134": {
+   "shop": "type",
+   "variant": "TYPE.quoin_key_set",
+   "order": 51
+  },
+  "R157": {
+   "shop": "type",
+   "variant": "TYPE.wood_type_numeral_7",
+   "order": 52
+  },
+  "R127": {
+   "shop": "type",
+   "variant": "TYPE.pencil_cup",
+   "order": 53
+  },
+  "R414": {
+   "shop": "type",
+   "variant": "TYPE.linen_tester",
+   "order": 54
+  },
+  "R412": {
+   "shop": "type",
+   "variant": "TYPE.date_stamp",
+   "order": 55
+  },
+  "R413": {
+   "shop": "type",
+   "variant": "TYPE.calligraphy_set",
+   "order": 56
+  },
+  "R410": {
+   "shop": "type",
+   "variant": "TYPE.label_maker",
+   "order": 57
+  },
+  "R411": {
+   "shop": "type",
+   "variant": "TYPE.sealing_wax_set",
+   "order": 58
+  },
+  "R294": {
+   "shop": "type",
+   "variant": "TYPE.office_typewriter",
+   "order": 59
+  },
+  "R295": {
+   "shop": "type",
+   "variant": "TYPE.ornament_card_stack",
+   "order": 60
+  },
+  "R469": {
+   "shop": "type",
+   "variant": "TYPE.rubber_stamp_set",
+   "order": 61
+  },
+  "R496": {
+   "shop": "type",
+   "variant": "TYPE.ribbon_tins",
+   "order": 62
+  },
+  "R470": {
+   "shop": "type",
+   "variant": "TYPE.composing_stick",
+   "order": 63
+  },
+  "R494": {
+   "shop": "type",
+   "variant": "TYPE.stencil_letters",
+   "order": 64
+  },
+  "R465": {
+   "shop": "type",
+   "variant": "TYPE.specimen_book",
+   "order": 65
+  },
+  "R492": {
+   "shop": "type",
+   "variant": "TYPE.proof_brayer",
+   "order": 66
+  },
+  "R473": {
+   "shop": "type",
+   "variant": "TYPE.ink_slab_knife",
+   "order": 67
+  },
+  "R462": {
+   "shop": "type",
+   "variant": "TYPE.fountain_pen_case",
+   "order": 68
+  },
+  "R219": {
+   "shop": "type",
+   "variant": "TYPE.office_typewriter",
+   "order": 69
+  },
+  "R214": {
+   "shop": "type",
+   "variant": "TYPE.lead_type_bundle",
+   "order": 70
+  },
+  "R209": {
+   "shop": "type",
+   "variant": "TYPE.proof_brayer",
+   "order": 71
+  },
+  "R393": {
+   "shop": "type",
+   "variant": "TYPE.calligraphy_set",
+   "order": 72
+  },
+  "R208": {
+   "shop": "type",
+   "variant": "TYPE.fountain_pen_case",
+   "order": 73
+  },
+  "R531": {
+   "shop": "type",
+   "variant": "TYPE.numbering_machine",
+   "order": 74
+  },
+  "R530": {
+   "shop": "type",
+   "variant": "TYPE.galley_tray",
+   "order": 75
+  },
+  "R210": {
+   "shop": "type",
+   "variant": "TYPE.stencil_letters",
+   "order": 76
+  },
+  "R206": {
+   "shop": "type",
+   "variant": "TYPE.chase_lockup",
+   "order": 77
+  },
+  "R211": {
+   "shop": "type",
+   "variant": "TYPE.wood_type_numeral_7",
+   "order": 78
+  },
+  "R205": {
+   "shop": "type",
+   "variant": "TYPE.ink_slab_knife",
+   "order": 79
+  },
+  "R532": {
+   "shop": "type",
+   "variant": "TYPE.ribbon_tins",
+   "order": 80
+  },
+  "R212": {
+   "shop": "type",
+   "variant": "TYPE.letter_scale",
+   "order": 81
+  },
+  "R213": {
+   "shop": "type",
+   "variant": "TYPE.rubber_stamp_set",
+   "order": 82
+  },
+  "R203": {
+   "shop": "type",
+   "variant": "TYPE.numbering_machine",
+   "order": 83
+  },
+  "R041": {
+   "shop": "type",
+   "variant": "TYPE.ink_slab_knife",
+   "order": 84
+  },
+  "R366": {
+   "shop": "type",
+   "variant": "TYPE.quoin_key_set",
+   "order": 85
+  },
+  "R367": {
+   "shop": "type",
+   "variant": "TYPE.wood_type_ampersand",
+   "order": 86
+  },
+  "R042": {
+   "shop": "type",
+   "variant": "TYPE.pencil_cup",
+   "order": 87
+  },
+  "R375": {
+   "shop": "type",
+   "variant": "TYPE.wood_type_letter_G",
+   "order": 88
+  },
+  "R374": {
+   "shop": "type",
+   "variant": "TYPE.platen_press_small",
+   "order": 89
+  },
+  "R363": {
+   "shop": "type",
+   "variant": "TYPE.composing_stick_brass",
+   "order": 90
+  },
+  "R049": {
+   "shop": "type",
+   "variant": "TYPE.nib_holder_tray",
+   "order": 91
+  },
+  "R370": {
+   "shop": "type",
+   "variant": "TYPE.wood_type_letter_R",
+   "order": 92
+  },
+  "R058": {
+   "shop": "type",
+   "variant": "TYPE.lead_type_bundle",
+   "order": 93
+  },
+  "R059": {
+   "shop": "type",
+   "variant": "TYPE.type_case_drawer",
+   "order": 94
+  },
+  "R056": {
+   "shop": "type",
+   "variant": "TYPE.wood_type_letter_G",
+   "order": 95
+  },
+  "R064": {
+   "shop": "type",
+   "variant": "TYPE.pencil_cup",
+   "order": 96
+  },
+  "R177": {
+   "shop": "type",
+   "variant": "TYPE.date_stamp",
+   "order": 97
+  },
+  "R176": {
+   "shop": "type",
+   "variant": "TYPE.sealing_wax_set",
+   "order": 98
+  },
+  "R050": {
+   "shop": "type",
+   "variant": "TYPE.linen_tester",
+   "order": 99
+  },
+  "R101": {
+   "shop": "type",
+   "variant": "TYPE.letter_scale",
+   "order": 100
+  },
+  "R178": {
+   "shop": "type",
+   "variant": "TYPE.galley_tray",
+   "order": 101
+  },
+  "R184": {
+   "shop": "type",
+   "variant": "TYPE.wood_type_ampersand",
+   "order": 102
+  },
+  "R187": {
+   "shop": "type",
+   "variant": "TYPE.chase_lockup",
+   "order": 103
+  },
+  "R196": {
+   "shop": "type",
+   "variant": "TYPE.embossing_seal",
+   "order": 104
+  },
+  "R181": {
+   "shop": "type",
+   "variant": "TYPE.wood_type_letter_A",
+   "order": 105
+  },
+  "R195": {
+   "shop": "type",
+   "variant": "TYPE.metal_sort_tray",
+   "order": 106
+  },
+  "R165": {
+   "shop": "type",
+   "variant": "TYPE.ink_pad_tin",
+   "order": 107
+  },
+  "R182": {
+   "shop": "type",
+   "variant": "TYPE.wood_type_numeral_7",
+   "order": 108
+  },
+  "R194": {
+   "shop": "type",
+   "variant": "TYPE.type_case_drawer",
+   "order": 109
+  },
+  "R183": {
+   "shop": "type",
+   "variant": "TYPE.wood_type_letter_R",
+   "order": 110
+  },
+  "R192": {
+   "shop": "type",
+   "variant": "TYPE.drafting_set_case",
+   "order": 111
+  },
+  "R420": {
+   "shop": "motion",
+   "variant": "MOTION.film_reel_large",
+   "order": 0
+  },
+  "R426": {
+   "shop": "motion",
+   "variant": "MOTION.clapperboard",
+   "order": 1
+  },
+  "R231": {
+   "shop": "motion",
+   "variant": "MOTION.crank_camera",
+   "order": 2
+  },
+  "R259": {
+   "shop": "motion",
+   "variant": "MOTION.zoetrope",
+   "order": 3
+  },
+  "R521": {
+   "shop": "motion",
+   "variant": "MOTION.video_tape",
+   "order": 4
+  },
+  "R330": {
+   "shop": "motion",
+   "variant": "MOTION.film_viewer",
+   "order": 5
+  },
+  "R085": {
+   "shop": "motion",
+   "variant": "MOTION.splicer",
+   "order": 6
+  },
+  "R035": {
+   "shop": "motion",
+   "variant": "MOTION.director_finder",
+   "order": 7
+  },
+  "R385": {
+   "shop": "motion",
+   "variant": "MOTION.projector_8mm",
+   "order": 8
+  },
+  "R084": {
+   "shop": "motion",
+   "variant": "MOTION.rewind_bench",
+   "order": 9
+  },
+  "R380": {
+   "shop": "motion",
+   "variant": "MOTION.camcorder_compact",
+   "order": 10
+  },
+  "R381": {
+   "shop": "motion",
+   "variant": "MOTION.projector_8mm",
+   "order": 11
+  },
+  "R098": {
+   "shop": "motion",
+   "variant": "MOTION.lens_turret",
+   "order": 12
+  },
+  "R013": {
+   "shop": "motion",
+   "variant": "MOTION.fresnel_spot",
+   "order": 13
+  },
+  "R077": {
+   "shop": "motion",
+   "variant": "MOTION.video_tape",
+   "order": 14
+  },
+  "R143": {
+   "shop": "motion",
+   "variant": "MOTION.director_finder",
+   "order": 15
+  },
+  "R480": {
+   "shop": "motion",
+   "variant": "MOTION.flipbook",
+   "order": 16
+  },
+  "R484": {
+   "shop": "motion",
+   "variant": "MOTION.clapperboard",
+   "order": 17
+  },
+  "R408": {
+   "shop": "motion",
+   "variant": "MOTION.film_reel_large",
+   "order": 18
+  },
+  "R488": {
+   "shop": "motion",
+   "variant": "MOTION.camcorder_compact",
+   "order": 19
+  },
+  "R268": {
+   "shop": "motion",
+   "variant": "MOTION.film_can_stack",
+   "order": 20
+  },
+  "R471": {
+   "shop": "motion",
+   "variant": "MOTION.rewind_bench",
+   "order": 21
+  },
+  "R463": {
+   "shop": "motion",
+   "variant": "MOTION.lens_turret",
+   "order": 22
+  },
+  "R341": {
+   "shop": "motion",
+   "variant": "MOTION.clapperboard",
+   "order": 23
+  },
+  "R533": {
+   "shop": "motion",
+   "variant": "MOTION.splicer",
+   "order": 24
+  },
+  "R371": {
+   "shop": "motion",
+   "variant": "MOTION.projector_8mm",
+   "order": 25
+  },
+  "R172": {
+   "shop": "motion",
+   "variant": "MOTION.film_can_stack",
+   "order": 26
+  },
+  "R065": {
+   "shop": "motion",
+   "variant": "MOTION.flipbook",
+   "order": 27
+  },
+  "R055": {
+   "shop": "motion",
+   "variant": "MOTION.crank_camera",
+   "order": 28
+  },
+  "R186": {
+   "shop": "motion",
+   "variant": "MOTION.zoetrope",
+   "order": 29
+  },
+  "R167": {
+   "shop": "motion",
+   "variant": "MOTION.camcorder_compact",
+   "order": 30
+  },
+  "R163": {
+   "shop": "motion",
+   "variant": "MOTION.fresnel_spot",
+   "order": 31
+  },
+  "R190": {
+   "shop": "motion",
+   "variant": "MOTION.film_viewer",
+   "order": 32
+  },
+  "R439": {
+   "shop": "photo",
+   "variant": "PHOTO.picture_frame_gilt",
+   "order": 0
+  },
+  "R455": {
+   "shop": "photo",
+   "variant": "PHOTO.instant_camera",
+   "order": 1
+  },
+  "R243": {
+   "shop": "photo",
+   "variant": "PHOTO.light_meter",
+   "order": 2
+  },
+  "R286": {
+   "shop": "photo",
+   "variant": "PHOTO.enlarger",
+   "order": 3
+  },
+  "R505": {
+   "shop": "photo",
+   "variant": "PHOTO.folding_bellows",
+   "order": 4
+  },
+  "R273": {
+   "shop": "photo",
+   "variant": "PHOTO.twin_lens",
+   "order": 5
+  },
+  "R506": {
+   "shop": "photo",
+   "variant": "PHOTO.slide_mount_stack",
+   "order": 6
+  },
+  "R238": {
+   "shop": "photo",
+   "variant": "PHOTO.dev_tank",
+   "order": 7
+  },
+  "R249": {
+   "shop": "photo",
+   "variant": "PHOTO.slide_projector",
+   "order": 8
+  },
+  "R248": {
+   "shop": "photo",
+   "variant": "PHOTO.contact_sheet",
+   "order": 9
+  },
+  "R321": {
+   "shop": "photo",
+   "variant": "PHOTO.loupe",
+   "order": 10
+  },
+  "R279": {
+   "shop": "photo",
+   "variant": "PHOTO.flash_bulb_unit",
+   "order": 11
+  },
+  "R288": {
+   "shop": "photo",
+   "variant": "PHOTO.box_camera",
+   "order": 12
+  },
+  "R306": {
+   "shop": "photo",
+   "variant": "PHOTO.film_canister",
+   "order": 13
+  },
+  "R357": {
+   "shop": "photo",
+   "variant": "PHOTO.film_box",
+   "order": 14
+  },
+  "R304": {
+   "shop": "photo",
+   "variant": "PHOTO.lens_standard",
+   "order": 15
+  },
+  "R301": {
+   "shop": "photo",
+   "variant": "PHOTO.film_reel_tin",
+   "order": 16
+  },
+  "R308": {
+   "shop": "photo",
+   "variant": "PHOTO.field_camera",
+   "order": 17
+  },
+  "R309": {
+   "shop": "photo",
+   "variant": "PHOTO.light_meter",
+   "order": 18
+  },
+  "R316": {
+   "shop": "photo",
+   "variant": "PHOTO.field_camera",
+   "order": 19
+  },
+  "R097": {
+   "shop": "photo",
+   "variant": "PHOTO.slide_mount_stack",
+   "order": 20
+  },
+  "R082": {
+   "shop": "photo",
+   "variant": "PHOTO.film_box",
+   "order": 21
+  },
+  "R038": {
+   "shop": "photo",
+   "variant": "PHOTO.box_camera",
+   "order": 22
+  },
+  "R011": {
+   "shop": "photo",
+   "variant": "PHOTO.lens_tele",
+   "order": 23
+  },
+  "R028": {
+   "shop": "photo",
+   "variant": "PHOTO.instant_camera",
+   "order": 24
+  },
+  "R158": {
+   "shop": "photo",
+   "variant": "PHOTO.film_canister",
+   "order": 25
+  },
+  "R138": {
+   "shop": "photo",
+   "variant": "PHOTO.film_reel_tin",
+   "order": 26
+  },
+  "R153": {
+   "shop": "photo",
+   "variant": "PHOTO.rangefinder",
+   "order": 27
+  },
+  "R123": {
+   "shop": "photo",
+   "variant": "PHOTO.darkroom_timer",
+   "order": 28
+  },
+  "R146": {
+   "shop": "photo",
+   "variant": "PHOTO.lens_standard",
+   "order": 29
+  },
+  "R124": {
+   "shop": "photo",
+   "variant": "PHOTO.slr",
+   "order": 30
+  },
+  "R155": {
+   "shop": "photo",
+   "variant": "PHOTO.folding_bellows",
+   "order": 31
+  },
+  "R481": {
+   "shop": "photo",
+   "variant": "PHOTO.stereo_viewer",
+   "order": 32
+  },
+  "R486": {
+   "shop": "photo",
+   "variant": "PHOTO.tripod_mini",
+   "order": 33
+  },
+  "R476": {
+   "shop": "photo",
+   "variant": "PHOTO.stereo_viewer",
+   "order": 34
+  },
+  "R477": {
+   "shop": "photo",
+   "variant": "PHOTO.picture_frame_gilt",
+   "order": 35
+  },
+  "R298": {
+   "shop": "photo",
+   "variant": "PHOTO.loupe",
+   "order": 36
+  },
+  "R217": {
+   "shop": "photo",
+   "variant": "PHOTO.rangefinder",
+   "order": 37
+  },
+  "R345": {
+   "shop": "photo",
+   "variant": "PHOTO.slide_projector",
+   "order": 38
+  },
+  "R379": {
+   "shop": "photo",
+   "variant": "PHOTO.contact_sheet",
+   "order": 39
+  },
+  "R378": {
+   "shop": "photo",
+   "variant": "PHOTO.enlarger",
+   "order": 40
+  },
+  "R045": {
+   "shop": "photo",
+   "variant": "PHOTO.twin_lens",
+   "order": 41
+  },
+  "R067": {
+   "shop": "photo",
+   "variant": "PHOTO.lens_tele",
+   "order": 42
+  },
+  "R162": {
+   "shop": "photo",
+   "variant": "PHOTO.slr",
+   "order": 43
+  },
+  "R430": {
+   "shop": "photo",
+   "variant": "PHOTO.tripod_mini",
+   "order": 44
+  },
+  "R435": {
+   "shop": "photo",
+   "variant": "PHOTO.flash_bulb_unit",
+   "order": 45
+  },
+  "R284": {
+   "shop": "color",
+   "variant": "COLOR.roller_tray",
+   "order": 0
+  },
+  "R280": {
+   "shop": "color",
+   "variant": "COLOR.paint_tube_tin",
+   "order": 1
+  },
+  "R339": {
+   "shop": "color",
+   "variant": "COLOR.prism_box",
+   "order": 2
+  },
+  "R002": {
+   "shop": "color",
+   "variant": "COLOR.watercolour_box",
+   "order": 3
+  },
+  "R142": {
+   "shop": "color",
+   "variant": "COLOR.colour_wheel_card",
+   "order": 4
+  },
+  "R120": {
+   "shop": "color",
+   "variant": "COLOR.mortar_pestle",
+   "order": 5
+  },
+  "R135": {
+   "shop": "color",
+   "variant": "COLOR.bench_scale",
+   "order": 6
+  },
+  "R131": {
+   "shop": "color",
+   "variant": "COLOR.colour_cube_small",
+   "order": 7
+  },
+  "R133": {
+   "shop": "color",
+   "variant": "COLOR.filter_wallet",
+   "order": 8
+  },
+  "R472": {
+   "shop": "color",
+   "variant": "COLOR.brush_roll",
+   "order": 9
+  },
+  "R299": {
+   "shop": "color",
+   "variant": "COLOR.filter_wallet",
+   "order": 10
+  },
+  "R391": {
+   "shop": "color",
+   "variant": "COLOR.paint_tube_tin",
+   "order": 11
+  },
+  "R266": {
+   "shop": "color",
+   "variant": "COLOR.swatch_fan",
+   "order": 12
+  },
+  "R061": {
+   "shop": "color",
+   "variant": "COLOR.chalk_box",
+   "order": 13
+  },
+  "R185": {
+   "shop": "color",
+   "variant": "COLOR.colour_cube_small",
+   "order": 14
+  },
+  "R423": {
+   "shop": "color",
+   "variant": "COLOR.dye_bottles",
+   "order": 15
+  },
+  "R422": {
+   "shop": "color",
+   "variant": "COLOR.colour_wheel_card",
+   "order": 16
+  },
+  "R450": {
+   "shop": "color",
+   "variant": "COLOR.watercolour_box",
+   "order": 17
+  },
+  "R451": {
+   "shop": "color",
+   "variant": "COLOR.pigment_jar_set",
+   "order": 18
+  },
+  "R230": {
+   "shop": "icon",
+   "variant": "ICON.cast_iron_hand",
+   "order": 0
+  },
+  "R502": {
+   "shop": "icon",
+   "variant": "ICON.stencil_kit",
+   "order": 1
+  },
+  "R234": {
+   "shop": "icon",
+   "variant": "ICON.symbol_tiles_box",
+   "order": 2
+  },
+  "R229": {
+   "shop": "icon",
+   "variant": "ICON.badge_board",
+   "order": 3
+  },
+  "R332": {
+   "shop": "icon",
+   "variant": "ICON.metal_arrow",
+   "order": 4
+  },
+  "R359": {
+   "shop": "icon",
+   "variant": "ICON.pictogram_plate_exit",
+   "order": 5
+  },
+  "R315": {
+   "shop": "icon",
+   "variant": "ICON.neon_arrow",
+   "order": 6
+  },
+  "R091": {
+   "shop": "icon",
+   "variant": "ICON.pictogram_lightbox",
+   "order": 7
+  },
+  "R036": {
+   "shop": "icon",
+   "variant": "ICON.number_plate_tin",
+   "order": 8
+  },
+  "R032": {
+   "shop": "icon",
+   "variant": "ICON.direction_sign_post",
+   "order": 9
+  },
+  "R003": {
+   "shop": "icon",
+   "variant": "ICON.sign_bracket",
+   "order": 10
+  },
+  "R498": {
+   "shop": "icon",
+   "variant": "ICON.door_number_set",
+   "order": 11
+  },
+  "R297": {
+   "shop": "icon",
+   "variant": "ICON.pictogram_plate_exit",
+   "order": 12
+  },
+  "R290": {
+   "shop": "icon",
+   "variant": "ICON.warning_triangle",
+   "order": 13
+  },
+  "R207": {
+   "shop": "icon",
+   "variant": "ICON.metal_arrow",
+   "order": 14
+  },
+  "R396": {
+   "shop": "icon",
+   "variant": "ICON.symbol_tiles_box",
+   "order": 15
+  },
+  "R348": {
+   "shop": "icon",
+   "variant": "ICON.number_plate_tin",
+   "order": 16
+  },
+  "R171": {
+   "shop": "icon",
+   "variant": "ICON.enamel_badge_round",
+   "order": 17
+  },
+  "R052": {
+   "shop": "icon",
+   "variant": "ICON.stencil_kit",
+   "order": 18
+  },
+  "R179": {
+   "shop": "icon",
+   "variant": "ICON.badge_board",
+   "order": 19
+  },
+  "R180": {
+   "shop": "icon",
+   "variant": "ICON.cast_iron_hand",
+   "order": 20
+  },
+  "R233": {
+   "shop": "code",
+   "variant": "CODE.cable_coil_av",
+   "order": 0
+  },
+  "R242": {
+   "shop": "code",
+   "variant": "CODE.crt_monitor",
+   "order": 1
+  },
+  "R240": {
+   "shop": "code",
+   "variant": "CODE.toggle_box",
+   "order": 2
+  },
+  "R223": {
+   "shop": "code",
+   "variant": "CODE.game_cartridge",
+   "order": 3
+  },
+  "R282": {
+   "shop": "code",
+   "variant": "CODE.circuit_board",
+   "order": 4
+  },
+  "R525": {
+   "shop": "code",
+   "variant": "CODE.microwave",
+   "order": 5
+  },
+  "R529": {
+   "shop": "code",
+   "variant": "CODE.handheld_console",
+   "order": 6
+  },
+  "R329": {
+   "shop": "code",
+   "variant": "CODE.handheld_radio",
+   "order": 7
+  },
+  "R317": {
+   "shop": "code",
+   "variant": "CODE.tube_radio",
+   "order": 8
+  },
+  "R387": {
+   "shop": "code",
+   "variant": "CODE.ram_stick",
+   "order": 9
+  },
+  "R030": {
+   "shop": "code",
+   "variant": "CODE.camcorder",
+   "order": 10
+  },
+  "R026": {
+   "shop": "code",
+   "variant": "CODE.audio_cassette",
+   "order": 11
+  },
+  "R031": {
+   "shop": "code",
+   "variant": "CODE.power_adapter",
+   "order": 12
+  },
+  "R018": {
+   "shop": "code",
+   "variant": "CODE.soldering_iron",
+   "order": 13
+  },
+  "R145": {
+   "shop": "code",
+   "variant": "CODE.desktop_case",
+   "order": 14
+  },
+  "R125": {
+   "shop": "code",
+   "variant": "CODE.cassette_deck",
+   "order": 15
+  },
+  "R130": {
+   "shop": "code",
+   "variant": "CODE.cassette_deck",
+   "order": 16
+  },
+  "R416": {
+   "shop": "code",
+   "variant": "CODE.game_cartridge",
+   "order": 17
+  },
+  "R405": {
+   "shop": "code",
+   "variant": "CODE.speaker_small",
+   "order": 18
+  },
+  "R292": {
+   "shop": "code",
+   "variant": "CODE.crt_monitor",
+   "order": 19
+  },
+  "R346": {
+   "shop": "code",
+   "variant": "CODE.keyboard",
+   "order": 20
+  },
+  "R368": {
+   "shop": "code",
+   "variant": "CODE.portable_tv",
+   "order": 21
+  },
+  "R104": {
+   "shop": "code",
+   "variant": "CODE.ram_stick",
+   "order": 22
+  },
+  "R188": {
+   "shop": "code",
+   "variant": "CODE.analog_multimeter",
+   "order": 23
+  },
+  "R108": {
+   "shop": "code",
+   "variant": "CODE.handheld_console",
+   "order": 24
+  }
+ }
+}

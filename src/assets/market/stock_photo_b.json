@@ -1,0 +1,223 @@
+{
+  "kit": "stock_photo_b",
+  "file": "src/assets/market/stock_photo_b.glb",
+  "bytes": 456816,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "STOCK.photo.tray_stack",
+      "size": [
+        0.2776,
+        0.118,
+        0.2271
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "현상 트레이 더미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 382,
+      "tint": [
+        "stock photo b tray a tint",
+        "stock photo b tray b tint",
+        "stock photo b tray c tint"
+      ],
+      "ref_cell": 7
+    },
+    {
+      "node": "STOCK.photo.bottle_row",
+      "size": [
+        0.2246,
+        0.16,
+        0.0652
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "갈색 약품병 줄",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "back"
+      ],
+      "tris": 742,
+      "tint": [
+        "stock photo b amber glass tint"
+      ],
+      "ref_cell": 8
+    },
+    {
+      "node": "STOCK.photo.canister_box",
+      "size": [
+        0.194,
+        0.1659,
+        0.1465
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "필름통 상자",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 612,
+      "tint": [
+        "stock photo b canister box tint"
+      ],
+      "ref_cell": 9
+    },
+    {
+      "node": "STOCK.photo.paper_envelopes",
+      "size": [
+        0.3305,
+        0.2137,
+        0.0842
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "인화지 봉투 묶음",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf"
+      ],
+      "tris": 148,
+      "tint": [
+        "stock photo b envelope tint"
+      ],
+      "ref_cell": 10
+    },
+    {
+      "node": "STOCK.photo.bag_rack",
+      "size": [
+        0.44,
+        0.438,
+        0.17
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "카메라 가방 걸이",
+      "role": "prop",
+      "display": [
+        "counter",
+        "top"
+      ],
+      "tris": 620,
+      "tint": [
+        "stock photo b bag a tint",
+        "stock photo b bag b tint",
+        "stock photo b bag c tint"
+      ],
+      "ref_cell": 11
+    },
+    {
+      "node": "STOCK.photo.cap_basket",
+      "size": [
+        0.21,
+        0.0813,
+        0.1501
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "렌즈 캡 바구니",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 640,
+      "tint": [
+        "stock photo b basket tint"
+      ],
+      "ref_cell": 12
+    },
+    {
+      "node": "STOCK.photo.slide_box_stack",
+      "size": [
+        0.1766,
+        0.118,
+        0.1215
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "슬라이드 보관 상자 더미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "back"
+      ],
+      "tris": 69,
+      "tint": [
+        "stock photo b slide box a tint",
+        "stock photo b slide box b tint",
+        "stock photo b slide box c tint"
+      ],
+      "ref_cell": 13
+    },
+    {
+      "node": "STOCK.photo.album_upright",
+      "size": [
+        0.2469,
+        0.2555,
+        0.1767
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "세운 사진 앨범",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf"
+      ],
+      "tris": 114,
+      "tint": [
+        "stock photo b album a tint",
+        "stock photo b album b tint",
+        "stock photo b album c tint"
+      ],
+      "ref_cell": 14
+    },
+    {
+      "node": "STOCK.photo.tripod_tied",
+      "size": [
+        0.4083,
+        0.0807,
+        0.1084
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "묶은 삼각대 다리",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 644,
+      "tint": [],
+      "ref_cell": 15
+    },
+    {
+      "node": "STOCK.photo.reflector_lean",
+      "size": [
+        0.38,
+        0.2959,
+        0.1533
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "접이식 반사판",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf"
+      ],
+      "tris": 492,
+      "tint": [],
+      "ref_cell": 16
+    }
+  ]
+}

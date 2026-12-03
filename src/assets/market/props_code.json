@@ -1,0 +1,478 @@
+{
+  "kit": "props_code",
+  "file": "src/assets/market/props_code.glb",
+  "bytes": 4780164,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "CODE.crt_monitor",
+      "size": [
+        0.36,
+        0.3774,
+        0.4844
+      ],
+      "parts": [
+        "CODE.crt_monitor.head",
+        "CODE.crt_monitor.power_button"
+      ],
+      "clips": [
+        {
+          "name": "CODE.crt_monitor:power",
+          "trigger": "click",
+          "label": "전원 버튼"
+        },
+        {
+          "name": "CODE.crt_monitor:tilt",
+          "trigger": "toggle",
+          "label": "화면 기울이기"
+        }
+      ],
+      "label": "CRT 모니터",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "floor"
+      ],
+      "tris": 4156
+    },
+    {
+      "node": "CODE.desktop_case",
+      "size": [
+        0.42,
+        0.158,
+        0.4163
+      ],
+      "parts": [
+        "CODE.desktop_case.floppy",
+        "CODE.desktop_case.floppy_button",
+        "CODE.desktop_case.tray"
+      ],
+      "clips": [
+        {
+          "name": "CODE.desktop_case:eject",
+          "trigger": "click",
+          "label": "플로피 꺼내기"
+        },
+        {
+          "name": "CODE.desktop_case:tray",
+          "trigger": "toggle",
+          "label": "트레이 열기"
+        }
+      ],
+      "label": "데스크톱 본체",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "floor"
+      ],
+      "tris": 4647
+    },
+    {
+      "node": "CODE.keyboard",
+      "size": [
+        0.46,
+        0.0454,
+        0.3272
+      ],
+      "parts": [
+        "CODE.keyboard.key_enter",
+        "CODE.keyboard.key_f",
+        "CODE.keyboard.key_j",
+        "CODE.keyboard.key_space"
+      ],
+      "clips": [
+        {
+          "name": "CODE.keyboard:type",
+          "trigger": "click",
+          "label": "키 누르기"
+        }
+      ],
+      "label": "기계식 키보드",
+      "role": "hero",
+      "display": [
+        "counter",
+        "table",
+        "shelf"
+      ],
+      "tris": 3242
+    },
+    {
+      "node": "CODE.handheld_console",
+      "size": [
+        0.08,
+        0.1368,
+        0.0334
+      ],
+      "parts": [
+        "CODE.handheld_console.button_a",
+        "CODE.handheld_console.button_b",
+        "CODE.handheld_console.dpad"
+      ],
+      "clips": [
+        {
+          "name": "CODE.handheld_console:press",
+          "trigger": "click",
+          "label": "버튼 누르기"
+        }
+      ],
+      "label": "휴대용 게임기",
+      "role": "hero",
+      "display": [
+        "counter",
+        "shelf",
+        "table"
+      ],
+      "pose": "upright, screen faces front",
+      "tris": 2223
+    },
+    {
+      "node": "CODE.camcorder",
+      "size": [
+        0.1169,
+        0.133,
+        0.2681
+      ],
+      "parts": [
+        "CODE.camcorder.lcd",
+        "CODE.camcorder.tape_door"
+      ],
+      "clips": [
+        {
+          "name": "CODE.camcorder:tape_door",
+          "trigger": "toggle",
+          "label": "테이프 덮개 열기"
+        },
+        {
+          "name": "CODE.camcorder:lcd",
+          "trigger": "toggle",
+          "label": "화면 펼치기"
+        }
+      ],
+      "label": "캠코더",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 8128
+    },
+    {
+      "node": "CODE.microwave",
+      "size": [
+        0.4523,
+        0.2649,
+        0.4286
+      ],
+      "parts": [
+        "CODE.microwave.dial_power",
+        "CODE.microwave.dial_timer",
+        "CODE.microwave.door"
+      ],
+      "clips": [
+        {
+          "name": "CODE.microwave:door",
+          "trigger": "toggle",
+          "label": "문 열기"
+        },
+        {
+          "name": "CODE.microwave:dial",
+          "trigger": "click",
+          "label": "다이얼 돌리기"
+        }
+      ],
+      "label": "전자레인지",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "floor",
+        "counter"
+      ],
+      "tris": 4263
+    },
+    {
+      "node": "CODE.cassette_deck",
+      "size": [
+        0.431,
+        0.1056,
+        0.3347
+      ],
+      "parts": [
+        "CODE.cassette_deck.door",
+        "CODE.cassette_deck.key_play",
+        "CODE.cassette_deck.key_stop"
+      ],
+      "clips": [
+        {
+          "name": "CODE.cassette_deck:eject",
+          "trigger": "click",
+          "label": "꺼내기"
+        },
+        {
+          "name": "CODE.cassette_deck:play",
+          "trigger": "click",
+          "label": "재생 버튼"
+        }
+      ],
+      "label": "카세트 데크",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 4685
+    },
+    {
+      "node": "CODE.circuit_board",
+      "size": [
+        0.2,
+        0.013,
+        0.12
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "회로 기판",
+      "role": "item",
+      "display": [
+        "counter",
+        "table",
+        "shelf"
+      ],
+      "pose": "flat, components up",
+      "tris": 4768
+    },
+    {
+      "node": "CODE.ram_stick",
+      "size": [
+        0.133,
+        0.0027,
+        0.03
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "메모리 모듈",
+      "role": "item",
+      "display": [
+        "counter",
+        "table"
+      ],
+      "pose": "flat",
+      "tris": 3038
+    },
+    {
+      "node": "CODE.power_adapter",
+      "size": [
+        0.0591,
+        0.0624,
+        0.052
+      ],
+      "parts": [
+        "CODE.power_adapter.pins"
+      ],
+      "clips": [
+        {
+          "name": "CODE.power_adapter:pins",
+          "trigger": "toggle",
+          "label": "플러그 핀 꺼내기"
+        }
+      ],
+      "label": "멀티 어댑터",
+      "role": "item",
+      "display": [
+        "counter",
+        "table",
+        "shelf"
+      ],
+      "tris": 802
+    },
+    {
+      "node": "CODE.cable_coil_av",
+      "size": [
+        0.415,
+        0.0262,
+        0.3061
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "AV 케이블",
+      "role": "item",
+      "display": [
+        "counter",
+        "table",
+        "shelf"
+      ],
+      "tris": 2748
+    },
+    {
+      "node": "CODE.game_cartridge",
+      "size": [
+        0.057,
+        0.065,
+        0.0095
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "게임 카트리지",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "pose": "upright, label faces front",
+      "tris": 278
+    },
+    {
+      "node": "CODE.audio_cassette",
+      "size": [
+        0.1002,
+        0.0126,
+        0.0632
+      ],
+      "parts": [
+        "CODE.audio_cassette.hub_l",
+        "CODE.audio_cassette.hub_r"
+      ],
+      "clips": [
+        {
+          "name": "CODE.audio_cassette:spin",
+          "trigger": "click",
+          "label": "릴 돌리기"
+        }
+      ],
+      "label": "카세트테이프",
+      "role": "item",
+      "display": [
+        "counter",
+        "table",
+        "shelf"
+      ],
+      "pose": "flat, label up",
+      "tris": 1200
+    },
+    {
+      "node": "CODE.soldering_iron",
+      "size": [
+        0.2336,
+        0.223,
+        0.2278
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "인두와 거치대",
+      "role": "item",
+      "display": [
+        "counter",
+        "table"
+      ],
+      "tris": 4338
+    },
+    {
+      "node": "CODE.toggle_box",
+      "size": [
+        0.1123,
+        0.0785,
+        0.132
+      ],
+      "parts": [
+        "CODE.toggle_box.switch"
+      ],
+      "clips": [
+        {
+          "name": "CODE.toggle_box:switch",
+          "trigger": "toggle",
+          "label": "스위치 켜기"
+        }
+      ],
+      "label": "스위치 박스",
+      "role": "item",
+      "display": [
+        "counter",
+        "table",
+        "shelf"
+      ],
+      "tris": 1963
+    },
+    {
+      "node": "CODE.speaker_small",
+      "size": [
+        0.12,
+        0.1836,
+        0.1623
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "소형 스피커",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "floor"
+      ],
+      "tris": 2299
+    },
+    {
+      "node": "CODE.cable_tangle",
+      "size": [
+        0.3557,
+        0.0374,
+        0.2594
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "엉킨 케이블",
+      "role": "prop",
+      "display": [
+        "table",
+        "floor",
+        "counter"
+      ],
+      "tris": 4044
+    },
+    {
+      "node": "CODE.cartridge_case_stack",
+      "size": [
+        0.1268,
+        0.0837,
+        0.0972
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "케이스 더미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1320
+    },
+    {
+      "node": "CODE.parts_bin",
+      "size": [
+        0.3,
+        0.1247,
+        0.2023
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "부품 통",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "floor"
+      ],
+      "tris": 2404
+    }
+  ],
+  "shop": "CODE",
+  "fps": 30
+}

@@ -1,0 +1,175 @@
+{
+  "kit": "stock_type_b",
+  "file": "src/assets/market/stock_type_b.glb",
+  "bytes": 402884,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "STOCK.type.spacer_bundles",
+      "size": [
+        0.1992,
+        0.2982,
+        0.0854
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "묶은 나무 공목 다발",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf"
+      ],
+      "tris": 744,
+      "tint": [
+        "stock type b spacer dark wood tint",
+        "stock type b spacer wood tint"
+      ]
+    },
+    {
+      "node": "STOCK.type.ink_tin_row",
+      "size": [
+        0.2442,
+        0.062,
+        0.0822
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "잉크 깡통 줄",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 372,
+      "tint": [
+        "stock type b tin black tint",
+        "stock type b tin brass tint",
+        "stock type b tin silver tint"
+      ]
+    },
+    {
+      "node": "STOCK.type.twine_spools",
+      "size": [
+        0.1722,
+        0.1381,
+        0.15
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "노끈 타래",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 540,
+      "tint": [
+        "stock type b twine brown tint",
+        "stock type b twine cream tint",
+        "stock type b twine jute tint"
+      ]
+    },
+    {
+      "node": "STOCK.type.proof_sheets_hung",
+      "size": [
+        0.1785,
+        0.315,
+        0.085
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "걸어 둔 교정지 묶음",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf",
+        "counter"
+      ],
+      "tris": 190,
+      "tint": [
+        "stock type b stand wood tint"
+      ]
+    },
+    {
+      "node": "STOCK.type.kraft_type_packets",
+      "size": [
+        0.2149,
+        0.1161,
+        0.0885
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "노끈 묶은 활자 꾸러미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 726,
+      "tint": [
+        "stock type b kraft wrap tint"
+      ]
+    },
+    {
+      "node": "STOCK.type.blotting_fan",
+      "size": [
+        0.2344,
+        0.0091,
+        0.2505
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "펼친 압지",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 304,
+      "tint": [
+        "stock type b blotter tint"
+      ]
+    },
+    {
+      "node": "STOCK.type.brass_rule_tray",
+      "size": [
+        0.25,
+        0.036,
+        0.17
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "황동 괘선 쟁반",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 96,
+      "tint": [
+        "stock type b tray wood tint"
+      ]
+    },
+    {
+      "node": "STOCK.type.quoin_jar",
+      "size": [
+        0.114,
+        0.1195,
+        0.1123
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "쿼인 담은 유리병",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "back"
+      ],
+      "tris": 648,
+      "tint": [
+        "stock type b jar lid tint"
+      ]
+    }
+  ]
+}

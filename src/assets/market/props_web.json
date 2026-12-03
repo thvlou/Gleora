@@ -1,0 +1,321 @@
+{
+  "kit": "props_web",
+  "file": "src/assets/market/props_web.glb",
+  "bytes": 3719004,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "WEB.terminal_amber",
+      "size": [
+        0.4052,
+        0.3578,
+        0.514
+      ],
+      "parts": [
+        "WEB.terminal_amber.power"
+      ],
+      "clips": [
+        {
+          "name": "WEB.terminal_amber:power",
+          "trigger": "click",
+          "label": "전원"
+        }
+      ],
+      "label": "앰버 단말기",
+      "role": "hero",
+      "display": [
+        "counter",
+        "table",
+        "floor"
+      ],
+      "tris": 4188,
+      "drawCalls": 10
+    },
+    {
+      "node": "WEB.modem_acoustic",
+      "size": [
+        0.3246,
+        0.155,
+        0.2577
+      ],
+      "parts": [
+        "WEB.modem_acoustic.handset",
+        "WEB.modem_acoustic.handset_tilt",
+        "WEB.modem_acoustic.panel"
+      ],
+      "clips": [
+        {
+          "name": "WEB.modem_acoustic:handset",
+          "trigger": "toggle",
+          "label": "수화기"
+        }
+      ],
+      "label": "음향 결합 모뎀",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 6906,
+      "drawCalls": 12
+    },
+    {
+      "node": "WEB.portable_computer",
+      "size": [
+        0.446,
+        0.335,
+        0.281
+      ],
+      "parts": [
+        "WEB.portable_computer.lid"
+      ],
+      "clips": [
+        {
+          "name": "WEB.portable_computer:lid",
+          "trigger": "toggle",
+          "label": "키보드 덮개"
+        }
+      ],
+      "label": "휴대용 컴퓨터",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 7428,
+      "drawCalls": 13
+    },
+    {
+      "node": "WEB.teletype_printer",
+      "size": [
+        0.4325,
+        0.206,
+        0.3353
+      ],
+      "parts": [
+        "WEB.teletype_printer.carriage",
+        "WEB.teletype_printer.paper",
+        "WEB.teletype_printer.platen_knob"
+      ],
+      "clips": [
+        {
+          "name": "WEB.teletype_printer:feed",
+          "trigger": "click",
+          "label": "용지 이송"
+        }
+      ],
+      "label": "도트 프린터",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2722,
+      "drawCalls": 15
+    },
+    {
+      "node": "WEB.small_monitor_green",
+      "size": [
+        0.235,
+        0.2195,
+        0.272
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "녹색 모니터",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2494,
+      "drawCalls": 6
+    },
+    {
+      "node": "WEB.mouse_ball",
+      "size": [
+        0.132,
+        0.0333,
+        0.1749
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "볼 마우스",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1160,
+      "drawCalls": 5
+    },
+    {
+      "node": "WEB.network_hub",
+      "size": [
+        0.283,
+        0.0482,
+        0.218
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "네트워크 허브",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3138,
+      "drawCalls": 9
+    },
+    {
+      "node": "WEB.floppy_box",
+      "size": [
+        0.169,
+        0.15,
+        0.1955
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "디스켓 상자",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 810,
+      "drawCalls": 5
+    },
+    {
+      "node": "WEB.phone_rotary",
+      "size": [
+        0.2716,
+        0.1615,
+        0.2725
+      ],
+      "parts": [
+        "WEB.phone_rotary.dial",
+        "WEB.phone_rotary.handset"
+      ],
+      "clips": [],
+      "label": "다이얼 전화기",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3412,
+      "drawCalls": 8
+    },
+    {
+      "node": "WEB.handheld_pda",
+      "size": [
+        0.096,
+        0.2,
+        0.1287
+      ],
+      "parts": [
+        "WEB.handheld_pda.body"
+      ],
+      "clips": [],
+      "label": "휴대 단말기",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1782,
+      "drawCalls": 7
+    },
+    {
+      "node": "WEB.web_cam_ball",
+      "size": [
+        0.1106,
+        0.1437,
+        0.1219
+      ],
+      "parts": [
+        "WEB.web_cam_ball.head"
+      ],
+      "clips": [],
+      "label": "공 모양 웹캠",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1794,
+      "drawCalls": 8
+    },
+    {
+      "node": "WEB.cable_bundle_grey",
+      "size": [
+        0.2671,
+        0.045,
+        0.2513
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "회색 케이블 묶음",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "floor"
+      ],
+      "tris": 1656,
+      "drawCalls": 4
+    },
+    {
+      "node": "WEB.manual_stack",
+      "size": [
+        0.2709,
+        0.0576,
+        0.3156
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "설명서 더미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2418,
+      "drawCalls": 6
+    },
+    {
+      "node": "WEB.disk_crate",
+      "size": [
+        0.3224,
+        0.131,
+        0.22
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "디스켓 운반 상자",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "floor"
+      ],
+      "tris": 1500,
+      "drawCalls": 5
+    }
+  ],
+  "shop": "WEB",
+  "notes": "assets-src/market/WEB_UI_NOTES.md"
+}

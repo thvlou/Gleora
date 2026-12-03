@@ -22,6 +22,12 @@
   cursor: grabbing;
 }
 
+/* 피쳐 목록을 보는 동안에는 캔버스가 입력을 받지 않는다 (목록 스크롤·클릭이 먼저) */
+.field[data-open] .canvas[data-focused] {
+  pointer-events: none;
+  cursor: auto;
+}
+
 .labels {
   position: absolute;
   inset: 0;
@@ -37,10 +43,20 @@
   top: 0;
   opacity: 0;
   /* 로고와 같은 글꼴·색 — 대소문자도 로고처럼 그대로 */
-  font: 400 30px/1 var(--font-logo);
+  font: 600 30px/1 var(--font-logo);
   letter-spacing: 0.01em;
   color: var(--logo-red);
   white-space: nowrap;
   transform-origin: 50% 0;
   will-change: transform, opacity;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: default;
+}
+
+.label:focus-visible {
+  opacity: 1 !important;
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
 }

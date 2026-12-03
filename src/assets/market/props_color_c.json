@@ -1,0 +1,118 @@
+{
+  "kit": "props_color_c",
+  "file": "src/assets/market/props_color_c.glb",
+  "bytes": 1161776,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "COLOR.bench_scale",
+      "size": [
+        0.319,
+        0.2005,
+        0.146
+      ],
+      "parts": [
+        "COLOR.bench_scale.beam",
+        "COLOR.bench_scale.pan",
+        "COLOR.bench_scale.poise"
+      ],
+      "clips": [
+        {
+          "name": "COLOR.bench_scale:weigh",
+          "trigger": "click",
+          "label": "저울질"
+        }
+      ],
+      "label": "페인트 계량 저울",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 4556
+    },
+    {
+      "node": "COLOR.brush_roll",
+      "size": [
+        0.387,
+        0.036,
+        0.3072
+      ],
+      "parts": [
+        "COLOR.brush_roll.flap"
+      ],
+      "clips": [
+        {
+          "name": "COLOR.brush_roll:flap",
+          "trigger": "toggle",
+          "label": "덮개 펼치기"
+        }
+      ],
+      "label": "캔버스 붓 말이",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 4600
+    },
+    {
+      "node": "COLOR.roller_tray",
+      "size": [
+        0.327,
+        0.2226,
+        0.247
+      ],
+      "parts": [
+        "COLOR.roller_tray.roller",
+        "COLOR.roller_tray.sleeve"
+      ],
+      "clips": [
+        {
+          "name": "COLOR.roller_tray:roll",
+          "trigger": "click",
+          "label": "롤러 굴리기"
+        }
+      ],
+      "label": "롤러와 페인트 트레이",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2092
+    },
+    {
+      "node": "COLOR.mortar_pestle",
+      "size": [
+        0.1953,
+        0.1978,
+        0.157
+      ],
+      "parts": [
+        "COLOR.mortar_pestle.pestle"
+      ],
+      "clips": [
+        {
+          "name": "COLOR.mortar_pestle:grind",
+          "trigger": "click",
+          "label": "안료 빻기"
+        }
+      ],
+      "label": "유리 막자사발과 안료",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3112
+    }
+  ],
+  "shop": "COLOR",
+  "notes": "image-reference items (cells 1-4) — see assets-src/market/IMAGE_ASSETS.md"
+}

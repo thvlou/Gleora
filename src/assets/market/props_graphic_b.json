@@ -1,0 +1,173 @@
+{
+  "kit": "props_graphic_b",
+  "file": "src/assets/market/props_graphic_b.glb",
+  "bytes": 2977652,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "GRAPHIC.paper_cutter",
+      "size": [
+        0.4098,
+        0.2821,
+        0.3282
+      ],
+      "parts": [
+        "GRAPHIC.paper_cutter.arm"
+      ],
+      "clips": [
+        {
+          "name": "GRAPHIC.paper_cutter:blade",
+          "trigger": "click",
+          "label": "칼날 내리기"
+        }
+      ],
+      "label": "종이 재단기",
+      "role": "hero",
+      "display": [
+        "counter",
+        "table",
+        "shelf"
+      ],
+      "tris": 3288
+    },
+    {
+      "node": "GRAPHIC.light_box",
+      "size": [
+        0.4288,
+        0.0982,
+        0.3411
+      ],
+      "parts": [
+        "GRAPHIC.light_box.lamp",
+        "GRAPHIC.light_box.switch"
+      ],
+      "clips": [
+        {
+          "name": "GRAPHIC.light_box:light",
+          "trigger": "toggle",
+          "label": "불 켜기"
+        }
+      ],
+      "label": "라이트 박스",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1870
+    },
+    {
+      "node": "GRAPHIC.cutting_mat_set",
+      "size": [
+        0.32,
+        0.0122,
+        0.22
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "커팅 매트와 칼",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 832
+    },
+    {
+      "node": "GRAPHIC.curve_ruler_set",
+      "size": [
+        0.183,
+        0.0083,
+        0.2059
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "운형자와 삼각자",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1470
+    },
+    {
+      "node": "GRAPHIC.squeegee_pair",
+      "size": [
+        0.3203,
+        0.05,
+        0.1125
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "실크스크린 스퀴지",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 940
+    },
+    {
+      "node": "GRAPHIC.riso_drum",
+      "size": [
+        0.3322,
+        0.1891,
+        0.152
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "공판 인쇄 드럼",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "floor"
+      ],
+      "tris": 5530
+    },
+    {
+      "node": "GRAPHIC.spray_cans",
+      "size": [
+        0.177,
+        0.206,
+        0.079
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "스프레이 캔",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 7652
+    },
+    {
+      "node": "GRAPHIC.halftone_film_stack",
+      "size": [
+        0.224,
+        0.0178,
+        0.3008
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "망점 필름 묶음",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1028
+    }
+  ],
+  "feature": "graphic",
+  "supplement_of": "props_graphic"
+}

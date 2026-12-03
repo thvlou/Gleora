@@ -1,0 +1,122 @@
+{
+  "kit": "props_code_c",
+  "file": "src/assets/market/props_code_c.glb",
+  "bytes": 1793464,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "CODE.portable_tv",
+      "size": [
+        0.2604,
+        0.3425,
+        0.2215
+      ],
+      "parts": [
+        "CODE.portable_tv.knob"
+      ],
+      "clips": [
+        {
+          "name": "CODE.portable_tv:tune",
+          "trigger": "click",
+          "label": "채널 돌리기"
+        }
+      ],
+      "label": "휴대용 흑백 텔레비전",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "ref_cell": 1,
+      "tris": 3478
+    },
+    {
+      "node": "CODE.handheld_radio",
+      "size": [
+        0.0785,
+        0.2005,
+        0.049
+      ],
+      "parts": [
+        "CODE.handheld_radio.ptt"
+      ],
+      "clips": [
+        {
+          "name": "CODE.handheld_radio:ptt",
+          "trigger": "click",
+          "label": "송신 버튼"
+        }
+      ],
+      "label": "휴대용 무전기",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "ref_cell": 2,
+      "tris": 2306
+    },
+    {
+      "node": "CODE.analog_multimeter",
+      "size": [
+        0.2325,
+        0.19,
+        0.1263
+      ],
+      "parts": [
+        "CODE.analog_multimeter.needle",
+        "CODE.analog_multimeter.selector"
+      ],
+      "clips": [
+        {
+          "name": "CODE.analog_multimeter:range",
+          "trigger": "click",
+          "label": "범위 돌리기"
+        }
+      ],
+      "label": "아날로그 테스터",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "ref_cell": 3,
+      "tris": 3228
+    },
+    {
+      "node": "CODE.tube_radio",
+      "size": [
+        0.3,
+        0.178,
+        0.1522
+      ],
+      "parts": [
+        "CODE.tube_radio.pointer",
+        "CODE.tube_radio.tune"
+      ],
+      "clips": [
+        {
+          "name": "CODE.tube_radio:tune",
+          "trigger": "click",
+          "label": "튜닝 돌리기"
+        }
+      ],
+      "label": "나무 진공관 라디오",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "ref_cell": 4,
+      "tris": 2602
+    }
+  ],
+  "shop": "CODE",
+  "supplement_of": "props_code",
+  "source": "IMAGE_ASSETS.md"
+}

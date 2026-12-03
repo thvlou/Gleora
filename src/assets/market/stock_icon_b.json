@@ -1,0 +1,151 @@
+{
+  "kit": "stock_icon_b",
+  "file": "src/assets/market/stock_icon_b.glb",
+  "bytes": 300880,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "STOCK.icon.acrylic_sheets",
+      "size": [
+        0.2741,
+        0.2143,
+        0.1312
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "색 아크릴판 묶음",
+      "display": [
+        "back",
+        "shelf",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 46
+    },
+    {
+      "node": "STOCK.icon.reflective_rolls",
+      "size": [
+        0.3115,
+        0.0905,
+        0.2393
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "반사 시트 두루마리",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 240
+    },
+    {
+      "node": "STOCK.icon.rivet_boxes",
+      "size": [
+        0.2375,
+        0.0708,
+        0.199
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "리벳 상자",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 660
+    },
+    {
+      "node": "STOCK.icon.bracket_bundle",
+      "size": [
+        0.1732,
+        0.1243,
+        0.0716
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "아연 꺾쇠 묶음",
+      "display": [
+        "shelf",
+        "back",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 396
+    },
+    {
+      "node": "STOCK.icon.chain_coil",
+      "size": [
+        0.2241,
+        0.0422,
+        0.1873
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "녹슨 쇠사슬 타래",
+      "display": [
+        "counter",
+        "floor"
+      ],
+      "role": "prop",
+      "tris": 1440
+    },
+    {
+      "node": "STOCK.icon.enamel_plate_stack",
+      "size": [
+        0.2474,
+        0.0115,
+        0.2016
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "빈 법랑 판 더미",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 228
+    },
+    {
+      "node": "STOCK.icon.lettering_brush_jar",
+      "size": [
+        0.1877,
+        0.2803,
+        0.11
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "글씨 붓 꽂힌 단지",
+      "display": [
+        "back",
+        "shelf",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 466
+    },
+    {
+      "node": "STOCK.icon.s_hook_rail",
+      "size": [
+        0.314,
+        0.201,
+        0.0995
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "S 고리 걸이",
+      "display": [
+        "back",
+        "shelf",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 540
+    }
+  ],
+  "shop": "ICON",
+  "notes": "background stock (bulk goods) — see assets-src/market/STOCK.md"
+}

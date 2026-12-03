@@ -37,6 +37,15 @@ const HOVER = { k: 260, c: 26 }
 const STAGGER = 0.05
 const TWIST = 0.5 // rad — 등장할 때 풀리는 Z 비틀림
 
+// 포커스(피쳐 목록 화면) — 고른 오브젝트가 오른쪽 빈자리로 건너가 오르골처럼 돈다
+const FOCUS = { k: 70, c: 16 } // 감쇠비 ≈ 0.96 — 무게 있게, 거의 넘치지 않게 (~0.9s)
+const PRESENCE = { k: 190, c: 25 } // 나머지는 제자리에서 작아지며 물러난다
+const FOCUS_Z = 1.2 // 화면 쪽으로 조금 당긴 평면에 둔다
+const FOCUS_FILL = 0.82 // 빈자리(슬롯) 짧은 변 대비 모델 크기
+const MUSIC_BOX = 0.42 // rad/s — 오르골 원판처럼 일정한 속도로 돈다
+const FOCUS_TILT = 0.24 // rad — 위에서 살짝 내려다보며 윗면이 보이게
+const ARC = { lift: 0.45, depth: 1.3 } // 건너가는 길 — 살짝 떠오르며 앞으로 나왔다가 자리 잡는다
+
 const DEG = Math.PI / 180
 
 type Spring = { x: number; v: number }
@@ -139,6 +148,8 @@ type Item = {
   loadedAt: number | null
   progress: Spring
   hover: Spring
+  presence: Spring // 다른 오브젝트가 포커스되면 0 으로
+  focus: Spring // 이 오브젝트가 포커스되면 1 로
   label: HTMLElement
 }
 
@@ -165,9 +176,17 @@ export class FieldScene {
   private zoomTarget = 1
   private drag: { id: number; x: number; y: number; t: number; moved: number } | null = null
   private hovered = -1
+  private focusIndex = -1
+  private spinAngle = 0
+  private slot = { x: 0, y: 0, s: 1, ok: false }
+  private labelsShown = 1 // 포커스가 시작되면 이름표를 먼저 걷는다
   private ro: ResizeObserver
   private disposed = false
   onVisibleChange: (visible: boolean) => void = () => {}
+  /** 오브젝트를 클릭했을 때 (드래그가 아닌 클릭) */
+  onSelect: (index: number) => void = () => {}
+  /** 포커스된 오브젝트가 머물 화면 영역 (클라이언트 좌표) */
+  getFocusSlot: () => DOMRect | null = () => null
 
   constructor(
     private canvas: HTMLCanvasElement,
@@ -221,6 +240,8 @@ export class FieldScene {
         loadedAt: null,
         progress: { x: 0, v: 0 },
         hover: { x: 0, v: 0 },
+        presence: { x: 1, v: 0 },
+        focus: { x: 0, v: 0 },
         label: labels[i],
       }
     })
@@ -276,6 +297,21 @@ export class FieldScene {
         (err) => console.warn(`Failed to load ${item.feature.key} model`, err),
       )
     })
+  }
+
+  /** 피쳐 목록 화면 — index 오브젝트를 오른쪽 빈자리로 옮겨 오르골처럼 돌린다. -1 이면 필드로 돌아간다. */
+  setFocus(index: number) {
+    if (index === this.focusIndex) return
+    this.setHovered(-1)
+    this.items[this.focusIndex]?.clips?.hoverEnd()
+    this.focusIndex = index
+    if (index >= 0) {
+      this.spinAngle = POSE.y // 필드에서의 자세에서 이어서 돈다
+      this.drag = null
+      // 목록을 보는 동안 그 오브젝트의 기계 장치(릴·롤러·스캔)를 계속 돌린다
+      this.items[index]?.clips?.hoverStart(!this.reduced)
+    }
+    this.wake()
   }
 
   setOpen(open: boolean) {
@@ -345,7 +381,7 @@ export class FieldScene {
   }
 
   private onDown = (e: PointerEvent) => {
-    if (!this.open || e.button !== 0) return
+    if (!this.open || this.focusIndex >= 0 || e.button !== 0) return
     this.toPointer(e)
     this.drag = { id: e.pointerId, x: e.clientX, y: e.clientY, t: performance.now(), moved: 0 }
     this.canvas.setPointerCapture(e.pointerId)
@@ -373,9 +409,12 @@ export class FieldScene {
     const d = this.drag
     if (!d || e.pointerId !== d.id) return
     if (d.moved < CLICK_SLOP) {
-      // 클릭 — 누른 자리의 오브젝트 클립 재생
+      // 클릭 — 누른 자리의 오브젝트 클립을 재생하고(예비 동작) 그 피쳐 목록을 연다
       const index = this.pick()
-      if (index >= 0) this.items[index].clips?.click()
+      if (index >= 0) {
+        this.items[index].clips?.click()
+        if (this.focusIndex < 0) this.onSelect(index)
+      }
       this.spin.x = this.spin.y = 0
     } else if (performance.now() - d.t > 80) {
       this.spin.x = this.spin.y = 0
@@ -399,17 +438,34 @@ export class FieldScene {
 
   // 휠을 올리면 다가가고 내리면 물러난다. 트랙패드 핀치는 ctrl+휠로 들어와 더 민감하게.
   private onWheel = (e: WheelEvent) => {
-    if (!this.open) return
+    if (!this.open || this.focusIndex >= 0) return
     e.preventDefault()
     const delta = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * 400 : e.deltaY
     this.zoomBy(Math.exp(delta * (e.ctrlKey ? ZOOM.pinch : ZOOM.wheel)))
   }
 
   private onKey = (e: KeyboardEvent) => {
-    if (!this.open || e.metaKey || e.ctrlKey || e.altKey) return
+    if (!this.open || this.focusIndex >= 0 || e.metaKey || e.ctrlKey || e.altKey) return
     if (e.key === '+' || e.key === '=') this.zoomBy(1 / ZOOM.key)
     else if (e.key === '-' || e.key === '_') this.zoomBy(ZOOM.key)
     else if (e.key === '0') this.zoomBy(1 / this.zoomTarget)
+  }
+
+  // 슬롯(클라이언트 좌표의 사각형) → FOCUS_Z 평면의 중심 좌표와 모델 배율
+  private measureSlot(distance: number) {
+    const rect = this.getFocusSlot()
+    const view = this.canvas.getBoundingClientRect()
+    if (!rect || rect.width < 1 || view.width < 1) {
+      this.slot.ok = false
+      return
+    }
+    const nx = ((rect.left + rect.width / 2 - view.left) / view.width) * 2 - 1
+    const ny = -(((rect.top + rect.height / 2 - view.top) / view.height) * 2 - 1)
+    const halfH = (distance - FOCUS_Z) * Math.tan((FOV / 2) * DEG)
+    const halfW = halfH * this.camera.aspect
+    const worldW = (rect.width / view.width) * 2 * halfW
+    const worldH = (rect.height / view.height) * 2 * halfH
+    this.slot = { x: nx * halfW, y: ny * halfH, s: (Math.min(worldW, worldH) * FOCUS_FILL) / MODEL_SIZE, ok: true }
   }
 
   // 화면 축 기준 회전을 현재 방향 앞에 덧붙인다 (카메라가 고정이라 월드 축 = 화면 축)
@@ -451,7 +507,7 @@ export class FieldScene {
 
     // 호버 — 드래그 중이 아니고 열려 있을 때만
     const dragging = this.drag != null && this.drag.moved > CLICK_SLOP
-    if (this.open && !dragging) this.setHovered(this.pick())
+    if (this.open && !dragging && this.focusIndex < 0) this.setHovered(this.pick())
     else this.setHovered(-1)
 
     // 놓으면 관성으로 돌다가 기본 자전으로. 오브젝트에 올라가 있으면 자전을 멈춘다.
@@ -482,6 +538,12 @@ export class FieldScene {
     const p = new THREE.Vector3()
     let visible = false
 
+    // 포커스 — 슬롯(화면 오른쪽 빈자리)을 FOCUS_Z 평면의 월드 좌표·크기로 바꾼다
+    if (this.focusIndex >= 0) this.measureSlot(distance)
+    if (this.focusIndex >= 0 && !this.reduced) this.spinAngle += MUSIC_BOX * dt
+    this.labelsShown += ((this.focusIndex >= 0 ? 0 : 1) - this.labelsShown) * (1 - Math.exp(-(this.focusIndex >= 0 ? 14 : 4) * dt))
+    let focusAmt = 0
+
     this.items.forEach((item, i) => {
       const ready = item.loadedAt != null && item.loadedAt > 0
       const startAt = ready ? Math.max(0, (item.loadedAt! - this.openedAt) / 1000) : Infinity
@@ -489,9 +551,22 @@ export class FieldScene {
       if (this.reduced) item.progress.x += (target - item.progress.x) * (1 - Math.exp(-10 * dt))
       else step(item.progress, target, this.open ? SPRING : CLOSE, dt)
       step(item.hover, i === this.hovered ? 1 : 0, HOVER, dt)
+      // 포커스 — 고른 것은 건너가고, 나머지는 제자리에서 작아진다 (빠르기를 조금씩 달리해 한꺼번에 꺼지지 않게)
+      const focused = this.focusIndex === i && this.slot.ok
+      const away = this.focusIndex >= 0 && !focused
+      if (this.reduced) {
+        item.focus.x += ((focused ? 1 : 0) - item.focus.x) * (1 - Math.exp(-12 * dt))
+        item.presence.x += ((away ? 0 : 1) - item.presence.x) * (1 - Math.exp(-12 * dt))
+      } else {
+        step(item.focus, focused ? 1 : 0, FOCUS, dt)
+        step(item.presence, away ? 0 : 1, { k: PRESENCE.k * (1 - (i % 9) * 0.045), c: PRESENCE.c }, dt)
+      }
       const t = item.progress.x
+      const f = THREE.MathUtils.clamp(item.focus.x, 0, 1.1)
+      const pres = THREE.MathUtils.clamp(item.presence.x, 0, 1.05)
+      focusAmt = Math.max(focusAmt, f)
 
-      item.anchor.visible = t > 0.002
+      item.anchor.visible = t > 0.002 && (pres > 0.04 || f > 0.01)
       if (!item.anchor.visible) {
         item.label.style.opacity = '0'
         return
@@ -504,16 +579,34 @@ export class FieldScene {
       const hx = item.hover.x
       // 호버한 오브젝트는 앞으로 조금 나온다
       item.anchor.position.set(p.x * rx * t, (p.y * ry + drift) * t, (p.z * SPREAD.z + hx * 0.6) * t)
-      const s = unit * (0.2 + 0.8 * t) * (1 + 0.1 * hx)
-      item.anchor.scale.setScalar(s)
+      let s = unit * (0.2 + 0.8 * t) * (1 + 0.1 * hx) * (f > 0.001 ? 1 : pres)
+      if (f > 0.001) {
+        // 필드 자리 → 슬롯. 곧장 가지 않고 살짝 떠오르며 앞으로 나왔다 자리 잡는 호를 그린다.
+        const { x, y, s: fs } = this.slot
+        const arc = this.reduced ? 0 : Math.sin(Math.PI * THREE.MathUtils.clamp(f, 0, 1))
+        // 오르골 위에 올린 것처럼 둥둥 — 회전과 다른 주기로 천천히 오르내린다
+        const bob = this.reduced ? 0 : Math.sin(time * 1.1) * fs * MODEL_SIZE * 0.045
+        const a = item.anchor.position
+        a.set(
+          THREE.MathUtils.lerp(a.x, x, f),
+          THREE.MathUtils.lerp(a.y, y + bob, f) + arc * ARC.lift,
+          THREE.MathUtils.lerp(a.z, FOCUS_Z, f) + arc * ARC.depth,
+        )
+        s = THREE.MathUtils.lerp(s, fs, f)
+      }
+      item.anchor.scale.setScalar(Math.max(s, 1e-4))
       item.anchor.lookAt(this.camera.position)
-      item.anchor.rotateZ(this.reduced ? 0 : (1 - t) * TWIST)
+      item.anchor.rotateZ(this.reduced ? 0 : (1 - t) * TWIST * (1 - f))
 
       // 공통 3/4 자세 + 포인터 기울기. 호버하면 조금 더 정면으로 돌아선다.
+      // 포커스되면 위에서 내려다보는 자세로 바뀌고 오르골 원판처럼 일정한 속도로 돈다.
+      const fieldX = POSE.x * (1 - 0.5 * hx) - this.lean.y * 0.14
+      const fieldY = POSE.y * (1 - 0.45 * hx) + this.lean.x * 0.22
+      const wobble = this.reduced ? 0 : Math.sin(time * 0.9) * 0.025
       item.pose.rotation.set(
-        POSE.x * (1 - 0.5 * hx) - this.lean.y * 0.14,
-        POSE.y * (1 - 0.45 * hx) + this.lean.x * 0.22,
-        0,
+        THREE.MathUtils.lerp(fieldX, FOCUS_TILT + wobble, f),
+        THREE.MathUtils.lerp(fieldY, this.spinAngle, f),
+        wobble * 0.6 * f,
       )
 
       item.clips?.update(dt)
@@ -526,9 +619,12 @@ export class FieldScene {
       item.label.style.transform =
         `translate(${((v.x + 1) / 2) * w}px, ${((1 - v.y) / 2) * h}px) translate(-50%, 0) scale(${(persp * (1 + 0.15 * hx)).toFixed(3)})`
       const show = THREE.MathUtils.smoothstep(facing, 0.3, 0.6)
-      item.label.style.opacity = String(Math.min(1, t * 1.5) * Math.max(show * (0.55 + 0.45 * hx), hx))
+      item.label.style.opacity = String(
+        Math.min(1, t * 1.5) * Math.max(show * (0.55 + 0.45 * hx), hx) * this.labelsShown,
+      )
       item.label.toggleAttribute('data-hover', i === this.hovered)
     })
+    this.canvas.toggleAttribute('data-focused', focusAmt > 0.02)
 
     this.renderer.render(this.scene, this.camera)
     this.onVisibleChange(visible)

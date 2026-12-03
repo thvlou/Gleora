@@ -1,0 +1,127 @@
+{
+  "kit": "stock_icon",
+  "file": "src/assets/market/stock_icon.glb",
+  "bytes": 545532,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "STOCK.icon.sign_lean",
+      "size": [
+        0.2961,
+        0.2684,
+        0.0785
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "작은 표지판",
+      "display": [
+        "back",
+        "shelf"
+      ],
+      "role": "prop",
+      "tris": 272
+    },
+    {
+      "node": "STOCK.icon.vinyl_rolls",
+      "size": [
+        0.2956,
+        0.1067,
+        0.1638
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "시트지 두루마리",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 274
+    },
+    {
+      "node": "STOCK.icon.stencil_stack",
+      "size": [
+        0.2782,
+        0.0384,
+        0.1989
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "스텐실 판 묶음",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 242
+    },
+    {
+      "node": "STOCK.icon.badge_tray",
+      "size": [
+        0.24,
+        0.0432,
+        0.16
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "배지 쟁반",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 506
+    },
+    {
+      "node": "STOCK.icon.paint_tins",
+      "size": [
+        0.187,
+        0.075,
+        0.1034
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "에나멜 페인트 깡통",
+      "display": [
+        "shelf"
+      ],
+      "role": "prop",
+      "tris": 272
+    },
+    {
+      "node": "STOCK.icon.top_signs",
+      "size": [
+        0.6176,
+        0.5452,
+        0.1875
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "큰 표지판 더미",
+      "display": [
+        "top"
+      ],
+      "role": "prop",
+      "tris": 332
+    },
+    {
+      "node": "STOCK.icon.floor_signs",
+      "size": [
+        0.6069,
+        0.7747,
+        0.2744
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "표지판·철판 더미",
+      "display": [
+        "floor"
+      ],
+      "role": "prop",
+      "tris": 370
+    }
+  ],
+  "shop": "ICON",
+  "notes": "background stock (bulk goods) — see assets-src/market/STOCK.md"
+}

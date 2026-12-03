@@ -1,0 +1,125 @@
+{
+  "kit": "stock_graphic",
+  "file": "src/assets/market/stock_graphic.glb",
+  "bytes": 488284,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "STOCK.graphic.ream_stack",
+      "size": [
+        0.3135,
+        0.2015,
+        0.2277
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "종이 연 더미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 76
+    },
+    {
+      "node": "STOCK.graphic.roll_bundle",
+      "size": [
+        0.1859,
+        0.3218,
+        0.1679
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "종이 두루마리 묶음",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf"
+      ],
+      "tris": 450
+    },
+    {
+      "node": "STOCK.graphic.ink_tins",
+      "size": [
+        0.235,
+        0.091,
+        0.106
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "잉크 깡통",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 440
+    },
+    {
+      "node": "STOCK.graphic.folder_lean",
+      "size": [
+        0.3193,
+        0.323,
+        0.0583
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "화첩·판지",
+      "role": "prop",
+      "display": [
+        "back"
+      ],
+      "tris": 88
+    },
+    {
+      "node": "STOCK.graphic.print_pile",
+      "size": [
+        0.3011,
+        0.0932,
+        0.2241
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "인쇄물 묶음",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 80
+    },
+    {
+      "node": "STOCK.graphic.top_paper",
+      "size": [
+        0.584,
+        0.4891,
+        0.274
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "종이 꾸러미 더미",
+      "role": "prop",
+      "display": [
+        "top"
+      ],
+      "tris": 672
+    },
+    {
+      "node": "STOCK.graphic.floor_paper",
+      "size": [
+        0.6,
+        0.432,
+        0.45
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "종이 팔레트 더미",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 262
+    }
+  ]
+}

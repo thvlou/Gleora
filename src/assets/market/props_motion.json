@@ -1,0 +1,323 @@
+{
+  "kit": "props_motion",
+  "file": "src/assets/market/props_motion.glb",
+  "bytes": 3198164,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "MOTION.projector_8mm",
+      "size": [
+        0.3955,
+        0.3302,
+        0.1713
+      ],
+      "parts": [
+        "MOTION.projector_8mm.reel_supply",
+        "MOTION.projector_8mm.reel_takeup"
+      ],
+      "clips": [
+        {
+          "name": "MOTION.projector_8mm:run",
+          "trigger": "click",
+          "label": "릴 돌리기"
+        }
+      ],
+      "label": "8mm 영사기",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 17976
+    },
+    {
+      "node": "MOTION.zoetrope",
+      "size": [
+        0.2844,
+        0.2221,
+        0.2844
+      ],
+      "parts": [
+        "MOTION.zoetrope.drum"
+      ],
+      "clips": [
+        {
+          "name": "MOTION.zoetrope:spin",
+          "trigger": "click",
+          "label": "돌리기"
+        }
+      ],
+      "label": "조이트로프",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 4428
+    },
+    {
+      "node": "MOTION.film_viewer",
+      "size": [
+        0.4709,
+        0.1954,
+        0.1926
+      ],
+      "parts": [
+        "MOTION.film_viewer.crank",
+        "MOTION.film_viewer.reel_left"
+      ],
+      "clips": [
+        {
+          "name": "MOTION.film_viewer:crank",
+          "trigger": "click",
+          "label": "손잡이 돌리기"
+        }
+      ],
+      "label": "필름 편집 뷰어",
+      "role": "hero",
+      "display": [
+        "counter",
+        "table",
+        "shelf"
+      ],
+      "tris": 15476
+    },
+    {
+      "node": "MOTION.clapperboard",
+      "size": [
+        0.28,
+        0.274,
+        0.018
+      ],
+      "parts": [
+        "MOTION.clapperboard.stick"
+      ],
+      "clips": [
+        {
+          "name": "MOTION.clapperboard:clap",
+          "trigger": "click",
+          "label": "치기"
+        }
+      ],
+      "label": "슬레이트",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "wall"
+      ],
+      "tris": 820
+    },
+    {
+      "node": "MOTION.film_reel_large",
+      "size": [
+        0.2985,
+        0.2985,
+        0.048
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "35mm 필름 릴",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "floor",
+        "table"
+      ],
+      "tris": 6436
+    },
+    {
+      "node": "MOTION.film_can_stack",
+      "size": [
+        0.2888,
+        0.0921,
+        0.2808
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "필름 캔 더미",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "floor"
+      ],
+      "tris": 4036
+    },
+    {
+      "node": "MOTION.camcorder_compact",
+      "size": [
+        0.1715,
+        0.09,
+        0.0885
+      ],
+      "parts": [
+        "MOTION.camcorder_compact.screen"
+      ],
+      "clips": [
+        {
+          "name": "MOTION.camcorder_compact:screen",
+          "trigger": "toggle",
+          "label": "화면 열기"
+        }
+      ],
+      "label": "소형 캠코더",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2552
+    },
+    {
+      "node": "MOTION.flipbook",
+      "size": [
+        0.121,
+        0.0215,
+        0.081
+      ],
+      "parts": [
+        "MOTION.flipbook.leaf0",
+        "MOTION.flipbook.leaf1",
+        "MOTION.flipbook.leaf2",
+        "MOTION.flipbook.leaf3",
+        "MOTION.flipbook.leaf4",
+        "MOTION.flipbook.leaf5",
+        "MOTION.flipbook.leaf6",
+        "MOTION.flipbook.leaf7",
+        "MOTION.flipbook.leaf8"
+      ],
+      "clips": [
+        {
+          "name": "MOTION.flipbook:flip",
+          "trigger": "click",
+          "label": "넘기기"
+        }
+      ],
+      "label": "플립북",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 432
+    },
+    {
+      "node": "MOTION.splicer",
+      "size": [
+        0.225,
+        0.1076,
+        0.1193
+      ],
+      "parts": [
+        "MOTION.splicer.lever"
+      ],
+      "clips": [
+        {
+          "name": "MOTION.splicer:press",
+          "trigger": "click",
+          "label": "누르기"
+        }
+      ],
+      "label": "필름 스플라이서",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1780
+    },
+    {
+      "node": "MOTION.lens_turret",
+      "size": [
+        0.14,
+        0.138,
+        0.1292
+      ],
+      "parts": [
+        "MOTION.lens_turret.turret"
+      ],
+      "clips": [
+        {
+          "name": "MOTION.lens_turret:turn",
+          "trigger": "click",
+          "label": "렌즈 돌리기"
+        }
+      ],
+      "label": "렌즈 터릿",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 6072
+    },
+    {
+      "node": "MOTION.video_tape",
+      "size": [
+        0.187,
+        0.1033,
+        0.0259
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "비디오테이프",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2016
+    },
+    {
+      "node": "MOTION.film_strip_loop",
+      "size": [
+        0.2834,
+        0.1194,
+        0.1371
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "필름 조각",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 404
+    },
+    {
+      "node": "MOTION.reel_spokes_empty",
+      "size": [
+        0.1791,
+        0.1791,
+        0.0174
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "빈 릴",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "floor"
+      ],
+      "tris": 2792
+    }
+  ],
+  "shop": "MOTION",
+  "notes": "projection & video equipment; see assets-src/market/MOTION_COLOR_ICON_NOTES.md"
+}

@@ -1,0 +1,962 @@
+/* 1인칭 레퍼런스 마켓 — 화면 위 글자는 적게, 선택 대상 중심. Gleora 빨강 + 좁고 굵은 Thunder. */
+.app {
+  --red: var(--logo-red);
+  --cream: #ede6d6;
+  --ink: #2a2118;
+  --ease-in: cubic-bezier(0.05, 0.7, 0.1, 1);
+  --ease-out: cubic-bezier(0.3, 0, 1, 1);
+  --spring: cubic-bezier(0.32, 0.72, 0, 1); /* 무게가 실린 감속 — 스위치·알약 버튼 */
+  --glass: rgb(244 238 226 / 0.78);
+  --hair: rgb(255 24 28 / 0.22);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-t: env(safe-area-inset-top, 0px);
+  --safe-l: env(safe-area-inset-left, 0px);
+  --safe-r: env(safe-area-inset-right, 0px);
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: var(--cream);
+  color: var(--red);
+  font-family: var(--font-logo);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.host {
+  position: absolute;
+  inset: 0;
+}
+
+.host :global(.market-canvas) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.stage {
+  position: absolute;
+  inset: 0;
+  outline: none;
+}
+
+.stage:focus-visible {
+  /* 3D 안의 선택은 물건 이름표가 보여 준다 — 화면 테두리는 얇게만 */
+  box-shadow: none;
+}
+
+.host[data-inspect] ~ .hud .hint,
+.host[data-inspect] ~ .hud .door {
+  opacity: 0;
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* ---------------- 이름표 (선택 대상) — 알약 + 작은 스위치 */
+.tagAnchor {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 3;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 160ms var(--spring);
+}
+
+.tag {
+  position: absolute;
+  bottom: 12px;
+  left: 0;
+  translate: -50% 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  white-space: nowrap;
+  padding: 7px 8px 6px 13px;
+  border-radius: 99px;
+  background: var(--red);
+  color: #fff6ea;
+  font: 600 18px/1 var(--font-logo);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 0 10px 28px -8px rgb(120 20 10 / 0.45);
+}
+
+.tag::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  width: 1px;
+  height: 12px;
+  background: linear-gradient(var(--red), transparent);
+}
+
+.tagSwitch {
+  position: relative;
+  width: 26px;
+  height: 14px;
+  border-radius: 99px;
+  background: rgb(255 246 234 / 0.3);
+}
+
+.tagSwitch::after {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #fff6ea;
+  animation: nudge 1.6s var(--spring) infinite;
+}
+
+@keyframes nudge {
+  0%,
+  55%,
+  100% {
+    transform: none;
+  }
+  75% {
+    transform: translateX(6px);
+  }
+}
+
+/* ---------------- 표지 */
+.cover {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 18px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 600ms var(--ease-out);
+}
+
+.cover[data-show] {
+  opacity: 1;
+  pointer-events: auto;
+  transition: opacity 900ms var(--ease-in) 200ms;
+}
+
+.enter {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  border: 0;
+  border-radius: 99px;
+  background: var(--red);
+  color: #fff6ea;
+  font: 600 15px/1 var(--font-logo);
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  padding: 7px 7px 7px 24px;
+  cursor: pointer;
+  box-shadow: 0 18px 40px -14px rgb(140 20 10 / 0.55);
+  transition: transform 500ms var(--spring), box-shadow 500ms var(--spring);
+}
+
+.enter i,
+.door i {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgb(255 246 234 / 0.2);
+  font-size: 14px;
+  transition: transform 500ms var(--spring), background-color 300ms var(--spring);
+}
+
+.enter:hover,
+.enter:focus-visible {
+  outline: none;
+  transform: translateY(-1px);
+  box-shadow: 0 24px 46px -14px rgb(140 20 10 / 0.6);
+}
+
+.enter:hover i,
+.enter:focus-visible i,
+.door:hover i,
+.door:focus-visible i {
+  transform: translate(2px, -1px) scale(1.06);
+  background: rgb(255 246 234 / 0.32);
+}
+
+.enter:active,
+.door:active {
+  transform: scale(0.98);
+}
+
+.enter:focus-visible,
+.door:focus-visible,
+.tool:focus-visible,
+.view:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px rgb(255 24 28 / 0.25);
+}
+
+.visit:focus-visible {
+  outline: none;
+}
+
+/* ---------------- 로딩 */
+.loading {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 14px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 400ms var(--spring);
+}
+
+.loading[data-show] {
+  opacity: 1;
+}
+
+.loadingWord {
+  font: 700 clamp(48px, 9vw, 120px) / 0.9 var(--font-logo);
+  color: var(--red);
+}
+
+.bar {
+  width: 140px;
+  height: 2px;
+  background: rgb(255 24 28 / 0.18);
+  overflow: hidden;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: var(--red);
+  transform-origin: left;
+  transition: transform 260ms var(--spring);
+}
+
+/* ---------------- HUD */
+.hud {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 500ms var(--spring);
+}
+
+.hud[data-show] {
+  opacity: 1;
+}
+
+.hud button {
+  pointer-events: auto;
+}
+
+/* 목록이 열려 있으면 도구 줄이 목록 위에 남는다 (스위치로 다시 가게로) */
+.hud[data-list] {
+  z-index: 9;
+}
+
+.hud[data-list] .shopTitle,
+.hud[data-list] .hint,
+.hud[data-list] .door,
+.hud[data-list] .back {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.back {
+  position: absolute;
+  left: calc(20px + var(--safe-l));
+  top: calc(18px + var(--safe-t));
+}
+
+.shopTitle {
+  position: absolute;
+  left: calc(32px + var(--safe-l));
+  top: calc(74px + var(--safe-t));
+  margin: 0;
+  font: 700 clamp(52px, 6.2vw, 96px) / 0.86 var(--font-logo);
+  color: var(--red);
+  text-transform: uppercase;
+  text-shadow: 0 1px 0 rgb(255 250 240 / 0.4);
+  animation: rise 640ms var(--ease-in) both;
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+}
+
+/* 도구 줄 — 화면 가장자리에서 떨어져 떠 있는 유리 알약 하나 */
+.tools {
+  position: absolute;
+  right: calc(22px + var(--safe-r));
+  top: calc(20px + var(--safe-t));
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 99px;
+  background: var(--glass);
+  backdrop-filter: blur(14px) saturate(1.2);
+  box-shadow: 0 18px 40px -22px rgb(70 40 20 / 0.35);
+}
+
+.tool {
+  border: 0;
+  border-radius: 99px;
+  background: transparent;
+  color: var(--red);
+  font: 600 15px/1 var(--font-logo);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 10px 14px 9px;
+  cursor: pointer;
+  transition: background-color 300ms var(--spring), color 300ms var(--spring), transform 300ms var(--spring);
+}
+
+.tool:hover,
+.tool[aria-expanded='true'] {
+  background: var(--red);
+  color: #fff6ea;
+}
+
+.tool:active {
+  transform: scale(0.97);
+}
+
+/* 가게 ↔ 목록 스위치 — 두 칸 위를 손잡이가 미끄러진다 */
+.view {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 0;
+  border-radius: 99px;
+  padding: 0;
+  background: rgb(255 24 28 / 0.1);
+  color: var(--red);
+  font: 600 15px/1 var(--font-logo);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.view span {
+  position: relative;
+  z-index: 1;
+  padding: 10px 14px 9px;
+  transition: color 420ms var(--spring);
+}
+
+.view i {
+  position: absolute;
+  inset: 2px 50% 2px 2px;
+  border-radius: 99px;
+  background: var(--red);
+  transition: transform 520ms var(--spring);
+}
+
+.view:not([data-on]) span:first-child,
+.view[data-on] span:nth-child(2) {
+  color: #fff6ea;
+}
+
+.view[data-on] i {
+  transform: translateX(calc(100% + 0px));
+}
+
+.view:active i {
+  scale: 0.96;
+}
+
+.door {
+  position: absolute;
+  left: 50%;
+  bottom: calc(64px + var(--safe-b));
+  translate: -50% 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  border: 0;
+  border-radius: 99px;
+  background: var(--red);
+  color: #fff6ea;
+  font: 600 19px/1 var(--font-logo);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 6px 6px 6px 20px;
+  cursor: pointer;
+  box-shadow: 0 18px 40px -14px rgb(140 20 10 / 0.55);
+  transition: transform 400ms var(--spring), opacity 300ms var(--spring);
+  animation: rise 420ms var(--spring) both;
+}
+
+.hint {
+  position: absolute;
+  left: 50%;
+  bottom: calc(18px + var(--safe-b));
+  translate: -50% 0;
+  margin: 0;
+  white-space: nowrap;
+  padding: 9px 14px 8px 18px;
+  border-radius: 99px;
+  background: var(--glass);
+  backdrop-filter: blur(14px) saturate(1.2);
+  font: 600 12px/1 var(--font-logo);
+  letter-spacing: 0.3em;
+  color: rgb(179 32 28 / 0.95);
+  transition: opacity 800ms var(--spring);
+}
+
+.hint b {
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  margin: 0 0.6em;
+}
+
+.hint[data-hide] {
+  opacity: 0;
+}
+
+/* ---------------- 검사 패널 — 받침(바깥 테) 안에 판이 놓인 이중 구조 */
+.inspect {
+  position: absolute;
+  z-index: 5;
+  right: calc(32px + var(--safe-r));
+  top: 50%;
+  translate: 0 -50%;
+  width: min(392px, 34vw);
+  max-height: calc(100% - 48px);
+  padding: 0;
+  border-radius: 24px;
+  background: none;
+  box-shadow: 0 40px 80px -34px rgb(60 30 10 / 0.45);
+  color: var(--ink);
+  animation: panel 620ms var(--spring) both;
+  user-select: text;
+  -webkit-user-select: text;
+  touch-action: auto;
+  display: flex;
+}
+
+.inspectCore {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 24px 22px 16px;
+  border-radius: 24px;
+  background: rgb(246 240 228 / 0.96);
+}
+
+@keyframes panel {
+  from {
+    opacity: 0;
+    transform: translateX(28px) scale(0.98);
+  }
+}
+
+.kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 14px;
+}
+
+.eyebrow {
+  padding: 5px 10px 4px;
+  border-radius: 99px;
+  background: rgb(255 24 28 / 0.1);
+  color: var(--red);
+  font: 600 12px/1 var(--font-logo);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.object {
+  color: #7a6a58;
+  font: 500 11px/1 var(--font-mono);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.siteName {
+  margin: 0;
+  font: 700 clamp(40px, 4.4vw, 64px) / 0.9 var(--font-logo);
+  color: var(--red);
+  overflow-wrap: anywhere;
+}
+
+.url {
+  margin: 12px 0 0;
+  font: 500 13px/1.3 var(--font-mono);
+  color: #5a4c3d;
+  overflow-wrap: anywhere;
+}
+
+.clips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 16px;
+}
+
+.clip {
+  border: 0;
+  border-radius: 99px;
+  background: rgb(90 60 30 / 0.07);
+  color: var(--ink);
+  font: 600 13px/1 var(--font-logo);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 8px 12px 7px;
+  cursor: pointer;
+  transition: background-color 300ms var(--spring), color 300ms var(--spring), transform 300ms var(--spring);
+}
+
+.clip:hover,
+.clip:focus-visible {
+  background: var(--red);
+  color: #fff6ea;
+  outline: none;
+}
+
+.clip:active {
+  transform: scale(0.97);
+}
+
+/* 방문 스위치 — 홈 안의 손잡이. 손을 올리면 움찔, 누르면 끝까지 밀리며 홈이 빨갛게 찬다 */
+.visit {
+  --knob: 44px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(var(--knob) + 8px);
+  margin-top: 22px;
+  border-radius: 99px;
+  background: rgb(255 24 28 / 0.1);
+  color: var(--red);
+  text-decoration: none;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: pan-y; /* 가로로 미는 동작은 스위치가 받는다 */
+  container-type: inline-size;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.visit::before {
+  /* 켜지며 차오르는 빨강 */
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--red);
+  transform: translateX(-101%);
+  transition: transform 520ms var(--spring);
+}
+
+.visitText {
+  position: relative;
+  padding-left: var(--knob);
+  font: 600 14px/1 var(--font-logo);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  transition: color 420ms var(--spring), transform 520ms var(--spring), opacity 300ms var(--spring);
+}
+
+.knob {
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  display: grid;
+  place-items: center;
+  width: var(--knob);
+  height: var(--knob);
+  border-radius: 50%;
+  background: var(--red);
+  color: #fff6ea;
+  font-size: 17px;
+  transition: transform 520ms var(--spring), background-color 420ms var(--spring), color 420ms var(--spring);
+}
+
+.visit:hover .knob,
+.visit:focus-visible .knob {
+  transform: translateX(12px);
+}
+
+.visit:hover .visitText,
+.visit:focus-visible .visitText {
+  transform: translateX(6px);
+}
+
+.visit:active .knob {
+  transform: translateX(12px) scale(0.95);
+}
+
+/* 끄는 동안 — 손잡이와 빨강이 손가락을 그대로 따라온다 */
+.visit[data-drag] {
+  cursor: grabbing;
+}
+
+.visit[data-drag] .knob {
+  transform: translateX(var(--drag));
+  transition: none;
+}
+
+.visit[data-drag]::before {
+  transform: translateX(calc(-100% + var(--drag) + var(--knob)));
+  transition: none;
+}
+
+.visit[data-drag] .visitText {
+  opacity: 0.35;
+}
+
+.visit[data-on]::before {
+  transform: none;
+}
+
+.visit[data-on] .knob {
+  transform: translateX(calc(100cqw - var(--knob) - 8px));
+  background: #fff6ea;
+  color: var(--red);
+}
+
+.visit[data-on] .visitText {
+  color: #fff6ea;
+  transform: translateX(calc(var(--knob) * -1));
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-top: 10px;
+}
+
+.ghostBtn {
+  border: 0;
+  border-radius: 99px;
+  background: none;
+  color: #5a4c3d;
+  font: 600 13px/1 var(--font-logo);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 9px 10px 8px;
+  cursor: pointer;
+  transition: background-color 300ms var(--spring), color 300ms var(--spring);
+}
+
+.ghostBtn:hover,
+.ghostBtn:focus-visible {
+  color: var(--red);
+  background: rgb(255 24 28 / 0.08);
+  outline: none;
+}
+
+.key {
+  font: 500 10px/1 var(--font-mono);
+  letter-spacing: 0;
+  border-radius: 5px;
+  background: rgb(90 60 30 / 0.08);
+  padding: 3px 5px;
+  margin-left: 5px;
+  opacity: 0.6;
+}
+
+.help {
+  margin-left: auto;
+  font: 500 10px/1 var(--font-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #9a8a76;
+}
+
+/* ---------------- 가게 바로 가기 */
+.menu {
+  position: absolute;
+  z-index: 10;
+  right: calc(22px + var(--safe-r));
+  top: calc(76px + var(--safe-t));
+  max-height: calc(100% - 100px);
+  overflow: auto;
+  padding: 0;
+  border-radius: 22px;
+  box-shadow: 0 40px 80px -34px rgb(60 30 10 / 0.45);
+  animation: panel 520ms var(--spring) both;
+}
+
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 10px 6px;
+  border-radius: 22px;
+  background: rgb(246 240 228 / 0.96);
+}
+
+.menu li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  animation: rise 520ms var(--spring) both;
+  animation-delay: calc(var(--n, 0) * 30ms);
+}
+
+.menu li:nth-child(2) { --n: 1; }
+.menu li:nth-child(3) { --n: 2; }
+.menu li:nth-child(4) { --n: 3; }
+.menu li:nth-child(5) { --n: 4; }
+.menu li:nth-child(6) { --n: 5; }
+.menu li:nth-child(7) { --n: 6; }
+.menu li:nth-child(8) { --n: 7; }
+.menu li:nth-child(9) { --n: 8; }
+
+.menuShop,
+.menuList {
+  border: 0;
+  background: none;
+  cursor: pointer;
+  color: var(--red);
+  border-radius: 99px;
+  transition: background-color 300ms var(--spring), color 300ms var(--spring), transform 300ms var(--spring);
+}
+
+.menuShop {
+  font: 700 34px/1 var(--font-logo);
+  padding: 5px 14px 4px;
+  text-align: left;
+}
+
+.menuList {
+  font: 600 12px/1 var(--font-logo);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #7a6a58;
+  padding: 8px 12px 7px;
+}
+
+.menuList b {
+  font: 500 11px/1 var(--font-mono);
+  letter-spacing: 0;
+  margin-left: 4px;
+}
+
+.menuShop:hover,
+.menuShop:focus-visible {
+  transform: translateX(4px);
+  outline: none;
+}
+
+.menuList:hover,
+.menuList:focus-visible {
+  background: var(--red);
+  color: #fff6ea;
+  outline: none;
+}
+
+/* ---------------- 텍스트 목록 (Frame 6) */
+.list {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  background: rgb(240 233 218 / 0.94);
+  backdrop-filter: blur(10px);
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(1.015);
+  transition: opacity 380ms var(--spring), transform 520ms var(--spring);
+  touch-action: pan-y;
+}
+
+.list[data-show] {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+.listClose {
+  position: absolute;
+  right: calc(24px + var(--safe-r));
+  top: calc(26px + var(--safe-t));
+  border: 0;
+  border-radius: 99px;
+  background: rgb(255 24 28 / 0.1);
+  color: var(--red);
+  font: 600 14px/1 var(--font-logo);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 10px 14px 9px;
+  cursor: pointer;
+}
+
+/* ---------------- 사이트로 빨려 드는 전환 — 한 점에서 퍼지는 원이 화면을 덮는다 */
+.portal {
+  position: fixed;
+  z-index: 20;
+  left: var(--px);
+  top: var(--py);
+  width: 300vmax;
+  height: 300vmax;
+  margin: -150vmax 0 0 -150vmax;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fffaf0 0 48.6%, var(--red) 48.9% 49.6%, rgb(255 24 28 / 0) 50%);
+  pointer-events: none;
+  opacity: 0;
+  transform: scale(0.004);
+  transition: transform 520ms var(--spring), opacity 400ms var(--spring);
+}
+
+.portal[data-on] {
+  opacity: 1;
+  transform: scale(1);
+  transition: transform 400ms cubic-bezier(0.7, 0, 0.84, 0) 200ms, opacity 120ms linear 200ms;
+}
+
+/* ---------------- 터치 스틱 */
+.joy {
+  position: absolute;
+  z-index: 4;
+  left: calc(26px + var(--safe-l));
+  bottom: calc(44px + var(--safe-b));
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: rgb(240 233 218 / 0.34);
+  touch-action: none;
+}
+
+.joy span {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 46px;
+  height: 46px;
+  margin: -23px 0 0 -23px;
+  border-radius: 50%;
+  background: rgb(255 24 28 / 0.78);
+  transform: translate(calc(var(--x) * 37px), calc(var(--y) * 37px));
+}
+
+/* ---------------- 좁은·세로 화면 */
+@media (max-width: 720px), (max-aspect-ratio: 4 / 5) {
+  /* 도구 줄이 위를 다 쓰므로 뒤로 가기와 가게 이름은 한 줄 아래로 */
+  .back {
+    top: calc(66px + var(--safe-t));
+  }
+
+  .shopTitle {
+    left: calc(20px + var(--safe-l));
+    top: calc(104px + var(--safe-t));
+    font-size: 52px;
+  }
+
+  .tool,
+  .view {
+    font-size: 13px;
+  }
+
+  .tool,
+  .view span {
+    padding: 9px 10px 8px;
+  }
+
+  .inspect {
+    left: calc(10px + var(--safe-l));
+    right: calc(10px + var(--safe-r));
+    top: auto;
+    bottom: calc(10px + var(--safe-b));
+    translate: 0 0;
+    width: auto;
+    max-height: 50%;
+    border-radius: 26px;
+    animation-name: sheet;
+  }
+
+  .inspectCore {
+    padding: 18px 16px 12px;
+    border-radius: 20px;
+  }
+
+  @keyframes sheet {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+  }
+
+  .siteName {
+    font-size: 40px;
+  }
+
+  .hint {
+    font-size: 11px;
+    letter-spacing: 0.16em;
+  }
+
+  .door {
+    bottom: calc(180px + var(--safe-b));
+  }
+}
+
+/* 가로 모바일 — 키가 낮다 */
+@media (max-height: 480px) {
+  .inspect {
+    top: 10px;
+    bottom: 10px;
+    translate: 0 0;
+    max-height: none;
+    width: min(340px, 46vw);
+    left: auto;
+  }
+
+  .shopTitle {
+    font-size: 44px;
+    top: calc(50px + var(--safe-t));
+  }
+
+  .joy {
+    bottom: calc(18px + var(--safe-b));
+    width: 104px;
+    height: 104px;
+  }
+
+  .door {
+    bottom: calc(40px + var(--safe-b));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shopTitle,
+  .door,
+  .inspect,
+  .menu,
+  .menu li,
+  .tagSwitch::after {
+    animation: none;
+  }
+
+  .portal {
+    display: none;
+  }
+}

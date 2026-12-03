@@ -1,0 +1,118 @@
+{
+  "kit": "stock_web",
+  "file": "src/assets/market/stock_web.glb",
+  "bytes": 203284,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "STOCK.web.floppy_boxes",
+      "size": [
+        0.2038,
+        0.096,
+        0.1098
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "플로피 디스크 상자",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ]
+    },
+    {
+      "node": "STOCK.web.keyboard_stack",
+      "size": [
+        0.4471,
+        0.0996,
+        0.1973
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "키보드 더미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ]
+    },
+    {
+      "node": "STOCK.web.mouse_tray",
+      "size": [
+        0.3,
+        0.067,
+        0.2
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "마우스 트레이",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ]
+    },
+    {
+      "node": "STOCK.web.binder_row",
+      "size": [
+        0.2866,
+        0.3,
+        0.17
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "설명서 바인더 줄",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf"
+      ]
+    },
+    {
+      "node": "STOCK.web.cd_spindle",
+      "size": [
+        0.1389,
+        0.1165,
+        0.1379
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "공 CD 통",
+      "role": "prop",
+      "display": [
+        "shelf"
+      ]
+    },
+    {
+      "node": "STOCK.web.top_boxes",
+      "size": [
+        0.52,
+        0.7384,
+        0.291
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "컴퓨터 부품 상자 더미",
+      "role": "prop",
+      "display": [
+        "top"
+      ]
+    },
+    {
+      "node": "STOCK.web.floor_monitor",
+      "size": [
+        0.44,
+        0.7788,
+        0.42
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "모니터 상자",
+      "role": "prop",
+      "display": [
+        "floor"
+      ]
+    }
+  ]
+}

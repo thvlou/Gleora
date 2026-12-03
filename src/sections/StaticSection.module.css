@@ -38,20 +38,6 @@
   filter: blur(6px);
 }
 
-.cover[data-away] .image {
-  opacity: 0;
-  scale: 0.9;
-  filter: blur(12px);
-}
-
-.cover[data-away] .image:nth-of-type(2) {
-  transition-delay: 60ms;
-}
-
-.cover[data-away] .image:nth-of-type(3) {
-  transition-delay: 120ms;
-}
-
 /* 정전기 중에는 로고 전체가 미세하게 떤다 */
 .logo[data-charged] {
   transform: translate(var(--shake-x, 0px), var(--shake-y, 0px));
@@ -84,28 +70,6 @@
   pointer-events: none;
 }
 
-.image {
-  position: absolute;
-  pointer-events: none;
-  transition: opacity 640ms ease, scale 760ms cubic-bezier(0.3, 0, 0.2, 1), filter 640ms ease;
-}
-
-.imageFill {
-  position: relative;
-  width: 100%;
-  height: 100%;
-}
-
-.imageImg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  max-width: none;
-  object-fit: cover;
-  pointer-events: none;
-}
-
 /* 메인 → 표지 */
 .back {
   position: absolute;
@@ -114,12 +78,11 @@
   z-index: 2;
   padding: 10px 14px;
   border: 0;
-  border-radius: 999px;
-  background: rgb(255 255 255 / 0.55);
-  backdrop-filter: blur(8px);
-  font: 400 24px/1 var(--font-logo);
+  background: none;
+  /* 처음 모습 그대로 — 피쳐 이름표·목록의 Thunder 와 따로 둔다 */
+  font: 400 24px/1 'League Gothic', 'Arial Narrow', sans-serif;
   letter-spacing: 0.01em;
-  color: var(--logo-red);
+  color: #f8181c;
   cursor: pointer;
   opacity: 0;
   translate: 0 -8px;
@@ -134,6 +97,28 @@
   transition-delay: 400ms;
 }
 
+/* 로고와 같은 정전기 — 버튼 전체 떨림 + 글자별 떨림·잔상 */
+.back[data-charged] {
+  transform: translate(var(--shake-x, 0px), var(--shake-y, 0px));
+}
+
+.backLetter {
+  position: relative;
+  display: inline-block;
+  will-change: transform;
+}
+
+.backGlyph {
+  position: relative;
+}
+
+/* 텍스트 잔상 — 로고 잔상의 면 색을 글자 모양으로 오려낸다 */
+.ghostText {
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 .back:focus-visible {
   outline: 2px solid #1d1a14;
   outline-offset: 3px;
@@ -141,12 +126,10 @@
 
 @media (prefers-reduced-motion: reduce) {
   .logo,
-  .image,
   .back {
     transition-property: opacity;
   }
-  .cover[data-away] .logo,
-  .cover[data-away] .image {
+  .cover[data-away] .logo {
     scale: 1;
     filter: none;
   }

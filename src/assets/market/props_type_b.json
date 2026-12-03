@@ -1,0 +1,291 @@
+{
+  "kit": "props_type_b",
+  "file": "src/assets/market/props_type_b.glb",
+  "bytes": 4611788,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "TYPE.platen_press_small",
+      "size": [
+        0.3,
+        0.3159,
+        0.294
+      ],
+      "parts": [
+        "TYPE.platen_press_small.handle",
+        "TYPE.platen_press_small.platen",
+        "TYPE.platen_press_small.rollers"
+      ],
+      "clips": [
+        {
+          "name": "TYPE.platen_press_small:pull",
+          "trigger": "click",
+          "label": "손잡이 당기기"
+        }
+      ],
+      "label": "탁상 활판 인쇄기",
+      "role": "hero",
+      "display": [
+        "counter",
+        "table",
+        "shelf"
+      ],
+      "tris": 11964
+    },
+    {
+      "node": "TYPE.embossing_seal",
+      "size": [
+        0.1144,
+        0.169,
+        0.2102
+      ],
+      "parts": [
+        "TYPE.embossing_seal.lever",
+        "TYPE.embossing_seal.plunger"
+      ],
+      "clips": [
+        {
+          "name": "TYPE.embossing_seal:press",
+          "trigger": "click",
+          "label": "레버 누르기"
+        }
+      ],
+      "label": "엠보싱 도장기",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 5736
+    },
+    {
+      "node": "TYPE.numbering_machine",
+      "size": [
+        0.0691,
+        0.1428,
+        0.0957
+      ],
+      "parts": [
+        "TYPE.numbering_machine.plunger",
+        "TYPE.numbering_machine.spring"
+      ],
+      "clips": [
+        {
+          "name": "TYPE.numbering_machine:press",
+          "trigger": "click",
+          "label": "누르기"
+        }
+      ],
+      "label": "넘버링기",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3786
+    },
+    {
+      "node": "TYPE.chase_lockup",
+      "size": [
+        0.28,
+        0.0235,
+        0.22
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "판틀에 짠 조판",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3106
+    },
+    {
+      "node": "TYPE.galley_tray",
+      "size": [
+        0.3,
+        0.0263,
+        0.18
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "황동 조판 트레이",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2722
+    },
+    {
+      "node": "TYPE.lead_type_bundle",
+      "size": [
+        0.1071,
+        0.0238,
+        0.0848
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "묶은 금속 활자",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1238
+    },
+    {
+      "node": "TYPE.quoin_key_set",
+      "size": [
+        0.1438,
+        0.0145,
+        0.0846
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "쿼인과 열쇠",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3008
+    },
+    {
+      "node": "TYPE.ribbon_tins",
+      "size": [
+        0.133,
+        0.042,
+        0.1351
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "타자기 리본 깡통",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2896
+    },
+    {
+      "node": "TYPE.calligraphy_set",
+      "size": [
+        0.26,
+        0.035,
+        0.16
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "서예 도구 세트",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 7000
+    },
+    {
+      "node": "TYPE.nib_holder_tray",
+      "size": [
+        0.19,
+        0.015,
+        0.08
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "펜대 트레이",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2520
+    },
+    {
+      "node": "TYPE.ornament_card_stack",
+      "size": [
+        0.1572,
+        0.024,
+        0.1926
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "장식 활판 카드 묶음",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 162
+    },
+    {
+      "node": "TYPE.drafting_set_case",
+      "size": [
+        0.236,
+        0.1401,
+        0.1493
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "제도기 케이스",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3412
+    },
+    {
+      "node": "TYPE.linen_tester",
+      "size": [
+        0.047,
+        0.0515,
+        0.0498
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "접이식 확대경",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 4804
+    },
+    {
+      "node": "TYPE.wood_type_numeral_7",
+      "size": [
+        0.0682,
+        0.099,
+        0.0235
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "나무 활자 7",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 132
+    }
+  ],
+  "feature": "type",
+  "supplements": "props_type"
+}

@@ -1,0 +1,10 @@
+import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).resolve().parent))
+import market_core as m
+m.reset()
+r = m.empty("SMOKE.cam")
+body = m.box("SMOKE.cam.body", (0,0,.05), (.14,.04,.08), m.pbr("smoke leather","leatherette",seed=2,size=256), r)
+lens = m.empty("SMOKE.cam.lens", (0,-.02,.05), r)
+m.cyl("lens barrel", (0,-.02,0), .022, .04, m.pbr("smoke chrome","chrome",metallic=1,seed=3,size=256), lens, axis="Y")
+m.anim(lens, "location", [(1,(0,-.02,.05)),(15,(0,-.05,.05)),(30,(0,-.02,.05))], "SMOKE.cam:focus")
+man, step, cols = m.export("_smoke", [r], {"SMOKE.cam": {"label": "test"}})
+m.preview("_smoke", step, cols, res=(400,300), samples=8)

@@ -1,0 +1,118 @@
+{
+  "kit": "props_icon_c",
+  "file": "src/assets/market/props_icon_c.glb",
+  "bytes": 1195788,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "ICON.neon_arrow",
+      "size": [
+        0.3,
+        0.2006,
+        0.1209
+      ],
+      "parts": [
+        "ICON.neon_arrow.glow",
+        "ICON.neon_arrow.toggle"
+      ],
+      "clips": [
+        {
+          "name": "ICON.neon_arrow:switch",
+          "trigger": "toggle",
+          "label": "네온 스위치"
+        }
+      ],
+      "label": "네온 화살표 견본",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 7788
+    },
+    {
+      "node": "ICON.pictogram_lightbox",
+      "size": [
+        0.203,
+        0.23,
+        0.1431
+      ],
+      "parts": [
+        "ICON.pictogram_lightbox.cover"
+      ],
+      "clips": [
+        {
+          "name": "ICON.pictogram_lightbox:cover",
+          "trigger": "toggle",
+          "label": "덮개 열기"
+        }
+      ],
+      "label": "보행자 그림 표시등",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "wall"
+      ],
+      "tris": 7566
+    },
+    {
+      "node": "ICON.sign_bracket",
+      "size": [
+        0.3375,
+        0.3,
+        0.04
+      ],
+      "parts": [
+        "ICON.sign_bracket.hook"
+      ],
+      "clips": [
+        {
+          "name": "ICON.sign_bracket:swing",
+          "trigger": "click",
+          "label": "고리 흔들기"
+        }
+      ],
+      "label": "연철 간판 걸이",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "wall"
+      ],
+      "tris": 4828
+    },
+    {
+      "node": "ICON.door_number_set",
+      "size": [
+        0.2509,
+        0.1601,
+        0.1416
+      ],
+      "parts": [
+        "ICON.door_number_set.plate"
+      ],
+      "clips": [
+        {
+          "name": "ICON.door_number_set:flip",
+          "trigger": "click",
+          "label": "번지판 젖히기"
+        }
+      ],
+      "label": "경첩 달린 번지판 묶음",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3220
+    }
+  ],
+  "shop": "ICON",
+  "notes": "image-reference items (cells 1-4) — see assets-src/market/IMAGE_ASSETS.md"
+}

@@ -1,0 +1,235 @@
+{
+  "kit": "env_decor",
+  "file": "src/assets/market/env_decor.glb",
+  "bytes": 2590504,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "DECOR.wire_grid",
+      "size": [
+        2.0,
+        1.8,
+        0.03
+      ],
+      "parts": [
+        "DECOR.wire_grid.hang_0",
+        "DECOR.wire_grid.hang_1",
+        "DECOR.wire_grid.hang_2",
+        "DECOR.wire_grid.hang_3",
+        "DECOR.wire_grid.hang_4"
+      ],
+      "clips": [],
+      "label": "철망 패널",
+      "role": "prop",
+      "display": [
+        "wall"
+      ],
+      "tris": 1048,
+      "mount_z": 0.95,
+      "grid_pitch": 0.1,
+      "slots": [
+        "DECOR.wire_grid.hang_0",
+        "DECOR.wire_grid.hang_1",
+        "DECOR.wire_grid.hang_2",
+        "DECOR.wire_grid.hang_3",
+        "DECOR.wire_grid.hang_4"
+      ],
+      "slot_note": "cable_hank_* 루트(고리 꼭대기)를 그대로 놓으면 가로 철사에 걸린다"
+    },
+    {
+      "node": "DECOR.cable_hank_a",
+      "size": [
+        0.3485,
+        0.6995,
+        0.0992
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "감은 케이블 다발 — 검정",
+      "role": "prop",
+      "display": [
+        "hang"
+      ],
+      "tris": 2828,
+      "origin": "고리 꼭대기 (매다는 점). 아래(웹 -Y)로 0.7 m"
+    },
+    {
+      "node": "DECOR.cable_hank_b",
+      "size": [
+        0.3463,
+        0.6995,
+        0.0894
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "감은 케이블 다발 — 회색",
+      "role": "prop",
+      "display": [
+        "hang"
+      ],
+      "tris": 2786,
+      "origin": "고리 꼭대기 (매다는 점). 아래(웹 -Y)로 0.7 m"
+    },
+    {
+      "node": "DECOR.cable_hank_c",
+      "size": [
+        0.3492,
+        0.6995,
+        0.0995
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "감은 케이블 다발 — 플러그",
+      "role": "prop",
+      "display": [
+        "hang"
+      ],
+      "tris": 2834,
+      "origin": "고리 꼭대기 (매다는 점). 아래(웹 -Y)로 0.7 m"
+    },
+    {
+      "node": "DECOR.tube_light",
+      "size": [
+        1.25,
+        0.55,
+        0.12
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "형광등 기구",
+      "role": "prop",
+      "display": [
+        "hang"
+      ],
+      "tris": 872,
+      "origin": "천장 매다는 점 (위). 아래(웹 -Y)로 0.55 m",
+      "tubes_local": [
+        [
+          0,
+          -0.5235,
+          0.03
+        ],
+        [
+          0,
+          -0.5235,
+          -0.03
+        ]
+      ],
+      "tube_length": 1.15,
+      "glow_material": "decor tube glow"
+    },
+    {
+      "node": "DECOR.bulb_cord",
+      "size": [
+        0.08,
+        0.9,
+        0.08
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "나전구",
+      "role": "prop",
+      "display": [
+        "hang"
+      ],
+      "tris": 936,
+      "origin": "천장 매다는 점 (위). 아래(웹 -Y)로 0.9 m",
+      "bulb_local": [
+        0,
+        -0.868,
+        0
+      ],
+      "glow_material": "decor bulb glow"
+    },
+    {
+      "node": "DECOR.projector_screen",
+      "size": [
+        2.6,
+        1.7,
+        0.08
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "영사 스크린",
+      "role": "prop",
+      "display": [
+        "wall"
+      ],
+      "tris": 576,
+      "face": "DECOR.projector_screen.face",
+      "face_size": [
+        2.3,
+        1.385
+      ],
+      "face_uv": "0..1 (u 오른쪽, v 위)"
+    },
+    {
+      "node": "DECOR.curtain",
+      "size": [
+        2.0,
+        3.1,
+        0.149
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "벨벳 커튼",
+      "role": "prop",
+      "display": [
+        "wall"
+      ],
+      "tris": 1772,
+      "tile": 2.0,
+      "note": "여러 폭을 2 m 간격으로 나란히 이어 벽을 덮는다"
+    },
+    {
+      "node": "DECOR.sign_plates_a",
+      "size": [
+        1.6,
+        1.1,
+        0.041
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "에나멜 표지판 묶음 A",
+      "role": "prop",
+      "display": [
+        "wall"
+      ],
+      "tris": 1476
+    },
+    {
+      "node": "DECOR.sign_plates_b",
+      "size": [
+        1.6,
+        1.1,
+        0.0398
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "에나멜 표지판 묶음 B",
+      "role": "prop",
+      "display": [
+        "wall"
+      ],
+      "tris": 1328
+    },
+    {
+      "node": "DECOR.paint_cans",
+      "size": [
+        0.5994,
+        0.5001,
+        0.4018
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "페인트 깡통 무더기",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 3262
+    }
+  ],
+  "notes": "THEMES.md env_decor. 바닥·벽 모듈 원점 = 바닥 중앙, 매다는 모듈 원점 = 맨 위 매다는 점. 발광 재질 'decor tube glow' / 'decor bulb glow' 는 런타임이 세기를 조절한다."
+}

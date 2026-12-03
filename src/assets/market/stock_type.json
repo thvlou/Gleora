@@ -1,0 +1,126 @@
+{
+  "kit": "stock_type",
+  "file": "src/assets/market/stock_type.glb",
+  "bytes": 558732,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "STOCK.type.case_stack",
+      "size": [
+        0.3691,
+        0.114,
+        0.2382
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "활자 케이스 더미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 144
+    },
+    {
+      "node": "STOCK.type.slug_bundles",
+      "size": [
+        0.1979,
+        0.0522,
+        0.1072
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "묶은 활자 덩어리",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 256
+    },
+    {
+      "node": "STOCK.type.wood_type_tray",
+      "size": [
+        0.25,
+        0.0721,
+        0.1808
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "나무 활자 쟁반",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 256
+    },
+    {
+      "node": "STOCK.type.ink_kit",
+      "size": [
+        0.2222,
+        0.091,
+        0.1238
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "잉크 롤러·깡통",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 444
+    },
+    {
+      "node": "STOCK.type.paper_bundle",
+      "size": [
+        0.2755,
+        0.1274,
+        0.1714
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "노끈 묶은 종이 다발",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "back"
+      ],
+      "tris": 84
+    },
+    {
+      "node": "STOCK.type.top_cases",
+      "size": [
+        0.4992,
+        0.6151,
+        0.2954
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "활자 케이스·상자 더미",
+      "role": "prop",
+      "display": [
+        "top"
+      ],
+      "tris": 372
+    },
+    {
+      "node": "STOCK.type.floor_crate",
+      "size": [
+        0.5,
+        0.4625,
+        0.4005
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "활자 상자 더미",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 256
+    }
+  ]
+}

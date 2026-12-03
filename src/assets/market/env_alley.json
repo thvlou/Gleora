@@ -1,0 +1,385 @@
+{
+  "kit": "env_alley",
+  "file": "src/assets/market/env_alley.glb",
+  "bytes": 6287316,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "ENV.ground_tile",
+      "size": [
+        4.0,
+        0.0636,
+        4.0
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "골목 바닥 4×4 m",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 2224
+    },
+    {
+      "node": "ENV.stall_front_a",
+      "size": [
+        5.38,
+        3.3782,
+        3.9854
+      ],
+      "parts": [
+        "ENV.stall_front_a.door",
+        "ENV.stall_front_a.lamp",
+        "ENV.stall_front_a.ledge_l",
+        "ENV.stall_front_a.ledge_r",
+        "ENV.stall_front_a.shelf_l",
+        "ENV.stall_front_a.shelf_r",
+        "ENV.stall_front_a.sign"
+      ],
+      "clips": [],
+      "label": "가게 전면 A — 녹슨 철골·판자",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 20678,
+      "sign": "ENV.stall_front_a.sign",
+      "door": "ENV.stall_front_a.door",
+      "lamp": "ENV.stall_front_a.lamp",
+      "slots": [
+        "ENV.stall_front_a.ledge_l",
+        "ENV.stall_front_a.ledge_r",
+        "ENV.stall_front_a.shelf_l",
+        "ENV.stall_front_a.shelf_r"
+      ],
+      "doorway": {
+        "centre_web": [
+          0,
+          0,
+          -1.2
+        ],
+        "width": 1.4,
+        "height": 2.15
+      }
+    },
+    {
+      "node": "ENV.stall_front_b",
+      "size": [
+        5.105,
+        3.6187,
+        4.163
+      ],
+      "parts": [
+        "ENV.stall_front_b.door",
+        "ENV.stall_front_b.lamp",
+        "ENV.stall_front_b.ledge_l",
+        "ENV.stall_front_b.ledge_r",
+        "ENV.stall_front_b.shelf_l",
+        "ENV.stall_front_b.shelf_r",
+        "ENV.stall_front_b.sign"
+      ],
+      "clips": [],
+      "label": "가게 전면 B — 회벽·칠한 나무",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 6922,
+      "sign": "ENV.stall_front_b.sign",
+      "door": "ENV.stall_front_b.door",
+      "lamp": "ENV.stall_front_b.lamp",
+      "slots": [
+        "ENV.stall_front_b.ledge_l",
+        "ENV.stall_front_b.ledge_r",
+        "ENV.stall_front_b.shelf_l",
+        "ENV.stall_front_b.shelf_r"
+      ],
+      "doorway": {
+        "centre_web": [
+          0,
+          0,
+          -1.2
+        ],
+        "width": 1.4,
+        "height": 2.15
+      }
+    },
+    {
+      "node": "ENV.stall_front_c",
+      "size": [
+        5.38,
+        3.5139,
+        3.88
+      ],
+      "parts": [
+        "ENV.stall_front_c.door",
+        "ENV.stall_front_c.lamp",
+        "ENV.stall_front_c.ledge_l",
+        "ENV.stall_front_c.ledge_r",
+        "ENV.stall_front_c.shelf_l",
+        "ENV.stall_front_c.shelf_r",
+        "ENV.stall_front_c.sign"
+      ],
+      "clips": [],
+      "label": "가게 전면 C — 골함석·셔터",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 12364,
+      "sign": "ENV.stall_front_c.sign",
+      "door": "ENV.stall_front_c.door",
+      "lamp": "ENV.stall_front_c.lamp",
+      "slots": [
+        "ENV.stall_front_c.ledge_l",
+        "ENV.stall_front_c.ledge_r",
+        "ENV.stall_front_c.shelf_l",
+        "ENV.stall_front_c.shelf_r"
+      ],
+      "doorway": {
+        "centre_web": [
+          0,
+          0,
+          -1.2
+        ],
+        "width": 1.4,
+        "height": 2.15
+      }
+    },
+    {
+      "node": "ENV.signboard",
+      "size": [
+        1.5,
+        1.0794,
+        1.0601
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "간판",
+      "role": "prop",
+      "display": [
+        "wall"
+      ],
+      "tris": 1666,
+      "face": "ENV.signboard.face",
+      "face_size": [
+        1.4,
+        0.65
+      ]
+    },
+    {
+      "node": "ENV.awning_cloth_red",
+      "size": [
+        5.0099,
+        1.2033,
+        1.8272
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "빨간 천 차양",
+      "role": "prop",
+      "display": [
+        "wall"
+      ],
+      "tris": 6268,
+      "origin": "mount line (top), hangs below / in front"
+    },
+    {
+      "node": "ENV.awning_cloth_cream",
+      "size": [
+        5.0099,
+        0.94,
+        1.672
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "줄무늬 크림 천 차양",
+      "role": "prop",
+      "display": [
+        "wall"
+      ],
+      "tris": 6268,
+      "origin": "mount line (top), hangs below / in front"
+    },
+    {
+      "node": "ENV.awning_tarp_yellow",
+      "size": [
+        5.0099,
+        1.321,
+        1.7479
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "노란 방수포 차양",
+      "role": "prop",
+      "display": [
+        "wall"
+      ],
+      "tris": 6684,
+      "origin": "mount line (top), hangs below / in front"
+    },
+    {
+      "node": "ENV.pole_wires",
+      "size": [
+        10.0005,
+        6.06,
+        2.635
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "전봇대와 전선",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 7420
+    },
+    {
+      "node": "ENV.bulb_string",
+      "size": [
+        5.0021,
+        0.5442,
+        0.0609
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "백열전구 줄",
+      "role": "prop",
+      "display": [
+        "hang"
+      ],
+      "tris": 4188,
+      "origin": "mount line (top), hangs below / in front"
+    },
+    {
+      "node": "ENV.umbrella_market",
+      "size": [
+        2.26,
+        2.2,
+        2.26
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "시장 파라솔",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 1980
+    },
+    {
+      "node": "ENV.table_round",
+      "size": [
+        0.65,
+        0.745,
+        0.65
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "녹슨 원형 탁자",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 1486
+    },
+    {
+      "node": "ENV.chair_folding",
+      "size": [
+        0.4376,
+        0.9118,
+        0.5452
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "접이식 의자",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 1496
+    },
+    {
+      "node": "ENV.crate_wood",
+      "size": [
+        0.56,
+        0.3,
+        0.3822
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "나무 상자",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 740
+    },
+    {
+      "node": "ENV.crate_metal",
+      "size": [
+        0.6139,
+        0.328,
+        0.416
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "함석 상자",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 740
+    },
+    {
+      "node": "ENV.bucket_flowers",
+      "size": [
+        0.4391,
+        0.7416,
+        0.5118
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "꽃 양동이",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 4588
+    },
+    {
+      "node": "ENV.clothes_rack",
+      "size": [
+        1.31,
+        1.6622,
+        0.5807
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "옷걸이 행거",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 5232
+    },
+    {
+      "node": "ENV.stool",
+      "size": [
+        0.36,
+        0.6185,
+        0.36
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "둥근 의자",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 512
+    }
+  ],
+  "notes": "see assets-src/market/ENV_NOTES.md"
+}

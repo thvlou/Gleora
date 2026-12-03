@@ -1,0 +1,174 @@
+{
+  "kit": "stock_motion_b",
+  "file": "src/assets/market/stock_motion_b.glb",
+  "bytes": 355936,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "STOCK.motion.core_basket",
+      "size": [
+        0.233,
+        0.105,
+        0.233
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "필름 코어 바구니",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 652,
+      "tint": [
+        "stock motion b core plastic tint"
+      ]
+    },
+    {
+      "node": "STOCK.motion.splice_tape_spindle",
+      "size": [
+        0.128,
+        0.164,
+        0.1261
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "스플라이싱 테이프 축",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "back"
+      ],
+      "tris": 400,
+      "tint": [
+        "stock motion b spindle base tint",
+        "stock motion b tape colour tint"
+      ]
+    },
+    {
+      "node": "STOCK.motion.bulb_cartons",
+      "size": [
+        0.1284,
+        0.1226,
+        0.1269
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "영사 전구 상자",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "back"
+      ],
+      "tris": 60,
+      "tint": [
+        "stock motion b bulb carton tint"
+      ]
+    },
+    {
+      "node": "STOCK.motion.tape_sleeves",
+      "size": [
+        0.172,
+        0.1883,
+        0.1397
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "비디오테이프 줄",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "back"
+      ],
+      "tris": 136,
+      "tint": [
+        "stock motion b tape sleeve tint"
+      ]
+    },
+    {
+      "node": "STOCK.motion.tripod_heads",
+      "size": [
+        0.248,
+        0.1253,
+        0.143
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "삼각대 헤드",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 506,
+      "tint": [
+        "stock motion b head paint tint"
+      ]
+    },
+    {
+      "node": "STOCK.motion.cable_drums",
+      "size": [
+        0.2862,
+        0.2138,
+        0.1601
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "케이블 드럼",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 524,
+      "tint": [
+        "stock motion b drum paint tint"
+      ]
+    },
+    {
+      "node": "STOCK.motion.can_rack",
+      "size": [
+        0.24,
+        0.2023,
+        0.2007
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "철사 선반의 필름 깡통",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 612,
+      "tint": [
+        "stock motion b can paint tint"
+      ]
+    },
+    {
+      "node": "STOCK.motion.gel_fan",
+      "size": [
+        0.2528,
+        0.0098,
+        0.258
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "색 젤 시트",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 90,
+      "tint": [
+        "stock motion b gel amber tint",
+        "stock motion b gel blue tint",
+        "stock motion b gel green tint",
+        "stock motion b gel red tint",
+        "stock motion b gel yellow tint"
+      ]
+    }
+  ]
+}

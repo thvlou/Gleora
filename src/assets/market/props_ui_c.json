@@ -1,0 +1,118 @@
+{
+  "kit": "props_ui_c",
+  "file": "src/assets/market/props_ui_c.glb",
+  "bytes": 1895608,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "UI.estop_box",
+      "size": [
+        0.0886,
+        0.1413,
+        0.086
+      ],
+      "parts": [
+        "UI.estop_box.plunger"
+      ],
+      "clips": [
+        {
+          "name": "UI.estop_box:press",
+          "trigger": "click",
+          "label": "누르기"
+        }
+      ],
+      "label": "비상 정지 버튼함",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2590
+    },
+    {
+      "node": "UI.twin_vu_panel",
+      "size": [
+        0.25,
+        0.132,
+        0.0768
+      ],
+      "parts": [
+        "UI.twin_vu_panel.needle_l",
+        "UI.twin_vu_panel.needle_r"
+      ],
+      "clips": [
+        {
+          "name": "UI.twin_vu_panel:swing",
+          "trigger": "click",
+          "label": "바늘 흔들기"
+        }
+      ],
+      "label": "쌍 VU 미터 패널",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2772
+    },
+    {
+      "node": "UI.seg_display_board",
+      "size": [
+        0.175,
+        0.1,
+        0.0639
+      ],
+      "parts": [
+        "UI.seg_display_board.segments",
+        "UI.seg_display_board.toggle"
+      ],
+      "clips": [
+        {
+          "name": "UI.seg_display_board:power",
+          "trigger": "toggle",
+          "label": "켜기"
+        }
+      ],
+      "label": "7세그먼트 표시 기판",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3084
+    },
+    {
+      "node": "UI.rotary_cam_switch",
+      "size": [
+        0.08,
+        0.08,
+        0.0962
+      ],
+      "parts": [
+        "UI.rotary_cam_switch.lever"
+      ],
+      "clips": [
+        {
+          "name": "UI.rotary_cam_switch:turn",
+          "trigger": "click",
+          "label": "레버 돌리기"
+        }
+      ],
+      "label": "로터리 캠 스위치",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 5132
+    }
+  ],
+  "shop": "UI",
+  "supplement_of": "props_ui",
+  "reference": "asset-refs/ui/prop-reference-sheet.png 1-4"
+}

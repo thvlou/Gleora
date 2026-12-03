@@ -1,0 +1,118 @@
+{
+  "kit": "stock_code",
+  "file": "src/assets/market/stock_code.glb",
+  "bytes": 301612,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "STOCK.code.cable_spools",
+      "size": [
+        0.2369,
+        0.1415,
+        0.1501
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "전선 릴",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ]
+    },
+    {
+      "node": "STOCK.code.board_stack",
+      "size": [
+        0.2729,
+        0.0782,
+        0.2097
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "기판 더미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ]
+    },
+    {
+      "node": "STOCK.code.parts_cassette",
+      "size": [
+        0.24,
+        0.22,
+        0.172
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "부품 서랍함",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf"
+      ]
+    },
+    {
+      "node": "STOCK.code.psu_bricks",
+      "size": [
+        0.2141,
+        0.0903,
+        0.1893
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "어댑터 더미",
+      "role": "prop",
+      "display": [
+        "shelf"
+      ]
+    },
+    {
+      "node": "STOCK.code.tube_boxes",
+      "size": [
+        0.2526,
+        0.2625,
+        0.1256
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "부품 상자 줄",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf"
+      ]
+    },
+    {
+      "node": "STOCK.code.top_crates",
+      "size": [
+        0.5355,
+        0.5625,
+        0.2929
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "운반 상자 더미",
+      "role": "prop",
+      "display": [
+        "top"
+      ]
+    },
+    {
+      "node": "STOCK.code.floor_crate",
+      "size": [
+        0.554,
+        0.3993,
+        0.414
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "고물 상자",
+      "role": "prop",
+      "display": [
+        "floor"
+      ]
+    }
+  ]
+}

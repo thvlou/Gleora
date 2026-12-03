@@ -1,0 +1,346 @@
+{
+  "kit": "env_shop",
+  "file": "src/assets/market/env_shop.glb",
+  "bytes": 4596832,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "ENV.room_floor",
+      "size": [
+        2.0,
+        0.059,
+        2.0
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "가게 바닥 2×2 m",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 652,
+      "tile": 2.0
+    },
+    {
+      "node": "ENV.room_wall",
+      "size": [
+        2.0,
+        3.2,
+        0.345
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "가게 벽 — 회벽·판자",
+      "role": "prop",
+      "display": [
+        "wall"
+      ],
+      "tris": 788,
+      "tile": 2.0,
+      "face": "y=0 facing -Y",
+      "ao": true
+    },
+    {
+      "node": "ENV.room_wall_b",
+      "size": [
+        2.05,
+        3.2,
+        0.15
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "가게 벽 — 함석·합판",
+      "role": "prop",
+      "display": [
+        "wall"
+      ],
+      "tris": 1912,
+      "tile": 2.0,
+      "face": "y=0 facing -Y",
+      "ao": true
+    },
+    {
+      "node": "ENV.room_ceiling",
+      "size": [
+        2.0,
+        0.405,
+        2.0
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "가게 천장 — 보·채광창",
+      "role": "prop",
+      "display": [
+        "ceiling"
+      ],
+      "tris": 750,
+      "tile": 2.0,
+      "ceiling_z": 3.2,
+      "origin": "floor level",
+      "ao": true
+    },
+    {
+      "node": "ENV.shelf_wall",
+      "size": [
+        2.0,
+        2.2,
+        0.45
+      ],
+      "parts": [
+        "ENV.shelf_wall.slot_0",
+        "ENV.shelf_wall.slot_1",
+        "ENV.shelf_wall.slot_2",
+        "ENV.shelf_wall.slot_3",
+        "ENV.shelf_wall.slot_4"
+      ],
+      "clips": [],
+      "label": "철제 벽 선반",
+      "role": "prop",
+      "display": [
+        "wall"
+      ],
+      "tris": 1728,
+      "slots": [
+        "ENV.shelf_wall.slot_0",
+        "ENV.shelf_wall.slot_1",
+        "ENV.shelf_wall.slot_2",
+        "ENV.shelf_wall.slot_3",
+        "ENV.shelf_wall.slot_4"
+      ],
+      "shelf_z": [
+        0.35,
+        0.75,
+        1.15,
+        1.55,
+        1.95
+      ],
+      "shelf_depth": 0.42,
+      "ao": true
+    },
+    {
+      "node": "ENV.glass_cabinet",
+      "size": [
+        1.6,
+        0.955,
+        0.605
+      ],
+      "parts": [
+        "ENV.glass_cabinet.slot_deck",
+        "ENV.glass_cabinet.slot_in_0",
+        "ENV.glass_cabinet.slot_in_1",
+        "ENV.glass_cabinet.slot_top"
+      ],
+      "clips": [],
+      "label": "유리 진열장",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 1072,
+      "slots": [
+        "ENV.glass_cabinet.slot_top",
+        "ENV.glass_cabinet.slot_in_0",
+        "ENV.glass_cabinet.slot_in_1",
+        "ENV.glass_cabinet.slot_deck"
+      ],
+      "ao": true
+    },
+    {
+      "node": "ENV.counter",
+      "size": [
+        2.04,
+        0.952,
+        0.735
+      ],
+      "parts": [
+        "ENV.counter.slot_top"
+      ],
+      "clips": [],
+      "label": "나무 카운터",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 880,
+      "slots": [
+        "ENV.counter.slot_top"
+      ],
+      "ao": true
+    },
+    {
+      "node": "ENV.drawer_cabinet",
+      "size": [
+        0.92,
+        1.305,
+        0.575
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "부품 서랍장",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 4532,
+      "ao": true
+    },
+    {
+      "node": "ENV.pegboard",
+      "size": [
+        2.0,
+        1.2,
+        0.1976
+      ],
+      "parts": [
+        "ENV.pegboard.hook_0",
+        "ENV.pegboard.hook_1",
+        "ENV.pegboard.hook_2",
+        "ENV.pegboard.hook_3",
+        "ENV.pegboard.hook_4",
+        "ENV.pegboard.hook_5"
+      ],
+      "clips": [],
+      "label": "타공판",
+      "role": "prop",
+      "display": [
+        "wall"
+      ],
+      "tris": 1544,
+      "slots": [
+        "ENV.pegboard.hook_0",
+        "ENV.pegboard.hook_1",
+        "ENV.pegboard.hook_2",
+        "ENV.pegboard.hook_3",
+        "ENV.pegboard.hook_4",
+        "ENV.pegboard.hook_5"
+      ],
+      "ao": true
+    },
+    {
+      "node": "ENV.pendant_lamp",
+      "size": [
+        0.45,
+        0.99,
+        0.45
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "법랑 펜던트 등",
+      "role": "prop",
+      "display": [
+        "hang"
+      ],
+      "tris": 1040,
+      "origin": "ceiling mount (top)",
+      "bulb_local": [
+        0,
+        -0.91,
+        0
+      ]
+    },
+    {
+      "node": "ENV.desk_lamp_arm",
+      "size": [
+        0.4962,
+        0.7247,
+        0.2278
+      ],
+      "parts": [
+        "ENV.desk_lamp_arm.head"
+      ],
+      "clips": [],
+      "label": "관절 스탠드",
+      "role": "prop",
+      "display": [
+        "counter",
+        "table"
+      ],
+      "tris": 2450
+    },
+    {
+      "node": "ENV.stool_bar",
+      "size": [
+        0.4559,
+        0.8214,
+        0.4559
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "높은 의자",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 592
+    },
+    {
+      "node": "ENV.crate_stack",
+      "size": [
+        1.144,
+        0.6,
+        0.4534
+      ],
+      "parts": [
+        "ENV.crate_stack.crate_a",
+        "ENV.crate_stack.crate_b",
+        "ENV.crate_stack.crate_c"
+      ],
+      "clips": [],
+      "label": "쌓인 나무 상자",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 1980
+    },
+    {
+      "node": "ENV.box_stack",
+      "size": [
+        1.14,
+        1.0905,
+        0.493
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "쌓인 종이 상자",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 304,
+      "ao": true
+    },
+    {
+      "node": "ENV.exit_frame",
+      "size": [
+        3.7,
+        3.22,
+        2.445
+      ],
+      "parts": [
+        "ENV.exit_frame.door_l",
+        "ENV.exit_frame.door_r"
+      ],
+      "clips": [
+        {
+          "name": "ENV.exit_frame:open",
+          "trigger": "toggle",
+          "label": "문"
+        }
+      ],
+      "label": "안쪽 출구 벽",
+      "role": "prop",
+      "display": [
+        "wall"
+      ],
+      "tris": 2614,
+      "backdrop": "ENV.exit_frame.backdrop",
+      "doorway": {
+        "width": 1.6,
+        "height": 2.25
+      }
+    }
+  ],
+  "notes": "see assets-src/market/ENV_NOTES.md"
+}

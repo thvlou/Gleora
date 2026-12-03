@@ -1,0 +1,121 @@
+{
+  "kit": "props_web_c",
+  "file": "src/assets/market/props_web_c.glb",
+  "bytes": 1096672,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "WEB.pc_speakers",
+      "size": [
+        0.176,
+        0.16,
+        0.1275
+      ],
+      "parts": [
+        "WEB.pc_speakers.volume"
+      ],
+      "clips": [
+        {
+          "name": "WEB.pc_speakers:volume",
+          "trigger": "click",
+          "label": "볼륨 돌리기"
+        }
+      ],
+      "label": "PC 스피커 한 쌍",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "ref_cell": 1,
+      "tris": 2056
+    },
+    {
+      "node": "WEB.box_modem",
+      "size": [
+        0.2002,
+        0.0481,
+        0.1723
+      ],
+      "parts": [
+        "WEB.box_modem.leds",
+        "WEB.box_modem.rocker"
+      ],
+      "clips": [
+        {
+          "name": "WEB.box_modem:power",
+          "trigger": "click",
+          "label": "전원 스위치"
+        }
+      ],
+      "label": "외장 모뎀",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "ref_cell": 2,
+      "tris": 920
+    },
+    {
+      "node": "WEB.trackball",
+      "size": [
+        0.1268,
+        0.0752,
+        0.1762
+      ],
+      "parts": [
+        "WEB.trackball.ball"
+      ],
+      "clips": [
+        {
+          "name": "WEB.trackball:roll",
+          "trigger": "click",
+          "label": "공 굴리기"
+        }
+      ],
+      "label": "트랙볼",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "ref_cell": 3,
+      "tris": 3398
+    },
+    {
+      "node": "WEB.game_pad",
+      "size": [
+        0.1722,
+        0.0364,
+        0.1238
+      ],
+      "parts": [
+        "WEB.game_pad.rocker"
+      ],
+      "clips": [
+        {
+          "name": "WEB.game_pad:rocker",
+          "trigger": "click",
+          "label": "방향 버튼"
+        }
+      ],
+      "label": "유선 게임패드",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "ref_cell": 4,
+      "tris": 3268
+    }
+  ],
+  "shop": "WEB",
+  "supplement_of": "props_web",
+  "source": "IMAGE_ASSETS.md"
+}

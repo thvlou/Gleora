@@ -1,0 +1,147 @@
+{
+  "kit": "stock_graphic_b",
+  "file": "src/assets/market/stock_graphic_b.glb",
+  "bytes": 362016,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "STOCK.graphic.paper_wire_rack",
+      "size": [
+        0.259,
+        0.304,
+        0.199
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "철사 선반의 색지",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 318
+    },
+    {
+      "node": "STOCK.graphic.masking_tape_tower",
+      "size": [
+        0.108,
+        0.123,
+        0.108
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "마스킹 테이프 탑",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "back"
+      ],
+      "tris": 318
+    },
+    {
+      "node": "STOCK.graphic.ink_bottle_row",
+      "size": [
+        0.1876,
+        0.132,
+        0.06
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "잉크 병 줄",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "back",
+        "counter"
+      ],
+      "tris": 390
+    },
+    {
+      "node": "STOCK.graphic.chipboard_lean",
+      "size": [
+        0.272,
+        0.3094,
+        0.0642
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "기대어 세운 칩보드",
+      "role": "prop",
+      "display": [
+        "back",
+        "shelf"
+      ],
+      "tris": 36
+    },
+    {
+      "node": "STOCK.graphic.pencil_tin",
+      "size": [
+        0.1522,
+        0.1868,
+        0.107
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "색연필 깡통",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 692
+    },
+    {
+      "node": "STOCK.graphic.tied_print_rolls",
+      "size": [
+        0.2196,
+        0.1035,
+        0.2214
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "묶은 인쇄물 두루마리",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 380
+    },
+    {
+      "node": "STOCK.graphic.clipboard_rail",
+      "size": [
+        0.372,
+        0.295,
+        0.1
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "클립보드 걸이",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "back"
+      ],
+      "tris": 426
+    },
+    {
+      "node": "STOCK.graphic.sketchbook_stack",
+      "size": [
+        0.2206,
+        0.0505,
+        0.1687
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "크라프트 스케치북 더미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 114
+    }
+  ]
+}

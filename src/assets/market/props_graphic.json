@@ -1,0 +1,355 @@
+{
+  "kit": "props_graphic",
+  "file": "src/assets/market/props_graphic.glb",
+  "bytes": 3305148,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "GRAPHIC.proof_press",
+      "size": [
+        0.56,
+        0.2573,
+        0.302
+      ],
+      "parts": [
+        "GRAPHIC.proof_press.carriage",
+        "GRAPHIC.proof_press.cylinder"
+      ],
+      "clips": [
+        {
+          "name": "GRAPHIC.proof_press:roll",
+          "trigger": "click",
+          "label": "롤러 굴리기"
+        }
+      ],
+      "label": "탁상 교정 인쇄기",
+      "role": "hero",
+      "display": [
+        "counter",
+        "table",
+        "shelf"
+      ],
+      "tris": 7154
+    },
+    {
+      "node": "GRAPHIC.ink_roller_tray",
+      "size": [
+        0.32,
+        0.1293,
+        0.2
+      ],
+      "parts": [
+        "GRAPHIC.ink_roller_tray.brayer",
+        "GRAPHIC.ink_roller_tray.roller"
+      ],
+      "clips": [
+        {
+          "name": "GRAPHIC.ink_roller_tray:roll",
+          "trigger": "click",
+          "label": "롤러 밀기"
+        }
+      ],
+      "label": "잉크 롤러와 잉크판",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2326
+    },
+    {
+      "node": "GRAPHIC.portfolio_case",
+      "size": [
+        0.5141,
+        0.0254,
+        0.3224
+      ],
+      "parts": [
+        "GRAPHIC.portfolio_case.cover"
+      ],
+      "clips": [
+        {
+          "name": "GRAPHIC.portfolio_case:open",
+          "trigger": "toggle",
+          "label": "열기"
+        }
+      ],
+      "label": "천 포트폴리오 케이스",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 806
+    },
+    {
+      "node": "GRAPHIC.screen_frame",
+      "size": [
+        0.46,
+        0.1056,
+        0.36
+      ],
+      "parts": [
+        "GRAPHIC.screen_frame.frame",
+        "GRAPHIC.screen_frame.squeegee"
+      ],
+      "clips": [
+        {
+          "name": "GRAPHIC.screen_frame:pull",
+          "trigger": "click",
+          "label": "스퀴지 밀기"
+        }
+      ],
+      "label": "실크스크린 틀",
+      "role": "hero",
+      "display": [
+        "counter",
+        "table",
+        "shelf"
+      ],
+      "tris": 1982
+    },
+    {
+      "node": "GRAPHIC.poster_roll",
+      "size": [
+        0.4204,
+        0.0564,
+        0.1782
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "말린 포스터",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2028
+    },
+    {
+      "node": "GRAPHIC.poster_framed",
+      "size": [
+        0.23,
+        0.313,
+        0.1442
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "액자 포스터",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "wall"
+      ],
+      "tris": 900
+    },
+    {
+      "node": "GRAPHIC.newspaper_stack",
+      "size": [
+        0.3182,
+        0.0732,
+        0.2292
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "묶은 신문 더미",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "floor"
+      ],
+      "tris": 1118
+    },
+    {
+      "node": "GRAPHIC.postcard_rack_small",
+      "size": [
+        0.201,
+        0.416,
+        0.201
+      ],
+      "parts": [
+        "GRAPHIC.postcard_rack_small.spinner"
+      ],
+      "clips": [
+        {
+          "name": "GRAPHIC.postcard_rack_small:spin",
+          "trigger": "click",
+          "label": "돌리기"
+        }
+      ],
+      "label": "엽서 회전 진열대",
+      "role": "item",
+      "display": [
+        "counter",
+        "table"
+      ],
+      "tris": 2796
+    },
+    {
+      "node": "GRAPHIC.book_stack_design",
+      "size": [
+        0.3094,
+        0.1092,
+        0.2613
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "디자인 화집 더미",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1020
+    },
+    {
+      "node": "GRAPHIC.zine_bundle",
+      "size": [
+        0.2108,
+        0.0284,
+        0.2548
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "진 묶음",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 968
+    },
+    {
+      "node": "GRAPHIC.printing_plate",
+      "size": [
+        0.12,
+        0.089,
+        0.0614
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "인쇄 동판",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 6048
+    },
+    {
+      "node": "GRAPHIC.paper_ream",
+      "size": [
+        0.3315,
+        0.1108,
+        0.2434
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "포장된 종이 묶음",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "floor"
+      ],
+      "tris": 282
+    },
+    {
+      "node": "GRAPHIC.mockup_box",
+      "size": [
+        0.1252,
+        0.2351,
+        0.0969
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "패키지 목업 상자",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 198
+    },
+    {
+      "node": "GRAPHIC.sticker_sheet_tin",
+      "size": [
+        0.123,
+        0.0859,
+        0.1371
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "스티커 틴 케이스",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 448
+    },
+    {
+      "node": "GRAPHIC.paper_offcuts",
+      "size": [
+        0.2513,
+        0.0141,
+        0.2128
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "종이 자투리",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 162
+    },
+    {
+      "node": "GRAPHIC.ink_cans",
+      "size": [
+        0.2439,
+        0.093,
+        0.1535
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "잉크 캔",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "floor"
+      ],
+      "tris": 2242
+    },
+    {
+      "node": "GRAPHIC.poster_tube_bundle",
+      "size": [
+        0.572,
+        0.1185,
+        0.175
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "포스터 통 묶음",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "floor"
+      ],
+      "tris": 1186
+    }
+  ],
+  "feature": "graphic"
+}

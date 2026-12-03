@@ -1,0 +1,98 @@
+{
+  "kit": "props_ui_b",
+  "file": "src/assets/market/props_ui_b.glb",
+  "bytes": 2568260,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "UI.oscilloscope_small",
+      "size": [
+        0.2668,
+        0.1885,
+        0.3469
+      ],
+      "parts": [
+        "UI.oscilloscope_small.pilot",
+        "UI.oscilloscope_small.power_switch",
+        "UI.oscilloscope_small.screen",
+        "UI.oscilloscope_small.trace"
+      ],
+      "clips": [
+        {
+          "name": "UI.oscilloscope_small:power",
+          "trigger": "toggle",
+          "label": "켜기"
+        }
+      ],
+      "label": "소형 오실로스코프",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 12514
+    },
+    {
+      "node": "UI.patch_bay",
+      "size": [
+        0.34,
+        0.0455,
+        0.1486
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "패치 베이",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 10094
+    },
+    {
+      "node": "UI.thumbwheel_set",
+      "size": [
+        0.12,
+        0.0669,
+        0.1175
+      ],
+      "parts": [
+        "UI.thumbwheel_set.face"
+      ],
+      "clips": [],
+      "label": "썸휠 스위치",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 4166
+    },
+    {
+      "node": "UI.round_gauge_cluster",
+      "size": [
+        0.24,
+        0.1256,
+        0.0973
+      ],
+      "parts": [
+        "UI.round_gauge_cluster.panel"
+      ],
+      "clips": [],
+      "label": "원형 계기판",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 5182
+    }
+  ],
+  "shop": "UI",
+  "supplement_of": "props_ui"
+}

@@ -1,0 +1,162 @@
+{
+  "kit": "env_fixtures",
+  "file": "src/assets/market/env_fixtures.glb",
+  "bytes": 3520268,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "FIX.wood_shelf",
+      "size": [
+        2.0,
+        2.2,
+        0.45
+      ],
+      "parts": [
+        "FIX.wood_shelf.slot_0",
+        "FIX.wood_shelf.slot_1",
+        "FIX.wood_shelf.slot_2",
+        "FIX.wood_shelf.slot_3",
+        "FIX.wood_shelf.slot_4"
+      ],
+      "clips": [],
+      "label": "짙은 나무 선반",
+      "role": "prop",
+      "display": [
+        "wall"
+      ],
+      "tris": 3376,
+      "shelf_z": [
+        0.35,
+        0.75,
+        1.15,
+        1.55,
+        1.95
+      ],
+      "shelf_depth": 0.42,
+      "back": "y=+0.225 (wall side)",
+      "slots": [
+        "FIX.wood_shelf.slot_0",
+        "FIX.wood_shelf.slot_1",
+        "FIX.wood_shelf.slot_2",
+        "FIX.wood_shelf.slot_3",
+        "FIX.wood_shelf.slot_4"
+      ],
+      "ao": true
+    },
+    {
+      "node": "FIX.vitrine",
+      "size": [
+        0.95,
+        1.95,
+        0.5
+      ],
+      "parts": [
+        "FIX.vitrine.slot_0",
+        "FIX.vitrine.slot_1",
+        "FIX.vitrine.slot_2",
+        "FIX.vitrine.slot_3",
+        "FIX.vitrine.slot_deck"
+      ],
+      "clips": [],
+      "label": "세로 유리 진열장",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 2776,
+      "shelf_z": [
+        0.45,
+        0.85,
+        1.25,
+        1.65
+      ],
+      "shelf_depth": 0.406,
+      "deck_z": 0.303,
+      "slots": [
+        "FIX.vitrine.slot_0",
+        "FIX.vitrine.slot_1",
+        "FIX.vitrine.slot_2",
+        "FIX.vitrine.slot_3",
+        "FIX.vitrine.slot_deck"
+      ],
+      "ao": true
+    },
+    {
+      "node": "FIX.flat_file",
+      "size": [
+        1.9,
+        0.95,
+        0.85
+      ],
+      "parts": [
+        "FIX.flat_file.slot_top"
+      ],
+      "clips": [],
+      "label": "도면 서랍장",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 3212,
+      "top_z": 0.95,
+      "slots": [
+        "FIX.flat_file.slot_top"
+      ],
+      "ao": true
+    },
+    {
+      "node": "FIX.type_cabinet",
+      "size": [
+        1.9,
+        1.45,
+        0.7
+      ],
+      "parts": [
+        "FIX.type_cabinet.slot_work"
+      ],
+      "clips": [],
+      "label": "활자 케이스 캐비닛",
+      "role": "prop",
+      "display": [
+        "floor"
+      ],
+      "tris": 5136,
+      "work_z": 1.05,
+      "work_depth": 0.4,
+      "work_y_blender": [
+        -0.35,
+        0.05
+      ],
+      "work_z_web": [
+        -0.05,
+        0.35
+      ],
+      "case_top_z": 1.45,
+      "slots": [
+        "FIX.type_cabinet.slot_work"
+      ],
+      "ao": true
+    },
+    {
+      "node": "FIX.swatch_wall",
+      "size": [
+        2.0,
+        1.6,
+        0.12
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "페인트 색 견본대",
+      "role": "prop",
+      "display": [
+        "wall"
+      ],
+      "tris": 1660,
+      "mount_z": 0.95,
+      "back": "y=+0.06 (wall side)",
+      "ao": true
+    }
+  ],
+  "notes": "assets-src/market/THEMES.md › env_fixtures"
+}

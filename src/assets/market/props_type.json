@@ -1,0 +1,443 @@
+{
+  "kit": "props_type",
+  "file": "src/assets/market/props_type.glb",
+  "bytes": 4120436,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "TYPE.typewriter_portable",
+      "size": [
+        0.355,
+        0.276,
+        0.3108
+      ],
+      "parts": [
+        "TYPE.typewriter_portable.carriage",
+        "TYPE.typewriter_portable.key_E",
+        "TYPE.typewriter_portable.key_H",
+        "TYPE.typewriter_portable.key_T",
+        "TYPE.typewriter_portable.platen",
+        "TYPE.typewriter_portable.return_lever",
+        "TYPE.typewriter_portable.typebar"
+      ],
+      "clips": [
+        {
+          "name": "TYPE.typewriter_portable:key_press",
+          "trigger": "click",
+          "label": "타자 치기"
+        },
+        {
+          "name": "TYPE.typewriter_portable:carriage_return",
+          "trigger": "click",
+          "label": "줄 바꾸기"
+        }
+      ],
+      "label": "휴대용 타자기",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 16038
+    },
+    {
+      "node": "TYPE.type_case_drawer",
+      "size": [
+        0.52,
+        0.1391,
+        0.3805
+      ],
+      "parts": [
+        "TYPE.type_case_drawer.drawer"
+      ],
+      "clips": [
+        {
+          "name": "TYPE.type_case_drawer:pull",
+          "trigger": "toggle",
+          "label": "서랍 열기"
+        }
+      ],
+      "label": "활자 케이스 서랍",
+      "role": "hero",
+      "display": [
+        "counter",
+        "table",
+        "shelf"
+      ],
+      "tris": 14198
+    },
+    {
+      "node": "TYPE.composing_stick",
+      "size": [
+        0.23,
+        0.0264,
+        0.072
+      ],
+      "parts": [
+        "TYPE.composing_stick.clamp_lever",
+        "TYPE.composing_stick.knee"
+      ],
+      "clips": [
+        {
+          "name": "TYPE.composing_stick:adjust",
+          "trigger": "click",
+          "label": "폭 조절"
+        }
+      ],
+      "label": "조판 스틱",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3568
+    },
+    {
+      "node": "TYPE.label_maker",
+      "size": [
+        0.225,
+        0.1088,
+        0.07
+      ],
+      "parts": [
+        "TYPE.label_maker.dial",
+        "TYPE.label_maker.tape",
+        "TYPE.label_maker.trigger"
+      ],
+      "clips": [
+        {
+          "name": "TYPE.label_maker:squeeze",
+          "trigger": "click",
+          "label": "글자 찍기"
+        }
+      ],
+      "label": "엠보싱 라벨기",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2506
+    },
+    {
+      "node": "TYPE.wood_type_letter_A",
+      "size": [
+        0.0966,
+        0.099,
+        0.0235
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "나무 활자 A",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 156
+    },
+    {
+      "node": "TYPE.wood_type_letter_G",
+      "size": [
+        0.103,
+        0.114,
+        0.0235
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "나무 활자 G",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 228
+    },
+    {
+      "node": "TYPE.wood_type_letter_R",
+      "size": [
+        0.0696,
+        0.086,
+        0.0235
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "나무 활자 R",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 236
+    },
+    {
+      "node": "TYPE.wood_type_ampersand",
+      "size": [
+        0.0969,
+        0.109,
+        0.0235
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "나무 활자 &",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 332
+    },
+    {
+      "node": "TYPE.metal_sort_tray",
+      "size": [
+        0.2,
+        0.0264,
+        0.13
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "납 활자 판",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1150
+    },
+    {
+      "node": "TYPE.rubber_stamp_set",
+      "size": [
+        0.2,
+        0.1663,
+        0.1686
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "고무 도장 세트",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3110
+    },
+    {
+      "node": "TYPE.date_stamp",
+      "size": [
+        0.062,
+        0.135,
+        0.048
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "날짜 도장",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1008
+    },
+    {
+      "node": "TYPE.ink_pad_tin",
+      "size": [
+        0.112,
+        0.0802,
+        0.0983
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "스탬프 잉크패드",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 918
+    },
+    {
+      "node": "TYPE.specimen_book",
+      "size": [
+        0.304,
+        0.0077,
+        0.243
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "활자 견본집",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 264
+    },
+    {
+      "node": "TYPE.stencil_letters",
+      "size": [
+        0.27,
+        0.0764,
+        0.052
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "황동 스텐실 글자",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1572
+    },
+    {
+      "node": "TYPE.fountain_pen_case",
+      "size": [
+        0.1926,
+        0.0995,
+        0.1038
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "만년필 케이스",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1692
+    },
+    {
+      "node": "TYPE.pencil_cup",
+      "size": [
+        0.0965,
+        0.2111,
+        0.1036
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "연필꽂이",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1042
+    },
+    {
+      "node": "TYPE.letter_scale",
+      "size": [
+        0.13,
+        0.1497,
+        0.09
+      ],
+      "parts": [
+        "TYPE.letter_scale.needle",
+        "TYPE.letter_scale.platform"
+      ],
+      "clips": [
+        {
+          "name": "TYPE.letter_scale:weigh",
+          "trigger": "click",
+          "label": "무게 달기"
+        }
+      ],
+      "label": "편지 저울",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1924
+    },
+    {
+      "node": "TYPE.sealing_wax_set",
+      "size": [
+        0.17,
+        0.03,
+        0.1002
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "봉랍 세트",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1930
+    },
+    {
+      "node": "TYPE.paper_stack_ruled",
+      "size": [
+        0.2978,
+        0.0137,
+        0.3496
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "줄 노트 종이 더미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 172
+    },
+    {
+      "node": "TYPE.type_spacing_bits",
+      "size": [
+        0.1366,
+        0.012,
+        0.1046
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "조판 공목",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 228
+    },
+    {
+      "node": "TYPE.string_ball",
+      "size": [
+        0.1386,
+        0.0847,
+        0.0919
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "노끈 뭉치",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1982
+    }
+  ],
+  "feature": "type"
+}

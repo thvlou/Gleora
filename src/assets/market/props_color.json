@@ -1,0 +1,294 @@
+{
+  "kit": "props_color",
+  "file": "src/assets/market/props_color.glb",
+  "bytes": 2382080,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "COLOR.swatch_fan",
+      "size": [
+        0.09,
+        0.2356,
+        0.05
+      ],
+      "parts": [
+        "COLOR.swatch_fan.strip00",
+        "COLOR.swatch_fan.strip01",
+        "COLOR.swatch_fan.strip02",
+        "COLOR.swatch_fan.strip03",
+        "COLOR.swatch_fan.strip04",
+        "COLOR.swatch_fan.strip05",
+        "COLOR.swatch_fan.strip06",
+        "COLOR.swatch_fan.strip07",
+        "COLOR.swatch_fan.strip08",
+        "COLOR.swatch_fan.strip09",
+        "COLOR.swatch_fan.strip10",
+        "COLOR.swatch_fan.strip11",
+        "COLOR.swatch_fan.strip12",
+        "COLOR.swatch_fan.strip13",
+        "COLOR.swatch_fan.strip14",
+        "COLOR.swatch_fan.strip15",
+        "COLOR.swatch_fan.strip16",
+        "COLOR.swatch_fan.strip17",
+        "COLOR.swatch_fan.strip18",
+        "COLOR.swatch_fan.strip19",
+        "COLOR.swatch_fan.strip20",
+        "COLOR.swatch_fan.strip21",
+        "COLOR.swatch_fan.strip22",
+        "COLOR.swatch_fan.strip23"
+      ],
+      "clips": [
+        {
+          "name": "COLOR.swatch_fan:fan",
+          "trigger": "toggle",
+          "label": "부채 펼치기"
+        }
+      ],
+      "label": "색 견본 부채",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2088
+    },
+    {
+      "node": "COLOR.pigment_jar_set",
+      "size": [
+        0.3,
+        0.125,
+        0.1612
+      ],
+      "parts": [
+        "COLOR.pigment_jar_set.lid_cad_red",
+        "COLOR.pigment_jar_set.lid_cad_yellow"
+      ],
+      "clips": [
+        {
+          "name": "COLOR.pigment_jar_set:lids",
+          "trigger": "click",
+          "label": "뚜껑 들기"
+        }
+      ],
+      "label": "안료병 세트",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 10996
+    },
+    {
+      "node": "COLOR.prism_box",
+      "size": [
+        0.2216,
+        0.0729,
+        0.1357
+      ],
+      "parts": [
+        "COLOR.prism_box.lid"
+      ],
+      "clips": [
+        {
+          "name": "COLOR.prism_box:lid",
+          "trigger": "toggle",
+          "label": "뚜껑 열기"
+        }
+      ],
+      "label": "프리즘 상자",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3658
+    },
+    {
+      "node": "COLOR.colour_cube_small",
+      "size": [
+        0.1361,
+        0.1808,
+        0.1361
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "색 입체 모형",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 6784
+    },
+    {
+      "node": "COLOR.filter_wallet",
+      "size": [
+        0.224,
+        0.006,
+        0.131
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "젤 필터 지갑",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 728
+    },
+    {
+      "node": "COLOR.paint_tube_tin",
+      "size": [
+        0.172,
+        0.1313,
+        0.1352
+      ],
+      "parts": [
+        "COLOR.paint_tube_tin.lid"
+      ],
+      "clips": [],
+      "label": "물감 튜브 깡통",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 5392
+    },
+    {
+      "node": "COLOR.colour_wheel_card",
+      "size": [
+        0.2,
+        0.2146,
+        0.1044
+      ],
+      "parts": [
+        "COLOR.colour_wheel_card.disc"
+      ],
+      "clips": [
+        {
+          "name": "COLOR.colour_wheel_card:turn",
+          "trigger": "click",
+          "label": "원판 돌리기"
+        }
+      ],
+      "label": "색상환 카드",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "wall"
+      ],
+      "tris": 612
+    },
+    {
+      "node": "COLOR.dye_bottles",
+      "size": [
+        0.15,
+        0.0873,
+        0.0503
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "염료 병",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3178
+    },
+    {
+      "node": "COLOR.watercolour_box",
+      "size": [
+        0.17,
+        0.021,
+        0.085
+      ],
+      "parts": [
+        "COLOR.watercolour_box.lid"
+      ],
+      "clips": [
+        {
+          "name": "COLOR.watercolour_box:lid",
+          "trigger": "toggle",
+          "label": "뚜껑 열기"
+        }
+      ],
+      "label": "수채화 물감 상자",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2642
+    },
+    {
+      "node": "COLOR.chalk_box",
+      "size": [
+        0.1785,
+        0.032,
+        0.133
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "파스텔 상자",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2498
+    },
+    {
+      "node": "COLOR.rag_stained",
+      "size": [
+        0.2654,
+        0.0566,
+        0.2123
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "물감 묻은 천",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2264
+    },
+    {
+      "node": "COLOR.brush_jar",
+      "size": [
+        0.0774,
+        0.2462,
+        0.0736
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "붓 꽂은 유리병",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1216
+    }
+  ],
+  "shop": "COLOR",
+  "notes": "colour swatches, pigments & optics; see assets-src/market/MOTION_COLOR_ICON_NOTES.md"
+}

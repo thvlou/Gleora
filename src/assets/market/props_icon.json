@@ -1,0 +1,267 @@
+{
+  "kit": "props_icon",
+  "file": "src/assets/market/props_icon.glb",
+  "bytes": 3084032,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "ICON.direction_sign_post",
+      "size": [
+        0.3991,
+        0.491,
+        0.1854
+      ],
+      "parts": [
+        "ICON.direction_sign_post.blade0",
+        "ICON.direction_sign_post.blade1",
+        "ICON.direction_sign_post.blade2"
+      ],
+      "clips": [
+        {
+          "name": "ICON.direction_sign_post:swivel",
+          "trigger": "click",
+          "label": "날개 돌리기"
+        }
+      ],
+      "label": "탁상 방향 표지판",
+      "role": "hero",
+      "display": [
+        "counter",
+        "floor",
+        "table"
+      ],
+      "tris": 2516
+    },
+    {
+      "node": "ICON.badge_board",
+      "size": [
+        0.34,
+        0.2659,
+        0.1435
+      ],
+      "parts": [
+        "ICON.badge_board.badge0",
+        "ICON.badge_board.badge0.turn",
+        "ICON.badge_board.badge1",
+        "ICON.badge_board.badge1.turn",
+        "ICON.badge_board.badge2",
+        "ICON.badge_board.badge2.turn",
+        "ICON.badge_board.badge3",
+        "ICON.badge_board.badge3.turn"
+      ],
+      "clips": [
+        {
+          "name": "ICON.badge_board:flip",
+          "trigger": "toggle",
+          "label": "배지 뒤집기"
+        }
+      ],
+      "label": "에나멜 배지 판",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "wall"
+      ],
+      "tris": 4340
+    },
+    {
+      "node": "ICON.stencil_kit",
+      "size": [
+        0.262,
+        0.0483,
+        0.1857
+      ],
+      "parts": [
+        "ICON.stencil_kit.lid"
+      ],
+      "clips": [
+        {
+          "name": "ICON.stencil_kit:lid",
+          "trigger": "toggle",
+          "label": "뚜껑 열기"
+        }
+      ],
+      "label": "스텐실 상자",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2570
+    },
+    {
+      "node": "ICON.enamel_badge_round",
+      "size": [
+        0.11,
+        0.14,
+        0.05
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "둥근 에나멜 배지",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 992
+    },
+    {
+      "node": "ICON.metal_arrow",
+      "size": [
+        0.2982,
+        0.1283,
+        0.07
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "주물 화살표",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "wall"
+      ],
+      "tris": 848
+    },
+    {
+      "node": "ICON.pictogram_plate_exit",
+      "size": [
+        0.3,
+        0.1554,
+        0.0824
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "비상구 픽토그램 판",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "wall"
+      ],
+      "tris": 392
+    },
+    {
+      "node": "ICON.warning_triangle",
+      "size": [
+        0.2493,
+        0.225,
+        0.0959
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "경고 삼각판",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "floor"
+      ],
+      "tris": 160
+    },
+    {
+      "node": "ICON.number_plate_tin",
+      "size": [
+        0.2003,
+        0.106,
+        0.0638
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "양철 번지판",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "wall"
+      ],
+      "tris": 9256
+    },
+    {
+      "node": "ICON.symbol_tiles_box",
+      "size": [
+        0.2648,
+        0.022,
+        0.1448
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "기호 타일 상자",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2268
+    },
+    {
+      "node": "ICON.cast_iron_hand",
+      "size": [
+        0.2892,
+        0.154,
+        0.06
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "주철 손가락 표지",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "wall"
+      ],
+      "tris": 652
+    },
+    {
+      "node": "ICON.sign_blank_stack",
+      "size": [
+        0.3028,
+        0.0092,
+        0.2311
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "빈 간판 더미",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "floor"
+      ],
+      "tris": 784
+    },
+    {
+      "node": "ICON.screw_jar",
+      "size": [
+        0.068,
+        0.104,
+        0.0686
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "나사 유리병",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2456
+    }
+  ],
+  "shop": "ICON",
+  "notes": "signs, symbols & badges; see assets-src/market/MOTION_COLOR_ICON_NOTES.md"
+}

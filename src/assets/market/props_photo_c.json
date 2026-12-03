@@ -1,0 +1,172 @@
+{
+  "kit": "props_photo_c",
+  "file": "src/assets/market/props_photo_c.glb",
+  "bytes": 2305064,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "PHOTO.folding_bellows",
+      "size": [
+        0.1544,
+        0.1712,
+        0.2007
+      ],
+      "parts": [
+        "PHOTO.folding_bellows.bellows",
+        "PHOTO.folding_bellows.front_standard"
+      ],
+      "clips": [
+        {
+          "name": "PHOTO.folding_bellows:focus",
+          "trigger": "click",
+          "label": "초점 맞추기"
+        }
+      ],
+      "label": "접이식 주름상자 카메라",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 5800,
+      "ref_cell": 1
+    },
+    {
+      "node": "PHOTO.slide_projector",
+      "size": [
+        0.2305,
+        0.1368,
+        0.3203
+      ],
+      "parts": [
+        "PHOTO.slide_projector.carrier"
+      ],
+      "clips": [
+        {
+          "name": "PHOTO.slide_projector:advance",
+          "trigger": "click",
+          "label": "슬라이드 넘기기"
+        }
+      ],
+      "label": "슬라이드 환등기",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 4116,
+      "ref_cell": 2
+    },
+    {
+      "node": "PHOTO.dev_tank",
+      "size": [
+        0.1589,
+        0.1172,
+        0.1398
+      ],
+      "parts": [
+        "PHOTO.dev_tank.reel"
+      ],
+      "clips": [
+        {
+          "name": "PHOTO.dev_tank:lift",
+          "trigger": "click",
+          "label": "릴 꺼내기"
+        }
+      ],
+      "label": "필름 현상 탱크",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 6732,
+      "ref_cell": 3
+    },
+    {
+      "node": "PHOTO.darkroom_timer",
+      "size": [
+        0.1586,
+        0.142,
+        0.1275
+      ],
+      "parts": [
+        "PHOTO.darkroom_timer.knob"
+      ],
+      "clips": [
+        {
+          "name": "PHOTO.darkroom_timer:wind",
+          "trigger": "click",
+          "label": "타이머 돌리기"
+        }
+      ],
+      "label": "암실 타이머",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2650,
+      "ref_cell": 4
+    },
+    {
+      "node": "PHOTO.stereo_viewer",
+      "size": [
+        0.1477,
+        0.1286,
+        0.1181
+      ],
+      "parts": [
+        "PHOTO.stereo_viewer.flap"
+      ],
+      "clips": [
+        {
+          "name": "PHOTO.stereo_viewer:flap",
+          "trigger": "click",
+          "label": "덮개 여닫기"
+        }
+      ],
+      "label": "입체 슬라이드 뷰어",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3216,
+      "ref_cell": 5
+    },
+    {
+      "node": "PHOTO.enlarger",
+      "size": [
+        0.23,
+        0.361,
+        0.2236
+      ],
+      "parts": [
+        "PHOTO.enlarger.crank",
+        "PHOTO.enlarger.head"
+      ],
+      "clips": [
+        {
+          "name": "PHOTO.enlarger:raise",
+          "trigger": "click",
+          "label": "높이 조절"
+        }
+      ],
+      "label": "소형 확대기",
+      "role": "hero",
+      "display": [
+        "counter",
+        "table"
+      ],
+      "tris": 5708,
+      "ref_cell": 6
+    }
+  ]
+}

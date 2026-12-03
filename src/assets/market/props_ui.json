@@ -1,0 +1,337 @@
+{
+  "kit": "props_ui",
+  "file": "src/assets/market/props_ui.glb",
+  "bytes": 3889400,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "UI.knife_switch_panel",
+      "size": [
+        0.3,
+        0.3223,
+        0.1895
+      ],
+      "parts": [
+        "UI.knife_switch_panel.lever"
+      ],
+      "clips": [
+        {
+          "name": "UI.knife_switch_panel:lever",
+          "trigger": "toggle",
+          "label": "레버"
+        }
+      ],
+      "label": "나이프 스위치 판",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 8336,
+      "drawCalls": 11
+    },
+    {
+      "node": "UI.meter_panel",
+      "size": [
+        0.3,
+        0.216,
+        0.2032
+      ],
+      "parts": [
+        "UI.meter_panel.face",
+        "UI.meter_panel.needle_l",
+        "UI.meter_panel.needle_r",
+        "UI.meter_panel.toggle1",
+        "UI.meter_panel.toggle2",
+        "UI.meter_panel.toggle3"
+      ],
+      "clips": [
+        {
+          "name": "UI.meter_panel:needles",
+          "trigger": "click",
+          "label": "바늘"
+        },
+        {
+          "name": "UI.meter_panel:toggles",
+          "trigger": "toggle",
+          "label": "스위치"
+        }
+      ],
+      "label": "계기 패널",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 7956,
+      "drawCalls": 17
+    },
+    {
+      "node": "UI.rotary_dial_box",
+      "size": [
+        0.2452,
+        0.1825,
+        0.1789
+      ],
+      "parts": [
+        "UI.rotary_dial_box.knob"
+      ],
+      "clips": [
+        {
+          "name": "UI.rotary_dial_box:knob",
+          "trigger": "click",
+          "label": "손잡이"
+        }
+      ],
+      "label": "로터리 선택 스위치",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 5444,
+      "drawCalls": 11
+    },
+    {
+      "node": "UI.slider_mixer",
+      "size": [
+        0.344,
+        0.1023,
+        0.2787
+      ],
+      "parts": [
+        "UI.slider_mixer.face",
+        "UI.slider_mixer.fader1",
+        "UI.slider_mixer.fader2",
+        "UI.slider_mixer.fader3",
+        "UI.slider_mixer.fader4",
+        "UI.slider_mixer.fader5",
+        "UI.slider_mixer.fader6"
+      ],
+      "clips": [
+        {
+          "name": "UI.slider_mixer:faders",
+          "trigger": "click",
+          "label": "페이더"
+        }
+      ],
+      "label": "슬라이더 믹서",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 6394,
+      "drawCalls": 23
+    },
+    {
+      "node": "UI.toggle_switch_plate",
+      "size": [
+        0.16,
+        0.0904,
+        0.1001
+      ],
+      "parts": [
+        "UI.toggle_switch_plate.face"
+      ],
+      "clips": [],
+      "label": "토글 스위치 판",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3050,
+      "drawCalls": 5
+    },
+    {
+      "node": "UI.push_button_box",
+      "size": [
+        0.109,
+        0.2662,
+        0.1792
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "누름 버튼함",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2152,
+      "drawCalls": 8
+    },
+    {
+      "node": "UI.pressure_gauge",
+      "size": [
+        0.106,
+        0.1535,
+        0.061
+      ],
+      "parts": [
+        "UI.pressure_gauge.needle"
+      ],
+      "clips": [],
+      "label": "압력계",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2750,
+      "drawCalls": 7
+    },
+    {
+      "node": "UI.indicator_lamp_strip",
+      "size": [
+        0.3208,
+        0.058,
+        0.1277
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "표시등 줄",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1676,
+      "drawCalls": 10
+    },
+    {
+      "node": "UI.dial_knob_set",
+      "size": [
+        0.22,
+        0.0828,
+        0.0707
+      ],
+      "parts": [
+        "UI.dial_knob_set.face"
+      ],
+      "clips": [],
+      "label": "다이얼 노브 세트",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2852,
+      "drawCalls": 7
+    },
+    {
+      "node": "UI.joystick_lever",
+      "size": [
+        0.1452,
+        0.2433,
+        0.1711
+      ],
+      "parts": [
+        "UI.joystick_lever.lever"
+      ],
+      "clips": [],
+      "label": "조작 레버",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2028,
+      "drawCalls": 8
+    },
+    {
+      "node": "UI.keypad_metal",
+      "size": [
+        0.1,
+        0.0578,
+        0.13
+      ],
+      "parts": [
+        "UI.keypad_metal.face"
+      ],
+      "clips": [],
+      "label": "금속 키패드",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1766,
+      "drawCalls": 6
+    },
+    {
+      "node": "UI.wire_spool",
+      "size": [
+        0.1073,
+        0.14,
+        0.1714
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "전선 릴",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "floor"
+      ],
+      "tris": 2666,
+      "drawCalls": 4
+    },
+    {
+      "node": "UI.fuse_box_small",
+      "size": [
+        0.1423,
+        0.21,
+        0.0815
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "소형 퓨즈함",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "table",
+        "floor"
+      ],
+      "tris": 2026,
+      "drawCalls": 4
+    },
+    {
+      "node": "UI.label_tape_roll",
+      "size": [
+        0.1005,
+        0.0565,
+        0.109
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "라벨 테이프",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1164,
+      "drawCalls": 4
+    }
+  ],
+  "shop": "UI",
+  "notes": "assets-src/market/WEB_UI_NOTES.md"
+}

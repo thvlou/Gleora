@@ -1,0 +1,505 @@
+{
+  "kit": "props_photo",
+  "file": "src/assets/market/props_photo.glb",
+  "bytes": 5474152,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "PHOTO.rangefinder",
+      "size": [
+        0.1625,
+        0.0913,
+        0.0666
+      ],
+      "parts": [
+        "PHOTO.rangefinder.advance_lever",
+        "PHOTO.rangefinder.focus_ring",
+        "PHOTO.rangefinder.lens",
+        "PHOTO.rangefinder.lens_front",
+        "PHOTO.rangefinder.shutter_button"
+      ],
+      "clips": [
+        {
+          "name": "PHOTO.rangefinder:shutter",
+          "trigger": "click",
+          "label": "셔터"
+        },
+        {
+          "name": "PHOTO.rangefinder:advance",
+          "trigger": "click",
+          "label": "필름 감기 레버"
+        },
+        {
+          "name": "PHOTO.rangefinder:focus",
+          "trigger": "click",
+          "label": "초점링"
+        }
+      ],
+      "label": "레인지파인더 카메라",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 11664
+    },
+    {
+      "node": "PHOTO.slr",
+      "size": [
+        0.1705,
+        0.1045,
+        0.0951
+      ],
+      "parts": [
+        "PHOTO.slr.advance_lever",
+        "PHOTO.slr.mirror",
+        "PHOTO.slr.rewind_crank",
+        "PHOTO.slr.rewind_crank_arm",
+        "PHOTO.slr.shutter_button"
+      ],
+      "clips": [
+        {
+          "name": "PHOTO.slr:shutter",
+          "trigger": "click",
+          "label": "미러·셔터"
+        },
+        {
+          "name": "PHOTO.slr:rewind",
+          "trigger": "click",
+          "label": "되감기 크랭크"
+        }
+      ],
+      "label": "일안 반사식 카메라",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 11562
+    },
+    {
+      "node": "PHOTO.twin_lens",
+      "size": [
+        0.1237,
+        0.1323,
+        0.1004
+      ],
+      "parts": [
+        "PHOTO.twin_lens.hood_front",
+        "PHOTO.twin_lens.hood_left",
+        "PHOTO.twin_lens.hood_lid",
+        "PHOTO.twin_lens.hood_right"
+      ],
+      "clips": [
+        {
+          "name": "PHOTO.twin_lens:hood",
+          "trigger": "toggle",
+          "label": "파인더 후드"
+        }
+      ],
+      "label": "이안 반사식 카메라",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 8196
+    },
+    {
+      "node": "PHOTO.field_camera",
+      "size": [
+        0.1918,
+        0.1963,
+        0.241
+      ],
+      "parts": [
+        "PHOTO.field_camera.bellows",
+        "PHOTO.field_camera.focus_knob",
+        "PHOTO.field_camera.front_standard"
+      ],
+      "clips": [
+        {
+          "name": "PHOTO.field_camera:focus",
+          "trigger": "click",
+          "label": "벨로즈 초점"
+        }
+      ],
+      "label": "목제 필드 카메라",
+      "role": "hero",
+      "display": [
+        "counter",
+        "table",
+        "shelf"
+      ],
+      "tris": 8568
+    },
+    {
+      "node": "PHOTO.instant_camera",
+      "size": [
+        0.146,
+        0.1189,
+        0.1442
+      ],
+      "parts": [
+        "PHOTO.instant_camera.print",
+        "PHOTO.instant_camera.shutter_button"
+      ],
+      "clips": [
+        {
+          "name": "PHOTO.instant_camera:eject",
+          "trigger": "click",
+          "label": "사진 배출"
+        }
+      ],
+      "label": "즉석 카메라",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 4344
+    },
+    {
+      "node": "PHOTO.light_meter",
+      "size": [
+        0.0789,
+        0.1133,
+        0.0323
+      ],
+      "parts": [
+        "PHOTO.light_meter.needle"
+      ],
+      "clips": [
+        {
+          "name": "PHOTO.light_meter:needle",
+          "trigger": "click",
+          "label": "바늘"
+        }
+      ],
+      "label": "노출계",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3350
+    },
+    {
+      "node": "PHOTO.box_camera",
+      "size": [
+        0.0991,
+        0.1157,
+        0.1249
+      ],
+      "parts": [
+        "PHOTO.box_camera.shutter_lever",
+        "PHOTO.box_camera.wind_knob"
+      ],
+      "clips": [
+        {
+          "name": "PHOTO.box_camera:shutter",
+          "trigger": "click",
+          "label": "셔터 레버"
+        },
+        {
+          "name": "PHOTO.box_camera:wind",
+          "trigger": "click",
+          "label": "필름 감기"
+        }
+      ],
+      "label": "박스 카메라",
+      "role": "hero",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3150
+    },
+    {
+      "node": "PHOTO.lens_standard",
+      "size": [
+        0.0524,
+        0.0483,
+        0.0524
+      ],
+      "parts": [
+        "PHOTO.lens_standard.focus_ring"
+      ],
+      "clips": [
+        {
+          "name": "PHOTO.lens_standard:focus",
+          "trigger": "click",
+          "label": "초점링"
+        }
+      ],
+      "label": "표준 렌즈",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 6064
+    },
+    {
+      "node": "PHOTO.lens_tele",
+      "size": [
+        0.0814,
+        0.0861,
+        0.1765
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "망원 렌즈",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 6894
+    },
+    {
+      "node": "PHOTO.film_canister",
+      "size": [
+        0.0408,
+        0.0551,
+        0.0336
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "35mm 필름통",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 1044
+    },
+    {
+      "node": "PHOTO.film_box",
+      "size": [
+        0.038,
+        0.064,
+        0.034
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "필름 상자",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 12
+    },
+    {
+      "node": "PHOTO.slide_mount_stack",
+      "size": [
+        0.0893,
+        0.0285,
+        0.088
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "슬라이드 묶음",
+      "role": "item",
+      "display": [
+        "counter",
+        "table",
+        "shelf"
+      ],
+      "tris": 264
+    },
+    {
+      "node": "PHOTO.contact_sheet",
+      "size": [
+        0.254,
+        0.006,
+        0.203
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "밀착 인화지",
+      "role": "item",
+      "display": [
+        "table",
+        "counter"
+      ],
+      "tris": 416
+    },
+    {
+      "node": "PHOTO.picture_frame_gilt",
+      "size": [
+        0.15,
+        0.2045,
+        0.0991
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "금박 액자",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 9800
+    },
+    {
+      "node": "PHOTO.loupe",
+      "size": [
+        0.042,
+        0.045,
+        0.042
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "확대 루페",
+      "role": "item",
+      "display": [
+        "table",
+        "counter",
+        "shelf"
+      ],
+      "tris": 2380
+    },
+    {
+      "node": "PHOTO.film_reel_tin",
+      "size": [
+        0.1436,
+        0.0217,
+        0.1436
+      ],
+      "parts": [
+        "PHOTO.film_reel_tin.lid"
+      ],
+      "clips": [
+        {
+          "name": "PHOTO.film_reel_tin:lid",
+          "trigger": "click",
+          "label": "뚜껑"
+        }
+      ],
+      "label": "필름 릴 깡통",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 3852
+    },
+    {
+      "node": "PHOTO.tripod_mini",
+      "size": [
+        0.1943,
+        0.2318,
+        0.1699
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "탁상 삼각대",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter",
+        "table"
+      ],
+      "tris": 2810
+    },
+    {
+      "node": "PHOTO.flash_bulb_unit",
+      "size": [
+        0.0634,
+        0.1997,
+        0.091
+      ],
+      "parts": [
+        "PHOTO.flash_bulb_unit.blade_0",
+        "PHOTO.flash_bulb_unit.blade_1",
+        "PHOTO.flash_bulb_unit.blade_2",
+        "PHOTO.flash_bulb_unit.blade_3",
+        "PHOTO.flash_bulb_unit.blade_4",
+        "PHOTO.flash_bulb_unit.blade_5",
+        "PHOTO.flash_bulb_unit.blade_6",
+        "PHOTO.flash_bulb_unit.blade_7"
+      ],
+      "clips": [
+        {
+          "name": "PHOTO.flash_bulb_unit:fan",
+          "trigger": "toggle",
+          "label": "반사갓"
+        }
+      ],
+      "label": "부채형 플래시",
+      "role": "item",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 3014
+    },
+    {
+      "node": "PHOTO.photo_print_hanging",
+      "size": [
+        0.3001,
+        0.175,
+        0.0076
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "걸린 사진",
+      "role": "prop",
+      "display": [
+        "hang",
+        "wall"
+      ],
+      "tris": 620
+    },
+    {
+      "node": "PHOTO.film_strip_curl",
+      "size": [
+        0.1177,
+        0.038,
+        0.1664
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "말린 필름",
+      "role": "prop",
+      "display": [
+        "table",
+        "counter",
+        "shelf"
+      ],
+      "tris": 140
+    },
+    {
+      "node": "PHOTO.camera_case_leather",
+      "size": [
+        0.1828,
+        0.09,
+        0.0837
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "가죽 카메라 케이스",
+      "role": "prop",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "tris": 4592
+    }
+  ]
+}

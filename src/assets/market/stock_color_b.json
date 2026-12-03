@@ -1,0 +1,151 @@
+{
+  "kit": "stock_color_b",
+  "file": "src/assets/market/stock_color_b.glb",
+  "bytes": 298200,
+  "units": "metres",
+  "axes": "glTF Y-up, front +Z; variant origin = bottom centre",
+  "variants": [
+    {
+      "node": "STOCK.color.spray_can_row",
+      "size": [
+        0.2926,
+        0.162,
+        0.0597
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "스프레이 깡통 줄",
+      "display": [
+        "shelf",
+        "back",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 780
+    },
+    {
+      "node": "STOCK.color.roller_cover_bundle",
+      "size": [
+        0.2466,
+        0.1305,
+        0.1906
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "롤러 덮개 묶음",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 696
+    },
+    {
+      "node": "STOCK.color.pigment_sacks",
+      "size": [
+        0.294,
+        0.2413,
+        0.1427
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "안료 자루",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 726
+    },
+    {
+      "node": "STOCK.color.stir_stick_bundles",
+      "size": [
+        0.2702,
+        0.0405,
+        0.1717
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "젓는 막대 묶음",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 688
+    },
+    {
+      "node": "STOCK.color.tube_box_open",
+      "size": [
+        0.225,
+        0.0596,
+        0.195
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "물감 튜브 상자",
+      "display": [
+        "shelf",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 392
+    },
+    {
+      "node": "STOCK.color.empty_jars",
+      "size": [
+        0.189,
+        0.124,
+        0.143
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "빈 유리병 무리",
+      "display": [
+        "shelf",
+        "back",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 624
+    },
+    {
+      "node": "STOCK.color.brush_cup",
+      "size": [
+        0.1864,
+        0.2638,
+        0.1389
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "붓 꽂힌 깡통",
+      "display": [
+        "back",
+        "shelf",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 342
+    },
+    {
+      "node": "STOCK.color.tester_pot_row",
+      "size": [
+        0.2949,
+        0.052,
+        0.0484
+      ],
+      "parts": [],
+      "clips": [],
+      "label": "견본 페인트 병 줄",
+      "display": [
+        "shelf",
+        "back",
+        "counter"
+      ],
+      "role": "prop",
+      "tris": 780
+    }
+  ],
+  "shop": "COLOR",
+  "notes": "background stock (bulk goods) — see assets-src/market/STOCK.md"
+}
