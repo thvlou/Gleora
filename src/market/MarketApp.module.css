@@ -795,21 +795,6 @@
   pointer-events: auto;
 }
 
-.listClose {
-  position: absolute;
-  right: calc(24px + var(--safe-r));
-  top: calc(26px + var(--safe-t));
-  border: 0;
-  border-radius: 99px;
-  background: rgb(255 24 28 / 0.1);
-  color: var(--red);
-  font: 600 14px/1 var(--font-logo);
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  padding: 10px 14px 9px;
-  cursor: pointer;
-}
-
 /* ---------------- 사이트로 빨려 드는 전환 — 한 점에서 퍼지는 원이 화면을 덮는다 */
 .portal {
   position: fixed;

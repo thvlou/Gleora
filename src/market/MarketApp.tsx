@@ -236,6 +236,12 @@ export function MarketApp() {
               </button>
             </>
           )}
+          {/* 골목에서 연 목록 — 닫기도 같은 도구 줄 안에 둔다 (따로 띄우면 Shops 와 겹친다) */}
+          {list && list !== s.shop && (
+            <button type="button" className={styles.tool} onClick={() => setList(null)}>
+              Close <span className={styles.key}>Esc</span>
+            </button>
+          )}
           <button type="button" className={styles.tool} aria-expanded={menu} onClick={() => setMenu((v) => !v)}>
             Shops
           </button>
@@ -378,11 +384,6 @@ export function MarketApp() {
       {/* 텍스트 목록 (기존 Frame 6) — 대체 탐색 */}
       <div className={styles.list} data-show={list ? '' : undefined} onPointerDown={stop}>
         <ReferenceList feature={list ? (FEATURES.find((f) => f.key === list) ?? null) : null} slotRef={slot} onVisit={(e, url) => visit(e, url, 'pointer')} />
-        {list && list !== s.shop && (
-          <button type="button" className={styles.listClose} onClick={() => setList(null)}>
-            Close <span className={styles.key}>Esc</span>
-          </button>
-        )}
       </div>
 
       {/* 사이트로 빨려 드는 전환의 마지막 — 한 점에서 퍼지는 원 */}
