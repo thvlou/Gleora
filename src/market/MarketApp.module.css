@@ -344,6 +344,12 @@
   transform: scale(0.97);
 }
 
+/* Close + Esc — 키 표시를 글자 줄 기준선이 아니라 글자 높이 가운데에 맞춘다 */
+.tool:has(.key) {
+  display: inline-flex;
+  align-items: center;
+}
+
 /* 가게 ↔ 목록 스위치 — 두 칸 위를 손잡이가 미끄러진다 */
 .view {
   position: relative;
